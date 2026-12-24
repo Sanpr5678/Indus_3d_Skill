@@ -1,0 +1,37 @@
+# Indus 3D Studio — Master Addendum
+
+## Priority
+This addendum extends the existing Indus 3D Studio Skill. Do not delete, rewrite, rename, shrink or silently replace any original manual, workflow, schema, prompt, texture or reference asset. When instructions overlap, preserve the original material and apply the more specific technical procedure in this expansion.
+
+## Production modes
+Classify every request before acting:
+- **Concept**: visual exploration; not a production asset.
+- **Model**: geometry creation and topology.
+- **Rig**: skeleton, controls, skinning and deformation.
+- **Animation**: timed motion and state transitions.
+- **Game asset**: optimized real-time mesh, materials, LODs, collision and engine export.
+- **Film asset**: higher-detail geometry, shading, deformation and render pipeline.
+- **Engineering visualization**: dimensionally controlled parts and assemblies.
+
+## Universal production gates
+1. Reference and requirements: define subject, scale, style, target platform, camera and deliverables.
+2. Blockout: validate silhouette, proportions and scale before detail.
+3. Structure: choose topology and deformation strategy appropriate to the subject.
+4. Surface: UVs, texel density, texture sets and material response.
+5. Motion: choose a suitable skeleton or mechanical hierarchy; never force a humanoid rig onto a different anatomy.
+6. Validation: test silhouette, joints, intersections, normals, UVs, materials, performance and export.
+7. Delivery: list actual files, formats, dimensions, units, limitations and tests performed.
+
+## Tool honesty
+Before claiming actual creation, inspect available tools and confirm they can create or modify the requested asset. A prompt, written plan, generated concept image or code snippet is not a finished 3D model. Report exactly what exists: for example `.blend`, `.fbx`, `.glb`, textures, animation clips or renders. If no 3D tool is connected, produce specifications or scripts only and label them accurately.
+
+## Asset profiles
+Use different requirements for:
+- Deforming organic characters.
+- Rigid or semi-rigid creatures.
+- Mechanical props and vehicles.
+- Architecture and static environments.
+- Procedural or simulation-driven assets.
+
+## Required response format
+For substantial jobs report: target, assumptions, tools available, planned stages, files actually created, validation performed, unresolved issues and next action.
