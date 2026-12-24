@@ -1,0 +1,20 @@
+# Character Studio AAA — Index
+
+This folder is a new add-on. Existing ZIP contents and all pre-existing expansion manuals remain unchanged.
+
+Read `00-START-HERE.md`, then the numbered manuals in order.
+
+| Manual | Scope |
+|---|---|
+| 01 | Brief, references, model sheets, blockout |
+| 02 | Human anatomy and sculpting |
+| 03 | Head, face, topology and expressions |
+| 04 | Hands, feet and body details |
+| 05 | Retopology, UVs and baking |
+| 06 | Clothing, hair and accessories |
+| 07 | Skeleton, controls, skinning and deformation |
+| 08 | PBR materials, lighting and studio presentation |
+| 09 | Game optimization, LOD and export |
+| 10 | QA and final handoff |
+
+The module follows established workflows documented by Blender Studio, Blender Manual, Adobe Substance 3D and Epic's Unreal Engine documentation. See source links in `00-START-HERE.md`.
