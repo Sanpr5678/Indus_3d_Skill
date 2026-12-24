@@ -1,0 +1,23 @@
+# Indus 3D Studio — Skill Entry Point
+
+This repository is the complete additive distribution for Indus 3D Studio.
+
+## Mandatory loading order
+1. Read the original archive: `Indus-3D-Studio-ALL-IN-ONE-High-Graphics.zip`. Extract it and read its original `SKILL.md` and all included manuals, references, schemas, examples and assets.
+2. Read `INDUS-3D-ADVANCED-EXPANSION/MASTER-ADDENDUM.md`.
+3. Read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/00-START-HERE.md` and every numbered manual in that folder.
+4. Read the other manuals in `INDUS-3D-ADVANCED-EXPANSION` when the task involves their subjects.
+
+## Integration rule
+The Character Studio AAA module is part of the Indus 3D Studio skill, not a separate competing skill. Use the original package as the foundation and the new manuals as additional specialized knowledge. Preserve all original files and assets. Do not delete, rename, replace, shorten or silently rewrite any original material.
+
+## Character task routing
+For any human or humanoid character request, automatically use the Character Studio AAA workflow: brief and reference planning, orthographic model sheet, blockout, anatomy and sculpt, face and expressions, hands and feet, retopology, UVs and baking, clothing and hair, rigging and deformation, PBR look development, studio presentation, game optimization, export and QA.
+
+For creatures and non-human species, use the species-specific skeleton and anatomy guidance in the existing skill/expansion, adapting the character workflow rather than forcing a human skeleton onto a different body plan.
+
+## Creation requirement
+When a compatible 3D application and tools are available, create the actual editable 3D project and requested deliverables. Do not stop at a prompt, description or concept image when the user requested a 3D asset. If the tools are unavailable, say exactly what is missing and provide the most useful executable script or production instructions instead.
+
+## Honest completion
+Never claim a model, rig, texture, render, animation or export exists until it has been created and verified. Report real filenames, formats, checks performed and remaining work. AAA is a production target validated through quality gates, not a label to apply to a single attractive image.
