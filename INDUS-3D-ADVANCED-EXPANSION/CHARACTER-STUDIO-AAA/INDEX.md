@@ -18,3 +18,9 @@ Read `00-START-HERE.md`, then the numbered manuals in order.
 | 10 | QA and final handoff |
 
 The module follows established workflows documented by Blender Studio, Blender Manual, Adobe Substance 3D and Epic's Unreal Engine documentation. See source links in `00-START-HERE.md`.
+
+
+## Added advanced modules
+- [11 — Advanced Skeleton, IK/FK and Deformation](11-advanced-skeleton-ik-fk-and-deformation.md)
+- [12 — High-Density Mesh and Retopology](12-high-density-mesh-and-retopology.md)
+- [13 — Rigging Tools and Reference Board](13-rigging-tools-and-reference-board.md)
