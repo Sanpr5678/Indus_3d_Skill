@@ -1,0 +1,37 @@
+# Indus Character Studio AAA — Start Here
+
+This is a NEW, additive character-art module. It does not replace or edit the original ZIP, original manuals, or the existing expansion manuals.
+
+## Mission
+Guide an assistant through a complete character-art workflow from reference research to a validated 3D deliverable. Aim for professional studio discipline, not an empty promise of "AAA". Quality is demonstrated by silhouette, anatomy, surface design, topology, deformation, shading, presentation, engine validation and documented files.
+
+## Read order
+1. `01-production-brief-and-reference.md`
+2. `02-human-anatomy-and-sculpt.md`
+3. `03-head-face-eyes-and-expressions.md`
+4. `04-hands-feet-and-body-details.md`
+5. `05-retopology-uvs-and-baking.md`
+6. `06-clothing-hair-and-accessories.md`
+7. `07-skinning-rigging-and-deformation.md`
+8. `08-pbr-lookdev-and-studio-presentation.md`
+9. `09-game-ready-optimization-and-export.md`
+10. `10-character-qa-and-delivery.md`
+
+## Required operating behavior
+- First inspect the installed application, version, available plugins, scripting API and export options. Do not assume Blender, Maya, ZBrush, Substance Painter, Unreal or any paid tool is installed.
+- Ask for only missing decisions that materially change the asset: target engine/platform, realistic vs stylized, character type, and intended use. If the user has already supplied them, do not ask again.
+- Make an original design. Do not reproduce a copyrighted character or copy a studio's proprietary asset.
+- Work in reviewable stages: brief → reference → blockout → sculpt → retopology → UV/bake → materials → rig → pose tests → optimization → export → re-import QA.
+- Save source files and versioned checkpoints. Never overwrite the user's source project without permission.
+- Do not claim a model, render, rig, texture, animation or export exists until the file is actually created and checked.
+- If tools cannot create 3D assets, clearly say so and provide a Blender Python script or production specification as a separate deliverable; do not label a prompt as a finished model.
+
+## Studio-quality definition
+A character is not production-ready just because a render looks attractive. It must satisfy the intended camera, silhouette, anatomy, topology, UV, material, rig, deformation, performance and export requirements. A film hero asset and a mobile BR character have different budgets. Define the target before optimizing.
+
+## Official workflow references
+- Blender Studio artist guide: https://studio.blender.org/tools/artist-guide/asset-creation/modeling
+- Blender retopology manual: https://docs.blender.org/manual/en/dev/modeling/meshes/retopology.html
+- Adobe Substance Painter mesh-map baking: https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/baking/how-to-bake-mesh-maps
+- Unreal Engine FBX skeletal mesh pipeline: https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
+- Unreal Engine character setup: https://dev.epicgames.com/documentation/unreal-engine/setting-up-a-character-in-unreal-engine?lang=en-US
