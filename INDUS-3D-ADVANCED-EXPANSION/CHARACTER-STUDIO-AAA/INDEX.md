@@ -24,3 +24,5 @@ The module follows established workflows documented by Blender Studio, Blender M
 - [11 — Advanced Skeleton, IK/FK and Deformation](11-advanced-skeleton-ik-fk-and-deformation.md)
 - [12 — High-Density Mesh and Retopology](12-high-density-mesh-and-retopology.md)
 - [13 — Rigging Tools and Reference Board](13-rigging-tools-and-reference-board.md)
+
+- [14 — Unreal Engine 5 Character Pipeline](14-unreal-engine-5-character-pipeline.md)
