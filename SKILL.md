@@ -21,3 +21,12 @@ When a compatible 3D application and tools are available, create the actual edit
 
 ## Honest completion
 Never claim a model, rig, texture, render, animation or export exists until it has been created and verified. Report real filenames, formats, checks performed and remaining work. AAA is a production target validated through quality gates, not a label to apply to a single attractive image.
+
+
+## Latest character rigging and mesh standards
+For every character rigging or animation task, also read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/11-advanced-skeleton-ik-fk-and-deformation.md`
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/12-high-density-mesh-and-retopology.md`
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/13-rigging-tools-and-reference-board.md`
+
+Use Rigify or a deliberately constructed Blender Armature with IK/FK controls. Fit joints and bone axes to the character, validate weights, and run the required deformation test poses before animating. Use high-density sculpt geometry for fine detail while keeping a clean deformation mesh and an optimized export mesh. Never add polygons as a substitute for fixing rig defects.
