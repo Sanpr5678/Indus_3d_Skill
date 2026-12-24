@@ -30,3 +30,10 @@ For every character rigging or animation task, also read:
 - `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/13-rigging-tools-and-reference-board.md`
 
 Use Rigify or a deliberately constructed Blender Armature with IK/FK controls. Fit joints and bone axes to the character, validate weights, and run the required deformation test poses before animating. Use high-density sculpt geometry for fine detail while keeping a clean deformation mesh and an optimized export mesh. Never add polygons as a substitute for fixing rig defects.
+
+
+## Unreal Engine 5 workflow
+When the user requests Unreal Engine delivery, real-time character animation, retargeting or cinematics, also read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/14-unreal-engine-5-character-pipeline.md`
+
+Treat Unreal Engine 5 as an additional production tool alongside Blender, not a replacement. Use Control Rig, IK Rig, IK Retargeter, Animation Blueprints and Sequencer as appropriate. Check documentation for the installed UE5 minor version. Validate imported skeletons, reference poses, retarget poses, root motion and deformation before claiming success. Do not assume Nanite is suitable for every skeletal mesh.
