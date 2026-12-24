@@ -30,3 +30,5 @@ The module follows established workflows documented by Blender Studio, Blender M
 - [15 — Blender + Unreal Engine 5 Combined AAA Production Pipeline](15-blender-unreal-5-combined-pipeline.md)
 
 - [16 — Vehicles: Trains, Aircraft, Horses and Bikes](16-vehicles-trains-aircraft-and-bikes.md)
+
+- [17 — AAA 3D Production Tools Ecosystem](17-AAA-3D-TOOLS-ECOSYSTEM.md)
