@@ -37,3 +37,10 @@ When the user requests Unreal Engine delivery, real-time character animation, re
 - `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/14-unreal-engine-5-character-pipeline.md`
 
 Treat Unreal Engine 5 as an additional production tool alongside Blender, not a replacement. Use Control Rig, IK Rig, IK Retargeter, Animation Blueprints and Sequencer as appropriate. Check documentation for the installed UE5 minor version. Validate imported skeletons, reference poses, retarget poses, root motion and deformation before claiming success. Do not assume Nanite is suitable for every skeletal mesh.
+
+
+## Blender + Unreal Engine 5 combined pipeline
+For any AAA asset or character intended for a real-time UE5 project, read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/15-blender-unreal-5-combined-pipeline.md`
+
+Use Blender and UE5 together as complementary tools: author and prepare meshes, UVs, bakes and base rigs in Blender; import and validate assets in UE5; use UE5 IK Rig/IK Retargeter, Control Rig, Animation Blueprints and Sequencer where appropriate; build real-time environments, materials, lighting, physics and final presentation in UE5. Preserve editable Blender source alongside UE5 project assets. Follow the manual's export checklist and quality gates; never claim untested deliverables.
