@@ -51,3 +51,10 @@ When a request involves a train, locomotive, rail car, aircraft, helicopter, hor
 - `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/16-vehicles-trains-aircraft-horses-and-bikes.md`
 
 Use the subject-specific modeling, pivot, rigging, animation and QA workflows. Trains require bogie/wheelset articulation and track alignment; aircraft require correctly hinged control surfaces and a clearly identified flight-model fidelity; motorcycles and bicycles require steering, wheel, suspension and drivetrain systems; horses require equine anatomy, a quadruped skeleton and reference-based gait cycles. Use Blender for editable asset authoring and UE5 for real-time integration/simulation as appropriate. Do not treat a visual rig as proof of physically accurate simulation.
+
+
+## Specialist AAA 3D software routing
+For tasks involving specialist DCC, sculpting, texturing, cloth, procedural tools, terrain, vegetation, scanning or post-production, also read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/17-AAA-3D-TOOLS-ECOSYSTEM.md`
+
+Select only the tools needed for the task. The specialist ecosystem includes ZBrush, 3ds Max, Maya, Substance 3D Painter, Substance 3D Designer, Marvelous Designer, Houdini, Marmoset Toolbag, SpeedTree, Gaea, World Creator, RealityCapture/RealityScan, Cinema 4D, DaVinci Resolve and Nuke. Blender + Unreal Engine 5 remain the core foundation. Preserve native editable files, verify interchange in the receiving application, and check current software versions, feature support and licensing before committing to a pipeline.
