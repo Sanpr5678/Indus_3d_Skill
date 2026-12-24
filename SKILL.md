@@ -44,3 +44,10 @@ For any AAA asset or character intended for a real-time UE5 project, read:
 - `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/15-blender-unreal-5-combined-pipeline.md`
 
 Use Blender and UE5 together as complementary tools: author and prepare meshes, UVs, bakes and base rigs in Blender; import and validate assets in UE5; use UE5 IK Rig/IK Retargeter, Control Rig, Animation Blueprints and Sequencer where appropriate; build real-time environments, materials, lighting, physics and final presentation in UE5. Preserve editable Blender source alongside UE5 project assets. Follow the manual's export checklist and quality gates; never claim untested deliverables.
+
+
+## Trains, aircraft, horses and two-wheeled vehicles
+When a request involves a train, locomotive, rail car, aircraft, helicopter, horse, motorcycle or bicycle, also read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/16-vehicles-trains-aircraft-horses-and-bikes.md`
+
+Use the subject-specific modeling, pivot, rigging, animation and QA workflows. Trains require bogie/wheelset articulation and track alignment; aircraft require correctly hinged control surfaces and a clearly identified flight-model fidelity; motorcycles and bicycles require steering, wheel, suspension and drivetrain systems; horses require equine anatomy, a quadruped skeleton and reference-based gait cycles. Use Blender for editable asset authoring and UE5 for real-time integration/simulation as appropriate. Do not treat a visual rig as proof of physically accurate simulation.
