@@ -53,3 +53,41 @@ Model and prepare source assets in Blender. Export by logical part groups with n
 - [ ] Animated parts pass intersection checks.
 - [ ] UE5 import and any driving physics are tested separately.
 - [ ] Editable source and QA evidence delivered.
+
+## 12. Automotive clearcoat and metallic-flake paint
+Build automotive paint as a layered material rather than one generic glossy surface:
+- Base coat: body color with controlled hue/value variation and a clean painted-metal response.
+- Metallic-flake layer: use a fine, scale-correct procedural or authored flake mask with restrained density and size variation. Keep flakes subtle at normal viewing distance; they should sparkle selectively as the view/light angle changes, not look like large glitter.
+- Clearcoat: a separate clear glossy response with its own roughness and normal strength. Keep clearcoat roughness distinct from the base layer where the renderer supports it.
+- Add optional fine orange-peel, micro-scratches and edge dirt only at appropriate scale and only when the shot needs them.
+- Provide clean, metallic, pearl, matte and worn paint variants as separate controlled presets.
+
+In Blender, use Principled BSDF coat/clearcoat controls supported by the installed Blender version; create a restrained microflake pattern with procedural nodes or a texture mask and test it under a moving area light/HDRI. In UE5, use the material's clear-coat shading model where supported by the project/engine version, or a documented layered-material approximation. Expose base color, flake scale/density, flake intensity and coat roughness as parameters. Avoid excessive high-frequency noise, which produces aliasing and unstable shimmer.
+
+## 13. Dynamic reflections, windows and mirrors
+The vehicle must reflect its actual scene, not only a studio HDRI:
+- Test body paint against the final environment, including nearby architecture, trees, sky and ground.
+- Choose the reflection method according to engine version and target: Lumen reflections, hardware ray tracing where available, reflection captures, screen-space methods or planar reflection for a mirror that needs a stable reflected view.
+- A side/rear-view mirror is a special case: validate its reflected direction, clipping, update behavior and performance from the player's camera. A normal material reflection is not automatically a correct mirror view.
+- Tune glass separately from paint. Validate windshield tint, transparency, roughness, interior visibility and reflection balance.
+- Inspect reflections while moving the camera and vehicle; look for missing off-screen objects, ghosting, noisy highlights, abrupt transitions and excessive cost.
+- Provide a fallback quality tier for platforms that cannot afford the highest reflection method.
+
+Blender validation: use a representative environment and rotate the vehicle/camera through several angles; do not approve paint from a single static HDRI view. UE5 validation: test the selected reflection path in the actual project and packaged target, because feature support and quality depend on engine version, project settings and hardware.
+
+## 14. Vehicle surface detail with parallax occlusion mapping
+Use parallax occlusion mapping (POM) selectively for shallow surface relief that benefits from a close camera, such as asphalt aggregate, shallow road cracks, painted road wear or fine tread-like surface detail:
+- POM requires a suitable height map and a material/shader implementation; a normal map alone does not create parallax depth.
+- Keep the height range physically restrained. POM is a view-dependent shading effect, not real geometry, collision or a substitute for deep potholes, curbs and large broken road sections.
+- Use consistent texel scale and test grazing angles, UV seams, silhouettes and intersections. Reduce or disable POM at distance and on mobile/low tiers.
+- For roads, combine a broad material/normal breakup with decals or actual geometry for large cracks, potholes, road edges and debris. Do not make every road imperfection equally deep or repetitive.
+- In Blender, build and inspect the height/normal source textures and use an appropriate node/shader setup or render-time material implementation; verify the exact renderer's support rather than assuming a stock node provides true POM.
+- In UE5, use a supported material function/custom shader implementation appropriate to the engine version and platform. Profile shader cost and test packaged output. If POM is unavailable or too expensive, use normal mapping, decals, mesh decals or geometry as the fallback.
+
+## 15. Vehicle asset QA additions
+- [ ] Paint has separate base, metallic-flake and clearcoat controls; flakes remain subtle and stable.
+- [ ] Reflections match the real environment and are checked while camera/vehicle move.
+- [ ] Mirrors show a valid reflected view or are explicitly labeled as non-functional visual props.
+- [ ] POM uses a real height source, sensible depth and a distance/platform fallback.
+- [ ] Large road damage uses geometry/decals where a shading illusion is insufficient.
+- [ ] Reflection and shader costs are profiled on the intended target.
