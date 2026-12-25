@@ -85,3 +85,8 @@ For every reference-driven task, use Manual 23 to separate observed evidence fro
 
 ## VFX and simulation task routing
 For environmental particles, petals/leaves, dust, fireflies, rain, snow, fog, water, smoke/mist, stylized magic, energy effects, trails, surface interactions, simulation or cinematic compositing, read Manual 29. Choose Blender Geometry Nodes, supported fluid/smoke tools and compositor, or UE5 Niagara according to the task and installed versions. Prototype at the intended camera scale, build reusable controls and quality tiers, validate animation/caches/bounds, and profile the target platform. Manual 29 is for visual production and fictional effects; do not present a design recipe as a tested system or finished asset.
+
+30. `30-AAA-SCENE-DIRECTION-AND-ENVIRONMENT-POLISH.md`
+
+## Scene creation and polish routing
+For complete environments, Japanese gardens, architecture, game levels, cinematic sets or requests to improve an existing scene, read Manual 30 together with Manual 20. First prove layout, scale, focal hierarchy and camera views using a greybox; then add layered architecture, terrain, vegetation, hero props and purposeful set dressing; refine material breakup and motivated lighting; and integrate restrained VFX through Manual 29. Validate both cinematic cameras and gameplay/player-height views, then profile the actual target platform. Preserve the user's existing scene and save versioned checkpoints.
