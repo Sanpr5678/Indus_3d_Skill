@@ -69,3 +69,6 @@ The Character Studio AAA module now includes Manual 29, `CHARACTER-STUDIO-AAA/29
 
 ## AAA scene direction and environment polish
 Manual 30, `CHARACTER-STUDIO-AAA/30-AAA-SCENE-DIRECTION-AND-ENVIRONMENT-POLISH.md`, adds a dedicated environment-art improvement workflow: composition, focal hierarchy, scene storytelling, greyboxing, macro/meso/micro dressing, material breakup, motivated lighting, camera coverage, Blender and UE5 assembly, and target-platform profiling. Use it alongside Manuals 18, 19, 20, 23 and 29. It is additive and leaves all previous files intact.
+
+## Automatic requirement detection and render-technique orchestration
+Manual 31 (`CHARACTER-STUDIO-AAA/31-AUTOMATIC-REQUIREMENT-DETECTION-AND-RENDER-TECHNIQUE-ORCHESTRATION.md`) adds a cross-project decision layer. The assistant should infer and select relevant tools and techniques from the requested subject and target—scanned assets, material/shader response, shadows/reflections, vegetation, water, simulation, VFX, camera effects and optimization—without requiring the user to name each feature. It applies to all asset and environment categories, not just cars. It requires availability checks, contextual selection, prototyping, implementation and honest verification.
