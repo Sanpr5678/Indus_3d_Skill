@@ -90,3 +90,8 @@ For environmental particles, petals/leaves, dust, fireflies, rain, snow, fog, wa
 
 ## Scene creation and polish routing
 For complete environments, Japanese gardens, architecture, game levels, cinematic sets or requests to improve an existing scene, read Manual 30 together with Manual 20. First prove layout, scale, focal hierarchy and camera views using a greybox; then add layered architecture, terrain, vegetation, hero props and purposeful set dressing; refine material breakup and motivated lighting; and integrate restrained VFX through Manual 29. Validate both cinematic cameras and gameplay/player-height views, then profile the actual target platform. Preserve the user's existing scene and save versioned checkpoints.
+
+31. `31-AUTOMATIC-REQUIREMENT-DETECTION-AND-RENDER-TECHNIQUE-ORCHESTRATION.md`
+
+## Mandatory automatic technical decision system
+For every task—not only cars—read Manual 31. Automatically infer the relevant modeling, scan, material, shader, lighting, shadow, reflection, vegetation, water, simulation, VFX, motion-blur, camera, optimization and export needs. Do not wait for the user to name technical features. Detect installed tools and target constraints, choose only relevant supported methods, prototype them, implement them in the project and verify the result. Use Blender, UE5 or both according to the actual job; never claim an unavailable feature was used.
