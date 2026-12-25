@@ -48,3 +48,7 @@ The Character Studio AAA module now includes Manual 21, `CHARACTER-STUDIO-AAA/21
 
 ## 17-tool installation and setup
 The Character Studio AAA module includes Manual 22, `CHARACTER-STUDIO-AAA/22-17-TOOL-INSTALLER-AND-SETUP.md`. It documents official publisher links for the 17-tool ecosystem, environment detection, compatibility and licence checks, installation approval, verification, AI-control status and task-based installation priorities. It does not imply every tool is installed automatically or supported on every machine.
+
+
+## Reference comparison and automated QA
+The Character Studio AAA module now includes Manual 23 (`23-REFERENCE-ANALYSIS-AND-COMPARISON.md`) for evidence-led reference intake, camera matching and iterative visual comparison, plus Manual 24 (`24-AUTOMATED-BLENDER-QA-AND-VALIDATION.md`) for non-destructive Blender scene auditing. Utility scripts are in the repository-level `tools/` folder: `compare_reference.py` (Pillow required) and `blender_qa.py` (run with Blender's Python). These tools produce review evidence; they do not automatically repair assets or certify AAA quality.
