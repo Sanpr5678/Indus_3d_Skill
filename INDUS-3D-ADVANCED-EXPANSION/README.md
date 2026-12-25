@@ -21,3 +21,15 @@ This is an additive expansion for the existing **Indus-3D-Studio-ALL-IN-ONE-High
 - `08-quality-assurance.md` — measurable QA and export checks.
 
 No manual claims that a model, render, rig or export exists unless the corresponding file was actually created and verified.
+
+## Character Studio AAA module
+
+The repository also includes the additive Character Studio AAA module at
+`CHARACTER-STUDIO-AAA/`. It contains its own `00-START-HERE.md` and
+`INDEX.md`, followed by manuals 01–18 covering character production,
+advanced skeletons and deformation, Blender + Unreal Engine 5, vehicles,
+specialist 3D tools, and natural environments.
+
+Start with `CHARACTER-STUDIO-AAA/00-START-HERE.md` and follow its numbered
+read order. This module supplements the original expansion; it does not
+replace the original archive or existing manuals.
