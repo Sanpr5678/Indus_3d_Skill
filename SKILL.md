@@ -87,3 +87,10 @@ For any task where the user supplies reference images and a written explanation,
 
 ## 17-tool installation, detection and setup
 Before claiming any ecosystem tool is available, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/22-17-TOOL-INSTALLER-AND-SETUP.md`. Audit the actual OS, hardware, GPU/driver, RAM, disk, GUI/terminal capability, permissions, network, installed versions and licence requirements. Use the manual's official publisher links and install only tools relevant to the current task. Ask before administrator-level changes, licence acceptance, sign-in, purchases or paid usage. Verify every installation and distinguish an installed application from an AI-controllable integration. Never claim all 17 tools are installed merely because they are documented. Preserve existing projects and installations.
+
+
+## Reference analysis and visual comparison
+For any reference-driven asset or scene, also read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/23-REFERENCE-ANALYSIS-AND-COMPARISON.md`. Record observed, inferred and designed features separately; match camera/framing before judging geometry; preserve untouched references; and produce a repeatable comparison board. Use `tools/compare_reference.py` when Pillow is available. Pixel difference is a review aid, not a geometry-quality score.
+
+## Automated Blender QA and validation
+Before substantial Blender delivery, also read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/24-AUTOMATED-BLENDER-QA-AND-VALIDATION.md`. When Blender is available, run `tools/blender_qa.py` against the saved project and include its JSON report. The audit is read-only and does not replace visual deformation, lighting, performance or receiving-engine tests. Never silently repair or modify source assets during QA.
