@@ -101,3 +101,9 @@ For every task—not only cars—read Manual 31. Automatically infer the relevan
 
 ## Voice catalogue
 Use `voice-catalog/indus-voice-profiles.json` for 215 internal casting profiles (100 Indian and 115 international). Automatically detect when a film, game, cinematic or animation needs voices/audio. Select profiles by role, language, accent and performance; verify actual provider voice IDs before generating audio. Internal Indus profile IDs are not external API IDs.
+
+
+33. `33-TEXTURE-FIDELITY-PHYSICS-MODELING-AUDIO-AND-INTERACTION-LOGIC.md`
+
+## Texture, water, detailed assets, sound and logic routing
+For every relevant asset or scene task, read Manual 33. Preserve original texture-pack images; never delete or overwrite source images to make previews or runtime copies. Diagnose zoom blur through source resolution, UV coverage, texel density, mipmaps, filtering, compression and streaming. Automatically plan water physics, floating/splash/ripple interactions, detailed props, hair/groom/cards, caps/headwear, environmental ambience (including birds), surface-specific footsteps, Foley, and event/state-driven gameplay logic. Select Blender, Unreal Engine 5 or specialist tools by actual availability and verify results rather than claiming untested features.
