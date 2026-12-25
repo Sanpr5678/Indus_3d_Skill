@@ -120,3 +120,9 @@ Manual 37 adds a full humanoid bone checklist for torso, clavicles/scapula helpe
 - [38 — Multi-Mesh Construction, Triangle Topology and Non-Destructive Mesh Editing](38-MULTI-MESH-TRIANGLE-TOPOLOGY-AND-MESH-EDITING.md)
 
 Manual 38 teaches Claude to plan and build assets from multiple logical meshes, use linked duplicates/instances, separate or join objects intentionally, triangulate deliberately, safely delete selected geometry, preserve source meshes and validate topology before delivery.
+
+
+## Indian and international environment scene library
+- [39 — Indian and International Environment Scene Library](39-INDIAN-AND-INTERNATIONAL-ENVIRONMENT-SCENE-LIBRARY.md)
+
+Manual 39 adds region-aware scene families for Indian villages, heritage architecture, natural biomes and modern cities, plus international environments across East Asia, Europe, the Middle East/North Africa, Africa, the Americas and Oceania. It includes multi-mesh breakdowns, regional materials/vegetation/audio, reference authenticity and Blender/UE5 workflows.
