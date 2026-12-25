@@ -159,6 +159,6 @@ If only a written recipe or prompt was produced, label it as a design specificat
 ## Official documentation
 - Blender Manual — Geometry Nodes: https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/index.html
 - Blender Manual — Fluid simulation: https://docs.blender.org/manual/en/latest/physics/fluid/index.html
-- Unreal Engine — Niagara overview: https://dev.epicgames.com/documentation/en-us/unreal-engine/ niagara-overview-for-unreal-engine
-- Unreal Engine — Niagara user parameters: https://dev.epicgames.com/documentation/en-us/unreal-engine/ niagara-user-parameters
+- Unreal Engine — Niagara overview: https://dev.epicgames.com/documentation/en-us/unreal-engine/niagara-overview-for-unreal-engine
+- Unreal Engine — Niagara user parameters: https://dev.epicgames.com/documentation/en-us/unreal-engine/niagara-user-parameters
 - Unreal Engine — Niagara scalability: https://dev.epicgames.com/documentation/en-us/unreal-engine/ scalability-and-best-practices-for-niagara
