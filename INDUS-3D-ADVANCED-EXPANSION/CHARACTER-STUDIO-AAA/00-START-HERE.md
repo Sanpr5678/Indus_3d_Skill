@@ -129,3 +129,9 @@ For every substantial 3D scene or asset task, read Manual 36. First inspect the 
 ## Manual 37 — Complete Humanoid Animation
 Read `37-COMPLETE-HUMANOID-SKELETON-AND-ANIMATION-SYSTEM.md` whenever a character must be rigged or animated. It is the detailed full-body skeleton and animation quality gate: complete torso, arms, hands/fingers, legs/feet, face, animator controls, skinning, motion tests and Blender-to-UE5 handoff. Do not call a character animation-ready just because a basic body rig exists.
 
+
+
+38. `38-MULTI-MESH-TRIANGLE-TOPOLOGY-AND-MESH-EDITING.md`
+
+## Mandatory multi-mesh and topology workflow
+For every substantial modeling task, read Manual 38. Plan the asset as logical separate meshes/objects where needed; use linked duplicates or instances for repetition; choose quad/triangle topology intentionally; triangulate in a controlled, inspectable way for real-time export; and use mesh/object deletion only after identifying the exact target and preserving a recoverable source. Verify normals, non-manifold geometry, UVs, materials, pivots, hierarchy and triangle counts. Do not claim operations that were not executed and checked in the 3D application.
