@@ -114,3 +114,9 @@ Manual 36 makes the assistant analyze the entire scene and select all relevant t
 
 Manual 37 adds a full humanoid bone checklist for torso, clavicles/scapula helpers, arms, twist bones, all finger chains, legs, feet, facial controls and optional secondary motion; it also specifies Rigify setup, skinning, IK/FK controls, animation clip coverage, UE5 retargeting and mandatory QA.
 
+
+
+## Multi-mesh construction and topology
+- [38 — Multi-Mesh Construction, Triangle Topology and Non-Destructive Mesh Editing](38-MULTI-MESH-TRIANGLE-TOPOLOGY-AND-MESH-EDITING.md)
+
+Manual 38 teaches Claude to plan and build assets from multiple logical meshes, use linked duplicates/instances, separate or join objects intentionally, triangulate deliberately, safely delete selected geometry, preserve source meshes and validate topology before delivery.
