@@ -66,3 +66,6 @@ All four manuals are additive. Existing archive files and previous manuals remai
 
 ## AAA VFX and simulation
 The Character Studio AAA module now includes Manual 29, `CHARACTER-STUDIO-AAA/29-AAA-VFX-AND-SIMULATION-STUDIO.md`. It adds workflows for Blender Geometry Nodes, fluid/smoke simulations and compositing; UE5 Niagara emitters and systems; environmental particles, weather, water, stylized magical effects, trails, optimization tiers and production QA. It is an additive guide and does not replace existing manuals.
+
+## AAA scene direction and environment polish
+Manual 30, `CHARACTER-STUDIO-AAA/30-AAA-SCENE-DIRECTION-AND-ENVIRONMENT-POLISH.md`, adds a dedicated environment-art improvement workflow: composition, focal hierarchy, scene storytelling, greyboxing, macro/meso/micro dressing, material breakup, motivated lighting, camera coverage, Blender and UE5 assembly, and target-platform profiling. Use it alongside Manuals 18, 19, 20, 23 and 29. It is additive and leaves all previous files intact.
