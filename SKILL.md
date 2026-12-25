@@ -65,3 +65,10 @@ For requests involving forests, jungles, mountains, rivers, lakes, waterfalls, v
 - `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/18-NATURAL-ENVIRONMENTS-AND-ATMOSPHERE.md`
 
 Use the dedicated workflows for noise displacement, procedural modeling, fractal branching, instancing, PBR materials, weathering, ambient occlusion, water refraction, caustics, subsurface scattering, wind simulation, volumetric light, global illumination, depth of field and color grading. Combine Blender procedural authoring with UE5 environment, foliage/PCG, water, atmosphere, lighting and post-process systems as supported by the installed versions. Preserve scene readability and profile performance; do not stack effects indiscriminately.
+
+
+## Tree biology, procedural tree generation and tree textures
+For any request involving an individual tree, tree species, forests, orchards, jungle vegetation, bark, leaves, roots, tree growth, procedural branching, foliage wind or tree textures, also read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/19-TREE-BIOLOGY-PROCEDURAL-MODELING-AND-TEXTURES.md`
+
+Identify the tree's species or clearly state when it is only a visual approximation. Use species-specific crown silhouette, trunk taper, root architecture, branch hierarchy, leaf/needle/frond arrangement, bark, season and habitat. Apply the manual's L-system/fractal guidance, Geometry Nodes/SpeedTree/Houdini options, instancing, PBR bark and foliage maps, weathering, wind hierarchy, biome placement, LOD and UE5 validation. Do not use generic repeated green spheres as tree foliage, and do not claim texture files are included when the manual only links reference sources.
