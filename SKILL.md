@@ -94,3 +94,11 @@ For any reference-driven asset or scene, also read `INDUS-3D-ADVANCED-EXPANSION/
 
 ## Automated Blender QA and validation
 Before substantial Blender delivery, also read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/24-AUTOMATED-BLENDER-QA-AND-VALIDATION.md`. When Blender is available, run `tools/blender_qa.py` against the saved project and include its JSON report. The audit is read-only and does not replace visual deformation, lighting, performance or receiving-engine tests. Never silently repair or modify source assets during QA.
+
+
+## Horse, vehicle, character and game-prop specialist manuals
+For horse creation, read Manual 25: `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/25-AAA-HORSE-CREATION-SYSTEM.md`. It covers equine types, anatomy, coat/groom, quadruped rigging, gaits and UE5 validation.
+For cars and other vehicles, read Manual 26: `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/26-AAA-VEHICLE-AND-CAR-ENGINEERING-SYSTEM.md`. Classify the vehicle first and use vehicle-specific body, wheel, interior, material, pivot, LOD and engine workflows.
+For human characters and creatures, read Manual 27: `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/27-AAA-HUMAN-CHARACTER-AND-CREATURE-FACTORY.md`. Select the correct anatomy, topology, clothing, rig and animation workflow for the species and style.
+For fictional firearms-like props and katana-inspired props, read Manual 28: `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/28-GAME-WEAPON-AND-KATANA-PROP-ART.md`. This is strictly nonfunctional game/animation prop art: no real-world construction, internals, operation or performance guidance.
+Preserve editable Blender sources, validate UE5 imports, and report only deliverables actually created and tested.
