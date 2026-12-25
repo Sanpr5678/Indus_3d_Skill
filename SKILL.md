@@ -102,3 +102,7 @@ For cars and other vehicles, read Manual 26: `INDUS-3D-ADVANCED-EXPANSION/CHARAC
 For human characters and creatures, read Manual 27: `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/27-AAA-HUMAN-CHARACTER-AND-CREATURE-FACTORY.md`. Select the correct anatomy, topology, clothing, rig and animation workflow for the species and style.
 For fictional firearms-like props and katana-inspired props, read Manual 28: `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/28-GAME-WEAPON-AND-KATANA-PROP-ART.md`. This is strictly nonfunctional game/animation prop art: no real-world construction, internals, operation or performance guidance.
 Preserve editable Blender sources, validate UE5 imports, and report only deliverables actually created and tested.
+
+
+## AAA VFX and simulation routing
+For every visual-effects, particle, weather, fluid, smoke, fire-like, magical, trail, environmental or cinematic-compositing task, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/29-AAA-VFX-AND-SIMULATION-STUDIO.md`. Use Blender Geometry Nodes/fluids/compositor and Unreal Engine 5 Niagara according to the effect and installed versions. Build layered, camera-aware effects; expose useful controls; create scalability tiers; profile target hardware; and validate playback, bounds, caches, packaging and performance. Do not claim a VFX system or simulation exists until its project files are created and tested. The manual covers fictional visual effects, not real-world hazardous procedures.
