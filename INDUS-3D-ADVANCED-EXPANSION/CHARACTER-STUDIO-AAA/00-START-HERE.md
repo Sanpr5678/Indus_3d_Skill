@@ -16,6 +16,14 @@ Guide an assistant through a complete character-art workflow from reference rese
 8. `08-pbr-lookdev-and-studio-presentation.md`
 9. `09-game-ready-optimization-and-export.md`
 10. `10-character-qa-and-delivery.md`
+11. `11-advanced-skeleton-ik-fk-and-deformation.md`
+12. `12-high-density-mesh-and-retopology.md`
+13. `13-rigging-tools-and-reference-board.md`
+14. `14-unreal-engine-5-character-pipeline.md`
+15. `15-blender-unreal-5-combined-pipeline.md`
+16. `16-vehicles-trains-aircraft-horses-and-bikes.md`
+17. `17-AAA-3D-TOOLS-ECOSYSTEM.md`
+18. `18-NATURAL-ENVIRONMENTS-AND-ATMOSPHERE.md`
 
 ## Required operating behavior
 - First inspect the installed application, version, available plugins, scripting API and export options. Do not assume Blender, Maya, ZBrush, Substance Painter, Unreal or any paid tool is installed.
