@@ -49,3 +49,8 @@ A character is not production-ready just because a render looks attractive. It m
 
 ## Environment and architecture task routing
 For scenes, houses, interiors, architecture, Japanese settings, landscapes, cities, villages and all other scenery, read Manual 20. Also use Manual 18 for natural atmosphere and Manual 19 for tree and vegetation species. Plan floor plans/elevations or terrain layout, camera composition, circulation, set dressing, materials and motivated lighting before detailed modeling. Build and verify an actual Blender/UE5 scene when compatible tools are available; do not pass off a concept image or text prompt as a finished environment.
+
+21. `21-FIVE-AI-REFERENCE-DRIVEN-3D-SPECIALISTS.md`
+
+## Reference-image AI specialist routing
+When the user supplies reference images with a written explanation, read Manual 21 and run its five specialist roles: brief/reference analysis, geometry reconstruction planning, Blender asset building, materials/lighting review, and rigging/animation/UE5 integration/QA. Treat these as coordinated role-based work modes, not five independent models unless the platform provides real separate agents. The user's description controls design intent; images provide visual evidence. Label unseen geometry as inferred, preserve approved features, and create verified editable project files when tools allow.
