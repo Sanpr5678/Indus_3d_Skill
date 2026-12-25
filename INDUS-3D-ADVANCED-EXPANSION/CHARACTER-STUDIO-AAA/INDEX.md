@@ -67,3 +67,8 @@ Manual 28 is limited to fictional, nonfunctional game/animation props and decora
 - [29 — AAA VFX and Simulation Studio](29-AAA-VFX-AND-SIMULATION-STUDIO.md)
 
 Manual 29 covers Blender procedural effects and simulations, Unreal Engine 5 Niagara, environmental particles, weather, water, smoke/mist, stylized magic, motion trails, compositing, scalability and QA.
+
+## Scene direction and environment polish
+- [30 — AAA Scene Direction and Environment Polish](30-AAA-SCENE-DIRECTION-AND-ENVIRONMENT-POLISH.md)
+
+Manual 30 strengthens composition, scene storytelling, blockout, spatial logic, set dressing, material realism, motivated lighting, camera coverage, Blender/UE5 workflows and performance QA.
