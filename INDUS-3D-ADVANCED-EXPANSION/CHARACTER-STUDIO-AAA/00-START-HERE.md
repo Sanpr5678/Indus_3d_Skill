@@ -113,3 +113,9 @@ For every relevant asset or scene task, read Manual 33. Preserve original textur
 
 ## Mandatory full sound-effects coverage
 For every game, movie, animation, trailer or cinematic scene, read Manual 34 with Manuals 32 and 33. Automatically identify all relevant audio: car/vehicle start-idle-acceleration-braking and movement; horse gait, hoof surfaces and vocalizations; animal/bird calls; character footsteps, breathing, clothing and gear; doors, objects, machines and material impacts; fictional game/film prop effects; weather, water, nature, crowds, interiors, UI and transitions. Build state-aware event triggers, variations, spatial audio, cue sheets and separate mix buses. Count actual recordings/generated files separately from planned events and never describe placeholders as finished sound.
+
+
+35. `35-MAP-INTELLIGENCE-REAL-WORLD-REFERENCE-AND-PROCEDURAL-WORLD-BUILDING.md`
+
+## Map and open-world task routing
+For any map, open-world level, landscape, road network, forest, city, village, river, satellite/topographic reference or large vegetation task, read Manual 35. Perform map-reference analysis before building; separate observed geography from inference and artistic design; verify source licensing and GIS coordinate systems; then construct terrain, roads, water, buildings, biome layers, navigation landmarks and PBR surfaces. Use a species-aware 100+ tree-entry library and procedural foliage constraints where appropriate. Build editable assets in Blender and assemble/profile real-time worlds in UE5 when available. Preserve source references and user project files, and never claim a 100-tree asset library or playable map exists unless those files have actually been created and verified.
