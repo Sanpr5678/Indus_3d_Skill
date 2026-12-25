@@ -142,3 +142,7 @@ For substantial work, include:
 - Unreal Engine Rendering: https://dev.epicgames.com/documentation/en-us/unreal-engine/rendering
 - Unreal Engine Niagara: https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-visual-effects-in-niagara
 - Unreal Engine Lumen: https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine
+
+
+## Mandatory multi-tool orchestration — Manual 36
+For every substantial scene or asset task, also read `36-MULTI-TOOL-ORCHESTRATION-AND-SCENE-AWARE-PIPELINE-SELECTION.md`. Do not default to only Blender plus one extra tool. Decompose the complete scene into domains and discover every relevant installed/controllable tool and technique. Select all tools that materially help (no arbitrary maximum), coordinate dependencies and parallel work, and use multiple applications in one scene when appropriate. Detect PBR maps/material behavior, geometry methods, terrain/vegetation, lighting/rendering, VFX, physics/animation, audio, post and optimization from the brief. Do not force irrelevant tools or claim unavailable features. Verify each implementation and report tools actually used.
