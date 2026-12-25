@@ -44,3 +44,8 @@ A character is not production-ready just because a render looks attractive. It m
 - Adobe Substance Painter mesh-map baking: https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/baking/how-to-bake-mesh-maps
 - Unreal Engine FBX skeletal mesh pipeline: https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine
 - Unreal Engine character setup: https://dev.epicgames.com/documentation/unreal-engine/setting-up-a-character-in-unreal-engine?lang=en-US
+
+20. `20-WORLD-ENVIRONMENTS-ARCHITECTURE-INTERIORS-AND-LIGHTING.md`
+
+## Environment and architecture task routing
+For scenes, houses, interiors, architecture, Japanese settings, landscapes, cities, villages and all other scenery, read Manual 20. Also use Manual 18 for natural atmosphere and Manual 19 for tree and vegetation species. Plan floor plans/elevations or terrain layout, camera composition, circulation, set dressing, materials and motivated lighting before detailed modeling. Build and verify an actual Blender/UE5 scene when compatible tools are available; do not pass off a concept image or text prompt as a finished environment.
