@@ -140,3 +140,7 @@ For humanoid character creation or animation, read `INDUS-3D-ADVANCED-EXPANSION/
 
 ## Mandatory multi-mesh modeling and topology gate — Manual 38
 For modeling and scene assembly, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/38-MULTI-MESH-TRIANGLE-TOPOLOGY-AND-MESH-EDITING.md`. Do not default to a single mesh. Detect logical parts and choose multiple objects, mesh islands, linked duplicates, instances or one continuous surface deliberately. Use quad topology for editable/deforming work where useful and controlled triangulation for real-time output. Perform requested mesh deletion only on the identified target, preserve recoverable source geometry, and validate normals, holes, non-manifold edges, UVs, materials, pivots, hierarchy and triangle budgets. Report only operations actually executed and verified.
+
+
+## Indian and international scene intelligence — Manual 39
+For every scene, environment, map or level request, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/39-INDIAN-AND-INTERNATIONAL-ENVIRONMENT-SCENE-LIBRARY.md`. Detect whether the brief calls for an Indian regional environment, a named international region or a hybrid. Choose geographically and culturally coherent architecture, terrain, vegetation, materials, weather, sound and lighting; do not default to a Japanese garden or generic fantasy environment. Use multiple logical meshes and Blender/UE5 workflows as available. Record references and distinguish researched facts from fictional design.
