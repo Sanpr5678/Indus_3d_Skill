@@ -278,3 +278,4 @@ A single effect may legitimately pass through more than one stage (for example, 
 
 For every task, produce a compact matrix of **requirement → selected tool → output → receiving tool → verification**. Include only tools that perform a real stage. Mark the rest NOT NEEDED, UNAVAILABLE or BLOCKED with a short reason. The number 17 is the size of this shortlist, not a requirement to launch 17 applications for every scene.
 
+- Manual 37 — Complete Humanoid Skeleton, Full-Body Rigging and Animation System: `37-COMPLETE-HUMANOID-SKELETON-AND-ANIMATION-SYSTEM.md`. Use it whenever a humanoid character needs a full-body rig, finger/foot articulation, facial controls, IK/FK, animation clips or UE5 retargeting.
