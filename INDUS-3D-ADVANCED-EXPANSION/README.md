@@ -26,9 +26,10 @@ No manual claims that a model, render, rig or export exists unless the correspon
 
 The repository also includes the additive Character Studio AAA module at
 `CHARACTER-STUDIO-AAA/`. It contains its own `00-START-HERE.md` and
-`INDEX.md`, followed by manuals 01–18 covering character production,
+`INDEX.md`, followed by manuals 01–19 covering character production,
 advanced skeletons and deformation, Blender + Unreal Engine 5, vehicles,
-specialist 3D tools, and natural environments.
+specialist 3D tools, natural environments, tree biology, species recognition,
+procedural tree generation, bark and foliage materials, and vegetation workflows.
 
 Start with `CHARACTER-STUDIO-AAA/00-START-HERE.md` and follow its numbered
 read order. This module supplements the original expansion; it does not
