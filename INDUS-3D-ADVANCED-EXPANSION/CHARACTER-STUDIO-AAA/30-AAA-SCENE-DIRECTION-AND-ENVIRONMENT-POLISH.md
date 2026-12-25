@@ -160,3 +160,45 @@ Report actual files only: .blend, UE5 project/assets, textures, caches, camera r
 - Unreal Engine Environment Art: https://dev.epicgames.com/documentation/en-us/unreal-engine/environment-art-in-unreal-engine
 - Unreal Engine World Building: https://dev.epicgames.com/documentation/en-us/unreal-engine/world-building-in-unreal-engine
 - Unreal Engine Lumen: https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine
+
+
+## 15. Photogrammetry and scanned environment assets
+Use photogrammetry or high-quality scanned assets when they improve realism and fit the scene's art direction:
+- Hero scan candidates: a detailed vehicle, distinctive rocks, tree trunks/bark, roots, ground/road surfaces and unique natural formations.
+- Confirm the source asset's usage rights and record its source/license in the project manifest. Do not assume a web preview grants production or redistribution rights.
+- Inspect scan scale, orientation, color space, holes, floating fragments, duplicate surfaces, non-manifold areas and baked lighting before use.
+- Preserve the untouched source scan. Create a cleaned working copy, then retopologize or decimate for the intended use; keep a high-resolution source for baking.
+- Generate or validate albedo/base-color, normal, roughness and height/displacement maps. Remove baked shadows/highlights from base color where possible; avoid carrying scan lighting into a real-time material.
+- Create UVs and bake with a tested cage. Check seams, texel density, tangent basis and color management.
+- For trees, separate trunk/branch structure from foliage cards or foliage meshes when useful. Check silhouette, leaf translucency, wind response, pivot placement and LOD transitions.
+- For rocks, create a small family of related but non-identical shapes; vary scale, rotation and material response without obvious copy-paste repetition.
+- For a scanned car, inspect panel gaps, glass, tires, underbody, interior coverage and moving-part separation. A single fused scan is usually a visual reference/hero display asset, not automatically a riggable or drivable vehicle. Rebuild or separate functional parts when animation/gameplay requires them.
+- In Blender, keep raw scan, cleaned mesh, retopology, bake targets and final asset in clearly named collections. In UE5, validate import scale, Nanite/LOD suitability, collision, material response and streaming cost on the target platform.
+
+## 16. Road material depth: parallax occlusion mapping
+For close road shots, POM can add a view-dependent depth illusion to asphalt aggregate, shallow cracks and worn painted markings:
+- Use a calibrated height map; normal maps alone do not produce parallax displacement.
+- Keep the height amplitude subtle and consistent with the road's real scale. POM does not alter silhouette, collision or the physical road profile.
+- Use geometry or decals for deep potholes, broken edges, standing debris and cracks that must affect silhouette or gameplay.
+- Test grazing camera angles, UV seams, motion and distance transitions. Disable/reduce POM in distant LODs and low-cost quality tiers.
+- In UE5, use an implementation supported by the installed engine/material setup and profile its shader cost. In Blender, author and inspect the height source and use a renderer/material implementation that genuinely supports POM; do not label ordinary bump mapping as POM.
+- Provide a normal-map/decal fallback for platforms where POM is too expensive or unavailable.
+
+## 17. Environment reflection and vehicle mirror validation
+When a car is placed in a scene, its paint, glass and mirrors must respond to the surrounding world:
+- Validate reflections of the actual trees, rocks, road, sky and nearby structures, not just a studio environment.
+- Select Lumen, ray tracing, reflection captures, screen-space or planar reflection according to engine version, scene needs and hardware.
+- Treat mirrors separately from body reflections. A functional mirror needs a correctly oriented reflected camera/view or a suitable planar reflection solution; a glossy material alone is not enough.
+- Check off-screen objects, camera movement, reflection noise, clipping, update rate and performance.
+- Keep a lower-cost reflection fallback for mobile or constrained targets, and state what is approximated.
+
+## 18. Scanned assets + car/road polish review
+- [ ] Scan source and license/provenance are documented.
+- [ ] Original scan is preserved separately from cleaned/optimized assets.
+- [ ] Scale, UVs, textures, baked lighting and mesh defects are checked.
+- [ ] Tree and rock variants avoid obvious repetition and have appropriate LODs.
+- [ ] Scanned vehicle is separated/rebuilt where rigging or gameplay requires it.
+- [ ] Road POM is height-driven, subtle and not mistaken for real geometry.
+- [ ] Deep road damage uses geometry or decals where needed.
+- [ ] Car paint, windows and mirrors reflect the scene correctly at the intended quality tier.
+- [ ] Shader, texture, reflection and streaming costs are profiled.
