@@ -76,3 +76,7 @@ Manual 31 (`CHARACTER-STUDIO-AAA/31-AUTOMATIC-REQUIREMENT-DETECTION-AND-RENDER-T
 
 ## Voice casting and audio production
 Manual 32 adds automatic voice casting and audio production for films, games and animation. The companion JSON catalogue contains 215 internal profiles (100 Indian, 115 international). It supports role-based casting, multilingual accents, performance direction, TTS provider verification, lip-sync, localization, game audio, SFX, ambience, music and mixing. Internal profile IDs are casting descriptors, not provider API voice IDs.
+
+
+## Texture fidelity, physics, audio and interaction logic
+The Character Studio AAA module now includes Manual 33, `CHARACTER-STUDIO-AAA/33-TEXTURE-FIDELITY-PHYSICS-MODELING-AUDIO-AND-INTERACTION-LOGIC.md`. It adds a non-destructive source-texture preservation policy, native-resolution sharpness diagnosis, UV/texel density/mipmap/streaming guidance, water physics and interactions, detailed object/hair/headwear modeling, layered environmental soundscapes and event-driven logic. All previous files remain intact.
