@@ -40,3 +40,6 @@ The module follows established workflows documented by Blender Studio, Blender M
 - [20 — World Environments, Architecture, Interiors and Lighting](20-WORLD-ENVIRONMENTS-ARCHITECTURE-INTERIORS-AND-LIGHTING.md)
 
 - [21 — Five AI Specialists for Reference-Driven 3D Production](21-FIVE-AI-REFERENCE-DRIVEN-3D-SPECIALISTS.md)
+
+
+- [22 — 17-Tool Installer, Detection and Setup System](22-17-TOOL-INSTALLER-AND-SETUP.md)
