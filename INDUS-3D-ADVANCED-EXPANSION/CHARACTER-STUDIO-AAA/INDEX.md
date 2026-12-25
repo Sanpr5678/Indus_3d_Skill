@@ -38,3 +38,5 @@ The module follows established workflows documented by Blender Studio, Blender M
 - [19 — Tree Biology, Procedural Modeling and Tree Textures](19-TREE-BIOLOGY-PROCEDURAL-MODELING-AND-TEXTURES.md)
 
 - [20 — World Environments, Architecture, Interiors and Lighting](20-WORLD-ENVIRONMENTS-ARCHITECTURE-INTERIORS-AND-LIGHTING.md)
+
+- [21 — Five AI Specialists for Reference-Driven 3D Production](21-FIVE-AI-REFERENCE-DRIVEN-3D-SPECIALISTS.md)
