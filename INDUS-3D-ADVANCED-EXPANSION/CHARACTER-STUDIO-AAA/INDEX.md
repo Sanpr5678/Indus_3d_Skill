@@ -32,3 +32,5 @@ The module follows established workflows documented by Blender Studio, Blender M
 - [16 — Vehicles: Trains, Aircraft, Horses and Bikes](16-vehicles-trains-aircraft-and-bikes.md)
 
 - [17 — AAA 3D Production Tools Ecosystem](17-AAA-3D-TOOLS-ECOSYSTEM.md)
+
+- [18 — Natural Environments and Atmosphere](18-NATURAL-ENVIRONMENTS-AND-ATMOSPHERE.md)
