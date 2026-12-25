@@ -24,6 +24,7 @@ Guide an assistant through a complete character-art workflow from reference rese
 16. `16-vehicles-trains-aircraft-horses-and-bikes.md`
 17. `17-AAA-3D-TOOLS-ECOSYSTEM.md`
 18. `18-NATURAL-ENVIRONMENTS-AND-ATMOSPHERE.md`
+19. `19-TREE-BIOLOGY-PROCEDURAL-MODELING-AND-TEXTURES.md`
 
 ## Required operating behavior
 - First inspect the installed application, version, available plugins, scripting API and export options. Do not assume Blender, Maya, ZBrush, Substance Painter, Unreal or any paid tool is installed.
