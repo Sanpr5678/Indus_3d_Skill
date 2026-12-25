@@ -80,3 +80,7 @@ Manual 32 adds automatic voice casting and audio production for films, games and
 
 ## Texture fidelity, physics, audio and interaction logic
 The Character Studio AAA module now includes Manual 33, `CHARACTER-STUDIO-AAA/33-TEXTURE-FIDELITY-PHYSICS-MODELING-AUDIO-AND-INTERACTION-LOGIC.md`. It adds a non-destructive source-texture preservation policy, native-resolution sharpness diagnosis, UV/texel density/mipmap/streaming guidance, water physics and interactions, detailed object/hair/headwear modeling, layered environmental soundscapes and event-driven logic. All previous files remain intact.
+
+
+## Comprehensive game and film sound-effects library
+Manual 34, `CHARACTER-STUDIO-AAA/34-COMPREHENSIVE-GAME-AND-FILM-SOUND-EFFECTS-LIBRARY.md`, adds a wide sound-effects taxonomy for game and film production: cars and all major vehicle families, horses and animals, footsteps and character Foley, fictional prop/action effects, material impacts, doors and machines, natural/urban/indoor environments, weather, water, UI, dialogue, crowds and cinematic transitions. It also defines event logic, sound variations, cue sheets, naming, licensing, mixing and QA.
