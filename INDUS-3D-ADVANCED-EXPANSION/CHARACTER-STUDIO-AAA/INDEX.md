@@ -96,3 +96,9 @@ Manual 33 covers non-destructive preservation of source texture packs, close-up 
 - [34 — Comprehensive Game and Film Sound-Effects Library](34-COMPREHENSIVE-GAME-AND-FILM-SOUND-EFFECTS-LIBRARY.md)
 
 Manual 34 expands audio coverage across vehicles, horses, animals, character Foley, footsteps, fictional game/film prop effects, impacts, doors, machinery, environments, weather, water, crowds, dialogue, UI and cinematic transitions. It includes event architecture, anti-repetition, spatialization, naming, mixing and QA.
+
+
+## Map intelligence and procedural world building
+- [35 — Map Intelligence, Real-World Reference Analysis and Procedural World Building](35-MAP-INTELLIGENCE-REAL-WORLD-REFERENCE-AND-PROCEDURAL-WORLD-BUILDING.md)
+
+Manual 35 teaches reference-led map understanding, GIS/elevation preparation, terrain, roads, water, buildings, biome design, a 100+ tree-entry asset library, species-aware foliage placement, PBR textures, Blender/UE5 integration, navigation, optimization, licensing and QA.
