@@ -136,3 +136,7 @@ For every substantial 3D request, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-ST
 ## Mandatory full-body animation gate
 For humanoid character creation or animation, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/37-COMPLETE-HUMANOID-SKELETON-AND-ANIMATION-SYSTEM.md` alongside Manuals 07, 11, 13 and 14. Verify the complete required bone groups, finger chains, feet, facial setup, control rig, skin weights and animation QA before claiming completion.
 
+
+
+## Mandatory multi-mesh modeling and topology gate — Manual 38
+For modeling and scene assembly, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/38-MULTI-MESH-TRIANGLE-TOPOLOGY-AND-MESH-EDITING.md`. Do not default to a single mesh. Detect logical parts and choose multiple objects, mesh islands, linked duplicates, instances or one continuous surface deliberately. Use quad topology for editable/deforming work where useful and controlled triangulation for real-time output. Perform requested mesh deletion only on the identified target, preserve recoverable source geometry, and validate normals, holes, non-manifold edges, UVs, materials, pivots, hierarchy and triangle budgets. Report only operations actually executed and verified.
