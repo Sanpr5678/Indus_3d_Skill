@@ -58,3 +58,10 @@ For tasks involving specialist DCC, sculpting, texturing, cloth, procedural tool
 - `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/17-AAA-3D-TOOLS-ECOSYSTEM.md`
 
 Select only the tools needed for the task. The specialist ecosystem includes ZBrush, 3ds Max, Maya, Substance 3D Painter, Substance 3D Designer, Marvelous Designer, Houdini, Marmoset Toolbag, SpeedTree, Gaea, World Creator, RealityCapture/RealityScan, Cinema 4D, DaVinci Resolve and Nuke. Blender + Unreal Engine 5 remain the core foundation. Preserve native editable files, verify interchange in the receiving application, and check current software versions, feature support and licensing before committing to a pipeline.
+
+
+## Natural environments and atmosphere
+For requests involving forests, jungles, mountains, rivers, lakes, waterfalls, vegetation, warm environments, weather, natural lighting or cinematic landscapes, also read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/18-NATURAL-ENVIRONMENTS-AND-ATMOSPHERE.md`
+
+Use the dedicated workflows for noise displacement, procedural modeling, fractal branching, instancing, PBR materials, weathering, ambient occlusion, water refraction, caustics, subsurface scattering, wind simulation, volumetric light, global illumination, depth of field and color grading. Combine Blender procedural authoring with UE5 environment, foliage/PCG, water, atmosphere, lighting and post-process systems as supported by the installed versions. Preserve scene readability and profile performance; do not stack effects indiscriminately.
