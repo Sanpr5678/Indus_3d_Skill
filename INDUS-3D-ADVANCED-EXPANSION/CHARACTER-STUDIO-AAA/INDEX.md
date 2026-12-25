@@ -43,3 +43,12 @@ The module follows established workflows documented by Blender Studio, Blender M
 
 
 - [22 — 17-Tool Installer, Detection and Setup System](22-17-TOOL-INSTALLER-AND-SETUP.md)
+
+
+## Reference and validation systems
+- [23 — Reference Analysis, Camera Matching and Visual Comparison](23-REFERENCE-ANALYSIS-AND-COMPARISON.md)
+- [24 — Automated Blender QA and Production Validation](24-AUTOMATED-BLENDER-QA-AND-VALIDATION.md)
+
+## Utility scripts
+- `../../tools/compare_reference.py` — create a four-panel reference/render comparison board (requires Pillow).
+- `../../tools/blender_qa.py` — create a read-only JSON audit from Blender's bundled Python.
