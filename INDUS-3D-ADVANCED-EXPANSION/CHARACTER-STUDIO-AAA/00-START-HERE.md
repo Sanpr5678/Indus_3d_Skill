@@ -107,3 +107,9 @@ Use `voice-catalog/indus-voice-profiles.json` for 215 internal casting profiles 
 
 ## Texture, water, detailed assets, sound and logic routing
 For every relevant asset or scene task, read Manual 33. Preserve original texture-pack images; never delete or overwrite source images to make previews or runtime copies. Diagnose zoom blur through source resolution, UV coverage, texel density, mipmaps, filtering, compression and streaming. Automatically plan water physics, floating/splash/ripple interactions, detailed props, hair/groom/cards, caps/headwear, environmental ambience (including birds), surface-specific footsteps, Foley, and event/state-driven gameplay logic. Select Blender, Unreal Engine 5 or specialist tools by actual availability and verify results rather than claiming untested features.
+
+
+34. `34-COMPREHENSIVE-GAME-AND-FILM-SOUND-EFFECTS-LIBRARY.md`
+
+## Mandatory full sound-effects coverage
+For every game, movie, animation, trailer or cinematic scene, read Manual 34 with Manuals 32 and 33. Automatically identify all relevant audio: car/vehicle start-idle-acceleration-braking and movement; horse gait, hoof surfaces and vocalizations; animal/bird calls; character footsteps, breathing, clothing and gear; doors, objects, machines and material impacts; fictional game/film prop effects; weather, water, nature, crowds, interiors, UI and transitions. Build state-aware event triggers, variations, spatial audio, cue sheets and separate mix buses. Count actual recordings/generated files separately from planned events and never describe placeholders as finished sound.
