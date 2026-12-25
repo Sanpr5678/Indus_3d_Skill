@@ -72,3 +72,10 @@ For any request involving an individual tree, tree species, forests, orchards, j
 - `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/19-TREE-BIOLOGY-PROCEDURAL-MODELING-AND-TEXTURES.md`
 
 Identify the tree's species or clearly state when it is only a visual approximation. Use species-specific crown silhouette, trunk taper, root architecture, branch hierarchy, leaf/needle/frond arrangement, bark, season and habitat. Apply the manual's L-system/fractal guidance, Geometry Nodes/SpeedTree/Houdini options, instancing, PBR bark and foliage maps, weathering, wind hierarchy, biome placement, LOD and UE5 validation. Do not use generic repeated green spheres as tree foliage, and do not claim texture files are included when the manual only links reference sources.
+
+
+## World environments, architecture, interiors and lighting
+For any request involving a complete game scene, house, building, room, interior, street, city, village, Japanese environment, global architecture, biome, scenery, landscape or cinematic background, also read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/20-WORLD-ENVIRONMENTS-ARCHITECTURE-INTERIORS-AND-LIGHTING.md`
+
+Do not treat scene creation as simply placing a car or character on a flat ground plane. Plan terrain/site layout, floor plans and elevations, architecture, circulation, set dressing, material variation, camera composition and motivated lighting. For Japanese environments, distinguish regional architecture, gardens, shrines, temples, streets and seasons using dedicated references; do not rely on generic torii/cherry-blossom clichés. For all other scenery, select a coherent biome, region and architectural tradition. Use Blender for editable modeling and UE5 for real-time environment assembly, lighting and world systems where available. Read Manual 18 for atmosphere and Manual 19 for tree/vegetation species. Validate actual scale, lighting, composition, playability and performance before claiming completion.
