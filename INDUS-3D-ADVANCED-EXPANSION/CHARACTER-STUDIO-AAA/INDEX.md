@@ -36,3 +36,5 @@ The module follows established workflows documented by Blender Studio, Blender M
 - [18 — Natural Environments and Atmosphere](18-NATURAL-ENVIRONMENTS-AND-ATMOSPHERE.md)
 
 - [19 — Tree Biology, Procedural Modeling and Tree Textures](19-TREE-BIOLOGY-PROCEDURAL-MODELING-AND-TEXTURES.md)
+
+- [20 — World Environments, Architecture, Interiors and Lighting](20-WORLD-ENVIRONMENTS-ARCHITECTURE-INTERIORS-AND-LIGHTING.md)
