@@ -84,3 +84,9 @@ Manual 31 is the cross-project decision layer. It automatically selects relevant
 - [215 multilingual internal voice profiles — JSON catalogue](voice-catalog/indus-voice-profiles.json)
 
 Use this system for film, game, animation, dialogue, narration, sound design, localization and lip-sync. The catalogue contains 100 Indian and 115 international casting profiles. Verify external provider IDs before TTS use.
+
+
+## Texture, physics, modeling, audio and interaction systems
+- [33 — Texture Fidelity, Water Physics, Detailed Modeling, Soundscapes and Interaction Logic](33-TEXTURE-FIDELITY-PHYSICS-MODELING-AUDIO-AND-INTERACTION-LOGIC.md)
+
+Manual 33 covers non-destructive preservation of source texture packs, close-up texture sharpness, UV/texel density/mipmaps/streaming, water simulation and object interaction, detailed object modeling, hair and cap construction, layered environmental audio (birds, footsteps, surfaces, weather, Foley), and event/state-driven gameplay logic.
