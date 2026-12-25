@@ -84,3 +84,7 @@ The Character Studio AAA module now includes Manual 33, `CHARACTER-STUDIO-AAA/33
 
 ## Comprehensive game and film sound-effects library
 Manual 34, `CHARACTER-STUDIO-AAA/34-COMPREHENSIVE-GAME-AND-FILM-SOUND-EFFECTS-LIBRARY.md`, adds a wide sound-effects taxonomy for game and film production: cars and all major vehicle families, horses and animals, footsteps and character Foley, fictional prop/action effects, material impacts, doors and machines, natural/urban/indoor environments, weather, water, UI, dialogue, crowds and cinematic transitions. It also defines event logic, sound variations, cue sheets, naming, licensing, mixing and QA.
+
+
+## Map intelligence and world-building — Manual 35
+Manual 35, `CHARACTER-STUDIO-AAA/35-MAP-INTELLIGENCE-REAL-WORLD-REFERENCE-AND-PROCEDURAL-WORLD-BUILDING.md`, adds a complete reference-led map and environment pipeline: map/satellite/topographic analysis, GIS and elevation preparation, terrain, road networks, water and drainage, buildings and landmarks, biome-aware 100+ tree entries, procedural foliage placement, PBR ground/vegetation textures, Blender + UE5 integration, navigation, optimization, licensing and validation. It preserves source references and distinguishes real asset counts from written specifications.
