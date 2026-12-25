@@ -34,3 +34,9 @@ procedural tree generation, bark and foliage materials, and vegetation workflows
 Start with `CHARACTER-STUDIO-AAA/00-START-HERE.md` and follow its numbered
 read order. This module supplements the original expansion; it does not
 replace the original archive or existing manuals.
+
+
+## World environments, architecture and lighting
+The additive `CHARACTER-STUDIO-AAA/` module now also includes Manual 20:
+`20-WORLD-ENVIRONMENTS-ARCHITECTURE-INTERIORS-AND-LIGHTING.md`.
+It covers global scenery and biomes, Japanese architecture and gardens, regional building systems, houses, floor plans, interiors, furniture, materials, lighting design, composition, Blender and Unreal Engine 5 environment workflows. Read it alongside Manuals 18 and 19 for atmosphere, trees and vegetation.
