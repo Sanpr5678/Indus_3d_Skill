@@ -77,3 +77,10 @@ Manual 30 strengthens composition, scene storytelling, blockout, spatial logic, 
 - [31 — Automatic Requirement Detection and Render-Technique Orchestration](31-AUTOMATIC-REQUIREMENT-DETECTION-AND-RENDER-TECHNIQUE-ORCHESTRATION.md)
 
 Manual 31 is the cross-project decision layer. It automatically selects relevant scans, shaders, materials, lighting, shadows, reflections, vegetation, water, simulations, VFX, camera effects, quality tiers and validation steps for any subject. It supplements—not replaces—the specialist manuals.
+
+
+## Voice and audio production
+- [32 — Voice Casting and Audio Production](32-VOICE-CASTING-AND-AUDIO-PRODUCTION.md)
+- [215 multilingual internal voice profiles — JSON catalogue](voice-catalog/indus-voice-profiles.json)
+
+Use this system for film, game, animation, dialogue, narration, sound design, localization and lip-sync. The catalogue contains 100 Indian and 115 international casting profiles. Verify external provider IDs before TTS use.
