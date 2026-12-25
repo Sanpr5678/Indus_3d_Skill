@@ -44,3 +44,7 @@ It covers global scenery and biomes, Japanese architecture and gardens, regional
 
 ## Five AI specialists for reference-driven production
 The Character Studio AAA module now includes Manual 21, `CHARACTER-STUDIO-AAA/21-FIVE-AI-REFERENCE-DRIVEN-3D-SPECIALISTS.md`. It defines five coordinated role-based AI specialists for reference analysis, 3D geometry planning, Blender asset creation, materials and lighting, and rigging/animation/UE5 integration and QA. They are operating roles, not five separately installed AI models unless the platform provides actual multi-agent execution.
+
+
+## 17-tool installation and setup
+The Character Studio AAA module includes Manual 22, `CHARACTER-STUDIO-AAA/22-17-TOOL-INSTALLER-AND-SETUP.md`. It documents official publisher links for the 17-tool ecosystem, environment detection, compatibility and licence checks, installation approval, verification, AI-control status and task-based installation priorities. It does not imply every tool is installed automatically or supported on every machine.
