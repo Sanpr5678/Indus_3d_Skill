@@ -79,3 +79,9 @@ For every reference-driven task, use Manual 23 to separate observed evidence fro
 - Cars, sports cars, supercars, hypercars, sedans, SUVs, pickups, vans, buses, trucks, race/rally cars and motorcycles: read Manual 26, plus Manual 16 for trains, aircraft and bike-specific workflows.
 - Humans, NPCs, heroes, civilians, workers, stylized characters, fantasy/sci-fi characters and creatures: read Manual 27, plus the relevant anatomy, rigging and reference manuals.
 - Fictional game firearm-like props and katana-inspired decorative props: read Manual 28. Keep these assets clearly nonfunctional; the manual is limited to visual art, materials, attachment and animation.
+
+
+29. `29-AAA-VFX-AND-SIMULATION-STUDIO.md`
+
+## VFX and simulation task routing
+For environmental particles, petals/leaves, dust, fireflies, rain, snow, fog, water, smoke/mist, stylized magic, energy effects, trails, surface interactions, simulation or cinematic compositing, read Manual 29. Choose Blender Geometry Nodes, supported fluid/smoke tools and compositor, or UE5 Niagara according to the task and installed versions. Prototype at the intended camera scale, build reusable controls and quality tiers, validate animation/caches/bounds, and profile the target platform. Manual 29 is for visual production and fictional effects; do not present a design recipe as a tested system or finished asset.
