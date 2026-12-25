@@ -52,3 +52,12 @@ The module follows established workflows documented by Blender Studio, Blender M
 ## Utility scripts
 - `../../tools/compare_reference.py` — create a four-panel reference/render comparison board (requires Pillow).
 - `../../tools/blender_qa.py` — create a read-only JSON audit from Blender's bundled Python.
+
+
+## Specialist asset creation systems
+- [25 — AAA Horse Creation System](25-AAA-HORSE-CREATION-SYSTEM.md)
+- [26 — AAA Vehicle and Car Engineering Art System](26-AAA-VEHICLE-AND-CAR-ENGINEERING-SYSTEM.md)
+- [27 — AAA Human Character and Creature Factory](27-AAA-HUMAN-CHARACTER-AND-CREATURE-FACTORY.md)
+- [28 — Game Weapon and Katana Prop Art](28-GAME-WEAPON-AND-KATANA-PROP-ART.md)
+
+Manual 28 is limited to fictional, nonfunctional game/animation props and decorative katana-inspired art.
