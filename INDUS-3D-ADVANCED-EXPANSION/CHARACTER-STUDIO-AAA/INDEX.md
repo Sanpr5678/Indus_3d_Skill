@@ -90,3 +90,9 @@ Use this system for film, game, animation, dialogue, narration, sound design, lo
 - [33 — Texture Fidelity, Water Physics, Detailed Modeling, Soundscapes and Interaction Logic](33-TEXTURE-FIDELITY-PHYSICS-MODELING-AUDIO-AND-INTERACTION-LOGIC.md)
 
 Manual 33 covers non-destructive preservation of source texture packs, close-up texture sharpness, UV/texel density/mipmaps/streaming, water simulation and object interaction, detailed object modeling, hair and cap construction, layered environmental audio (birds, footsteps, surfaces, weather, Foley), and event/state-driven gameplay logic.
+
+
+## Comprehensive game and film sound library
+- [34 — Comprehensive Game and Film Sound-Effects Library](34-COMPREHENSIVE-GAME-AND-FILM-SOUND-EFFECTS-LIBRARY.md)
+
+Manual 34 expands audio coverage across vehicles, horses, animals, character Foley, footsteps, fictional game/film prop effects, impacts, doors, machinery, environments, weather, water, crowds, dialogue, UI and cinematic transitions. It includes event architecture, anti-repetition, spatialization, naming, mixing and QA.
