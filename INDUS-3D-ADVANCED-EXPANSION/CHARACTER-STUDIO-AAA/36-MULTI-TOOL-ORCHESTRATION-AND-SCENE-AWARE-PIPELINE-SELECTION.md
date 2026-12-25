@@ -221,3 +221,60 @@ After production, report:
 
 ## Core rule
 Use as many relevant tools and techniques as the specific scene genuinely needs, including multiple tools in one scene. Do not stop at one or two by habit. Do not force irrelevant tools. Detect, select, coordinate, implement, verify and report.
+
+## 12. Validated 17-tool shortlist: correct role, correct hand-off
+
+Use this shortlist as a specialist toolbox, not as a mandatory stack. The assistant must choose tools by the work required and the actual installed/controllable environment.
+
+| # | Tool | Correct primary role | Use it when | Do not select it just for |
+|---:|---|---|---|---|
+| 1 | Blender | General 3D creation hub: modeling, sculpting, UVs, rigging, animation, Geometry Nodes, materials and rendering | Editable assets, procedural work, scene assembly or offline renders are needed | Treating it as a replacement for every specialist pipeline |
+| 2 | Unreal Engine 5 | Real-time engine: world assembly, gameplay, lighting, physics, animation integration, Niagara, profiling and packaging | The deliverable is an interactive/game-ready real-time scene or cinematic | Offline-only modeling tasks that do not need an engine |
+| 3 | ZBrush | High-resolution organic sculpting and detail transfer | Hero characters, creatures, anatomy, ornamental organic forms or sculpted damage need detail beyond practical base-mesh workflows | Routine low-poly props or simple hard-surface parts |
+| 4 | 3ds Max | Hard-surface, architectural and production modeling workflows | The project/team pipeline or specialist modeling task benefits from it | A duplicate modeling pass when Blender already meets the need |
+| 5 | Maya | Character rigging, animation and studio interchange workflows | Complex character animation, established Maya rigs or pipeline compatibility require it | Automatically duplicating Blender rigging/animation |
+| 6 | Substance 3D Painter | Mesh-aware PBR texture painting and baking workflows | Unique assets need hand-authored wear, masks, layered materials or texture sets | Procedural tileable material authoring as its only job |
+| 7 | Substance 3D Designer | Node-based procedural material and texture authoring | Reusable tileable surfaces, parameterized material families, masks and generators are needed | Painting unique mesh-specific details better suited to Painter |
+| 8 | Marvelous Designer | Pattern-based garment design and cloth simulation | Clothing, layered fabric, folds, curtains or upholstery need a garment-first workflow | Every cloth object, especially simple rigid accessories |
+| 9 | Houdini | Procedural 3D, simulation and technical VFX authoring | Complex destruction, fluids, pyro, crowds, procedural assets, terrain processing or repeatable simulations are required | Basic real-time particles that UE5 Niagara can handle directly |
+| 10 | Marmoset Toolbag | Baking, bake inspection and presentation rendering | A dedicated bake/review stage or fast asset presentation is useful | Mandatory extra rendering when Blender/engine validation is sufficient |
+| 11 | SpeedTree | Production vegetation authoring | Distinct tree species, branch structure, leaf systems, wind behavior and vegetation LODs are needed | Grass/rocks or every small plant where engine foliage or procedural scattering is enough |
+| 12 | Gaea | Node-based terrain and erosion authoring | High-quality terrain heightfields, erosion, masks and terrain variants are needed | Interior/urban-only scenes or simple flat ground |
+| 13 | World Creator | Procedural terrain and landscape generation | Its terrain workflow, iteration speed or export pipeline best fits the landscape task | Running alongside Gaea by default; choose one or combine only for a clear hand-off |
+| 14 | RealityCapture / RealityScan | Photogrammetry and reality capture | Source photos/scans must become measured or reference 3D assets | Inventing geometry when no scan/reference capture is required |
+| 15 | Cinema 4D | Motion graphics, procedural design and selected animation workflows | Motion-design graphics, branded visualization or a C4D-specific project pipeline is requested | Core game asset creation when Blender/UE5 already fit better |
+| 16 | DaVinci Resolve | Editorial, color grading, finishing and audio post | A rendered sequence needs editing, grade, mix or delivery mastering | Modeling, simulation or in-engine VFX authoring |
+| 17 | Nuke | Node-based compositing and shot finishing | Multi-pass VFX, CG/live-action integration, deep compositing or complex shot work is required | Simple cuts/grades that Resolve or Blender Compositor can finish |
+
+### 12.1 VFX routing: distinguish authoring, real-time playback and compositing
+
+VFX is not one generic tool category. Detect the effect and route each stage separately:
+
+- **Houdini:** author complex procedural simulations and reusable effects (for example, destruction, fluid/pyro or large procedural effects) when its simulation control is justified.
+- **Blender:** create smaller procedural effects, Geometry Nodes setups, simulations and offline compositing when Blender's available features meet the brief.
+- **Unreal Engine 5 Niagara:** implement and tune real-time particles/effects inside the game or real-time scene. Niagara is an Unreal Engine system, not a separate application in the 17-tool count.
+- **Unreal Engine materials:** handle shader-driven real-time effects such as dissolves, distortion, emissive patterns, wetness and suitable surface effects.
+- **Nuke:** composite rendered passes and integrate CG elements into shots; it does not replace the simulation authoring stage.
+- **DaVinci Resolve:** edit, grade and finish the sequence; it does not replace Houdini/Niagara simulation authoring.
+
+A single effect may legitimately pass through more than one stage (for example, Houdini simulation/cache → Unreal integration or Nuke compositing), but only when the deliverable needs those stages. Do not route every effect through all tools.
+
+### 12.2 Correct PBR hand-off
+
+- Use **Substance Designer** for reusable procedural surface families and **Substance Painter** for unique mesh-aware painting; they complement rather than duplicate each other.
+- Bake or generate only the maps the target material actually uses. Common maps include Base Color, Roughness, Metallic, Normal and optional Height, Ambient Occlusion, Opacity, Emissive, and physically justified Subsurface/Transmission data.
+- Keep channel packing and texture formats consistent with the receiving engine/project. Confirm color-space settings (color data versus non-color data) and normal-map convention.
+- Inspect the material in the target renderer/engine under neutral lighting and final scene lighting. A texture set is not validated merely because it exported successfully.
+- Never claim a PBR workflow is implemented from a text prompt alone: inspect the actual texture files, shader/material graph and rendered result.
+
+### 12.3 Terrain and vegetation hand-off
+
+- Select **Gaea OR World Creator** as the primary terrain authoring tool unless a specific complementary operation justifies both.
+- Use **SpeedTree** for authored tree assets when species-level branch/leaf design and wind behavior matter; use Blender Geometry Nodes or UE5 PCG/Foliage for procedural placement and distribution.
+- Use GIS/DEM sources for geographic accuracy where needed; terrain generators shape terrain but do not independently establish real-world geographic correctness.
+- Import terrain, masks, vegetation and materials into UE5 only after scale, axes, resolution, origin and coordinate conventions are verified.
+
+### 12.4 Final routing rule
+
+For every task, produce a compact matrix of **requirement → selected tool → output → receiving tool → verification**. Include only tools that perform a real stage. Mark the rest NOT NEEDED, UNAVAILABLE or BLOCKED with a short reason. The number 17 is the size of this shortlist, not a requirement to launch 17 applications for every scene.
+
