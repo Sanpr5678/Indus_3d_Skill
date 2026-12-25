@@ -62,3 +62,7 @@ The Character Studio AAA module now includes four additional specialist manuals:
 - Manual 28: fictional nonfunctional game prop art for firearm-like props and katana-inspired decorative props. It excludes real-world construction and operational guidance.
 
 All four manuals are additive. Existing archive files and previous manuals remain unchanged.
+
+
+## AAA VFX and simulation
+The Character Studio AAA module now includes Manual 29, `CHARACTER-STUDIO-AAA/29-AAA-VFX-AND-SIMULATION-STUDIO.md`. It adds workflows for Blender Geometry Nodes, fluid/smoke simulations and compositing; UE5 Niagara emitters and systems; environmental particles, weather, water, stylized magical effects, trails, optimization tiers and production QA. It is an additive guide and does not replace existing manuals.
