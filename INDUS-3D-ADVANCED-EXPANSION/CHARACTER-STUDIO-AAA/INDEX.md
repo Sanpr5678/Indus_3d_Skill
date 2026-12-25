@@ -61,3 +61,9 @@ The module follows established workflows documented by Blender Studio, Blender M
 - [28 — Game Weapon and Katana Prop Art](28-GAME-WEAPON-AND-KATANA-PROP-ART.md)
 
 Manual 28 is limited to fictional, nonfunctional game/animation props and decorative katana-inspired art.
+
+
+## VFX and simulation system
+- [29 — AAA VFX and Simulation Studio](29-AAA-VFX-AND-SIMULATION-STUDIO.md)
+
+Manual 29 covers Blender procedural effects and simulations, Unreal Engine 5 Niagara, environmental particles, weather, water, smoke/mist, stylized magic, motion trails, compositing, scalability and QA.
