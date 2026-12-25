@@ -51,3 +51,7 @@ For Blender projects, read Character Studio AAA Manual 24 and run `tools/blender
 - Fictional firearm-like props and katana-inspired decorative props: read Manual 28. Keep them nonfunctional visual assets; do not add real-world construction or operation details.
 
 The universal production gates still apply: reference → blockout → structure → surface → motion → validation → verified delivery. Preserve every existing source file and checkpoint.
+
+
+## VFX and simulation routing — Manual 29
+For scene atmosphere, particles, weather, water, smoke/mist, fictional fire-like visuals, magical effects, trails, simulation or cinematic compositing, read Character Studio AAA Manual 29. Select Blender Geometry Nodes, supported Blender simulations and compositor, or UE5 Niagara based on the actual shot and target platform. Prototype at camera scale, layer effects intentionally, expose artist controls, validate caches/bounds/loops, profile overdraw and simulation cost, and test quality tiers on target hardware. Keep source files and dependencies; never report an uncreated or untested effect as complete.
