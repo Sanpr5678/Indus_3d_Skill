@@ -125,3 +125,7 @@ For any map, open-world level, landscape, road network, forest, city, village, r
 
 ## Mandatory whole-scene multi-tool routing
 For every substantial 3D scene or asset task, read Manual 36. First inspect the entire brief and split it into domains; then discover all relevant tools and techniques, not just the first one or two familiar applications. Use multiple tools in the same scene when useful: e.g. terrain/GIS + procedural vegetation + PBR texturing + Blender + UE5 + Niagara + audio, or architecture + Substance materials + cloth + lighting/rendering. Automatically detect PBR maps and shaders, geometry, lighting, VFX, simulation, animation, audio and optimization needs. No arbitrary maximum tool count, but no irrelevant tools. Check actual availability, coordinate dependencies, preserve original files, and verify/report real implementation.
+
+## Manual 37 — Complete Humanoid Animation
+Read `37-COMPLETE-HUMANOID-SKELETON-AND-ANIMATION-SYSTEM.md` whenever a character must be rigged or animated. It is the detailed full-body skeleton and animation quality gate: complete torso, arms, hands/fingers, legs/feet, face, animator controls, skinning, motion tests and Blender-to-UE5 handoff. Do not call a character animation-ready just because a basic body rig exists.
+
