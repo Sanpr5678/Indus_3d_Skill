@@ -55,3 +55,6 @@ The universal production gates still apply: reference → blockout → structure
 
 ## VFX and simulation routing — Manual 29
 For scene atmosphere, particles, weather, water, smoke/mist, fictional fire-like visuals, magical effects, trails, simulation or cinematic compositing, read Character Studio AAA Manual 29. Select Blender Geometry Nodes, supported Blender simulations and compositor, or UE5 Niagara based on the actual shot and target platform. Prototype at camera scale, layer effects intentionally, expose artist controls, validate caches/bounds/loops, profile overdraw and simulation cost, and test quality tiers on target hardware. Keep source files and dependencies; never report an uncreated or untested effect as complete.
+
+## AAA scene direction and environment polish — Manual 30
+For any scene-building or scene-polish task, read Manual 30 alongside Manual 20. Establish the art direction and reference board, prove the greybox and camera composition before detail, build macro/meso/micro layers, use purposeful set dressing and material breakup, light with motivated sources, and validate camera routes, gameplay scale and target performance. Use Manuals 18/19 for atmosphere and vegetation, Manual 23 for reference comparisons and Manual 29 for VFX. Preserve original project files and distinguish a concept from a verified scene deliverable.
