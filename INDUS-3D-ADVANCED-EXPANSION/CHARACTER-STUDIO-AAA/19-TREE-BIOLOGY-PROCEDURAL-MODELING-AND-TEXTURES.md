@@ -363,3 +363,56 @@ Image attribution and licensing must be retained when images are redistributed. 
 - University of Florida IFAS — How to Identify a Tree: https://ask.ifas.ufl.edu/publication/FR296
 
 Check documentation against the exact installed software version before implementation.
+
+
+## 15. Downloadable texture and production resource library
+
+The links below are direct asset pages where the artist can select a resolution and download the maps. They are external resources, not files bundled into this Git repository. The listed ambientCG and Poly Haven assets are CC0 according to their asset pages; still retain a small local asset manifest with the exact source URL, asset name, download date and licence for project tracking.
+
+### Bark PBR texture downloads
+
+- [ambientCG — Bark 001](https://ambientcg.com/view?id=Bark001): bark material; 1K/2K/4K JPG and PNG ZIP options. CC0. Good lightweight starter bark set.
+- [ambientCG — Bark 002](https://ambientcg.com/view?id=Bark002): dark/smooth tree wood bark variation. CC0.
+- [ambientCG — Bark 004](https://ambientcg.com/view?id=Bark004): light/smooth bark variation. CC0.
+- [ambientCG — Bark 014](https://ambientcg.com/view?id=Bark014): photogrammetry bark surface; 1K/2K/4K/8K options. CC0.
+- [ambientCG — Bark 015](https://ambientcg.com/view?id=Bark015): layered, rough, aged bark; 1K/2K/4K/8K options. CC0.
+- [ambientCG — Bark 016](https://ambientcg.com/view?id=Bark016): mossy bark surface; choose resolution based on memory and platform. CC0.
+- [Poly Haven — Tree Bark 03](https://polyhaven.com/a/tree_bark_03): high-detail bark material with AO, diffuse/base colour, displacement, normal and roughness maps; CC0. The full download is large, so do not add it to the core Skill ZIP by default.
+
+### Leaf and foliage texture downloads
+
+- [ambientCG — Leaf 001](https://ambientcg.com/view?id=Leaf001): leaf material set; 1K/2K/4K options. CC0.
+- [ambientCG — Leaf Set 004](https://ambientcg.com/view?id=LeafSet004): green leaf surface/leaf set. CC0.
+- [ambientCG — Leaf Set 027](https://ambientcg.com/view?id=LeafSet027): green and autumn-coloured leaf set; 1K/2K/4K/8K options. CC0.
+
+### What to download for a practical starter kit
+
+For a compact first tree-texture library, download:
+1. Bark 001 at 2K JPG for a general bark material.
+2. Bark 014 or Bark 015 at 2K JPG for a more detailed bark variation.
+3. Leaf 001 at 2K JPG for leaf surface study.
+4. Leaf Set 027 at 2K JPG for leaf colour/seasonal variation.
+5. Tree Bark 03 from Poly Haven only when a close-up hero tree needs its higher-detail map set.
+
+For game foliage, a leaf surface texture is not automatically a usable leaf-card asset. The artist may still need to create a clean alpha silhouette, correct pivot, two-sided material, leaf-card mesh, normal map and wind vertex mask. Check whether the downloaded asset actually includes opacity/alpha before relying on it.
+
+### Expected map setup
+
+| Map | Blender | Unreal Engine 5 |
+|---|---|---|
+| Base Color / Diffuse | Principled BSDF Base Color; sRGB | Base Color; sRGB |
+| Roughness | Principled BSDF Roughness; Non-Color | Roughness; Linear/Non-Color |
+| Normal | Normal Map node into Normal; Non-Color | Normal Texture Sample into Normal; Normal map compression |
+| Height / Displacement | Displacement node; use suitable geometry/microdisplacement settings | Height/displacement workflow appropriate to the material and engine version |
+| Ambient Occlusion | Use sparingly as a controlled shading contribution | AO input or documented packed-mask channel |
+| Opacity / Alpha | Principled Alpha with correct blend mode | Opacity Mask for cutout foliage, with masked blend mode |
+| Leaf transmission | Principled BSDF Subsurface/Translucent approach appropriate to render engine | Two-sided foliage shading / subsurface profile as appropriate |
+
+Never connect every downloaded map blindly. Inspect its filename, channel meaning, colour space, bit depth and normal convention first. A packed ARM/RMA texture is not the same as three independent greyscale maps; unpack or route channels correctly.
+
+### Size and repository policy
+
+- Keep large binary texture archives outside the core Skill ZIP by default, so the source repository stays within upload limits.
+- Store the resource URLs and licences in this manual; let the artist download only the maps needed for the current tree.
+- If a small redistributable starter pack is later committed, keep it in a separate `TREE-TEXTURE-STARTER/` folder, include original licence/attribution files, and check the repository size before committing.
+- Do not copy or redistribute an asset merely because its page is viewable. Follow the asset's stated licence and terms.
