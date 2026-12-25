@@ -52,3 +52,13 @@ The Character Studio AAA module includes Manual 22, `CHARACTER-STUDIO-AAA/22-17-
 
 ## Reference comparison and automated QA
 The Character Studio AAA module now includes Manual 23 (`23-REFERENCE-ANALYSIS-AND-COMPARISON.md`) for evidence-led reference intake, camera matching and iterative visual comparison, plus Manual 24 (`24-AUTOMATED-BLENDER-QA-AND-VALIDATION.md`) for non-destructive Blender scene auditing. Utility scripts are in the repository-level `tools/` folder: `compare_reference.py` (Pillow required) and `blender_qa.py` (run with Blender's Python). These tools produce review evidence; they do not automatically repair assets or certify AAA quality.
+
+
+## Specialist asset systems — Manuals 25–28
+The Character Studio AAA module now includes four additional specialist manuals:
+- Manual 25: horse types, equine anatomy, coat/groom, quadruped rigging and gait animation.
+- Manual 26: car and vehicle categories, exterior/interior modeling, wheels, materials, pivots, LODs and UE5 integration.
+- Manual 27: human character archetypes, creatures, anatomy, clothing, topology, rigging and game delivery.
+- Manual 28: fictional nonfunctional game prop art for firearm-like props and katana-inspired decorative props. It excludes real-world construction and operational guidance.
+
+All four manuals are additive. Existing archive files and previous manuals remain unchanged.
