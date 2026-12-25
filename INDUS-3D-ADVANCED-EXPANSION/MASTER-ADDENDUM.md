@@ -61,3 +61,7 @@ For any scene-building or scene-polish task, read Manual 30 alongside Manual 20.
 
 ## Automatic feature and technique orchestration — Manual 31
 Read Character Studio AAA Manual 31 for every task, regardless of subject. Automatically detect geometry/scan, material, lighting/shadow/reflection, vegetation, water/weather, VFX, motion/camera, optimization and export requirements. Choose Blender, UE5 or a combined pipeline based on actual availability and the deliverable. The user describes the result; the assistant owns the technical feature selection. Do not blindly enable every effect: select contextually, prototype, profile and verify. Clearly report what was implemented, approximated, skipped or unavailable.
+
+
+## Voice casting and audio production — Manual 32
+For film, game and animation work, automatically detect dialogue, narration, SFX, ambience, music, localization and lip-sync needs. Use Character Studio AAA Manual 32 and the `voice-catalog/indus-voice-profiles.json` catalogue (100 Indian + 115 international internal casting profiles). Select by character, language, accent and performance. Internal profile IDs are not TTS provider API IDs; verify real IDs from the connected provider before audio generation. Keep character voice continuity, audition before bulk generation, and validate sync/mix/export.
