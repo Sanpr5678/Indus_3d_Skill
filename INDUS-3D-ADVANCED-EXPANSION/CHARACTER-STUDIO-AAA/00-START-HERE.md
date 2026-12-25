@@ -60,3 +60,10 @@ When the user supplies reference images with a written explanation, read Manual 
 
 ## Tool installation and availability routing
 Before using or claiming any of the 17 ecosystem tools, read Manual 22. Detect the real environment and installed versions, check official publisher requirements and licence terms, provide official download links, and install only task-relevant compatible tools after required user approval. Verify launchability and AI automation separately. Never assume a cloud sandbox supports desktop GUI applications, and never claim tools were used unless they were actually available and used.
+
+
+23. `23-REFERENCE-ANALYSIS-AND-COMPARISON.md`
+24. `24-AUTOMATED-BLENDER-QA-AND-VALIDATION.md`
+
+## Reference comparison and automated QA routing
+For every reference-driven task, use Manual 23 to separate observed evidence from inference, match camera and framing, and create side-by-side/overlay review outputs with `tools/compare_reference.py`. For Blender project audits, use Manual 24 and `tools/blender_qa.py`. Both scripts preserve their inputs; reports do not replace visual review or target-engine validation.
