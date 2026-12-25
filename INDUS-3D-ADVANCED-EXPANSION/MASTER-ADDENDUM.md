@@ -65,3 +65,7 @@ Read Character Studio AAA Manual 31 for every task, regardless of subject. Autom
 
 ## Voice casting and audio production — Manual 32
 For film, game and animation work, automatically detect dialogue, narration, SFX, ambience, music, localization and lip-sync needs. Use Character Studio AAA Manual 32 and the `voice-catalog/indus-voice-profiles.json` catalogue (100 Indian + 115 international internal casting profiles). Select by character, language, accent and performance. Internal profile IDs are not TTS provider API IDs; verify real IDs from the connected provider before audio generation. Keep character voice continuity, audition before bulk generation, and validate sync/mix/export.
+
+
+## Texture fidelity, physics, audio and interaction logic — Manual 33
+For texture packs, close-up assets, water, detailed props/characters, hair/headwear, environmental audio or gameplay interactions, read Character Studio AAA Manual 33. Keep supplied source images and project assets immutable; put generated derivatives in separate folders. Diagnose blur through the complete texture pipeline rather than upscaling blindly. Distinguish true fluid/physics simulation from shader-only visual effects. Build layered, surface-aware audio and explicit event/state-driven interactions; validate each system and the combined target-engine project.
