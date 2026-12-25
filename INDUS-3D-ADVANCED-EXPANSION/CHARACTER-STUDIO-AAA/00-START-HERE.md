@@ -67,3 +67,15 @@ Before using or claiming any of the 17 ecosystem tools, read Manual 22. Detect t
 
 ## Reference comparison and automated QA routing
 For every reference-driven task, use Manual 23 to separate observed evidence from inference, match camera and framing, and create side-by-side/overlay review outputs with `tools/compare_reference.py`. For Blender project audits, use Manual 24 and `tools/blender_qa.py`. Both scripts preserve their inputs; reports do not replace visual review or target-engine validation.
+
+
+25. `25-AAA-HORSE-CREATION-SYSTEM.md`
+26. `26-AAA-VEHICLE-AND-CAR-ENGINEERING-SYSTEM.md`
+27. `27-AAA-HUMAN-CHARACTER-AND-CREATURE-FACTORY.md`
+28. `28-GAME-WEAPON-AND-KATANA-PROP-ART.md`
+
+## Specialist asset routing
+- Horse, pony, draft horse, riding horse, wild horse and equine animation: read Manual 25.
+- Cars, sports cars, supercars, hypercars, sedans, SUVs, pickups, vans, buses, trucks, race/rally cars and motorcycles: read Manual 26, plus Manual 16 for trains, aircraft and bike-specific workflows.
+- Humans, NPCs, heroes, civilians, workers, stylized characters, fantasy/sci-fi characters and creatures: read Manual 27, plus the relevant anatomy, rigging and reference manuals.
+- Fictional game firearm-like props and katana-inspired decorative props: read Manual 28. Keep these assets clearly nonfunctional; the manual is limited to visual art, materials, attachment and animation.
