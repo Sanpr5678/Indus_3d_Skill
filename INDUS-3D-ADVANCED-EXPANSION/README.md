@@ -88,3 +88,7 @@ Manual 34, `CHARACTER-STUDIO-AAA/34-COMPREHENSIVE-GAME-AND-FILM-SOUND-EFFECTS-LI
 
 ## Map intelligence and world-building — Manual 35
 Manual 35, `CHARACTER-STUDIO-AAA/35-MAP-INTELLIGENCE-REAL-WORLD-REFERENCE-AND-PROCEDURAL-WORLD-BUILDING.md`, adds a complete reference-led map and environment pipeline: map/satellite/topographic analysis, GIS and elevation preparation, terrain, road networks, water and drainage, buildings and landmarks, biome-aware 100+ tree entries, procedural foliage placement, PBR ground/vegetation textures, Blender + UE5 integration, navigation, optimization, licensing and validation. It preserves source references and distinguishes real asset counts from written specifications.
+
+
+## Multi-tool orchestration — Manual 36
+Manual 36, `CHARACTER-STUDIO-AAA/36-MULTI-TOOL-ORCHESTRATION-AND-SCENE-AWARE-PIPELINE-SELECTION.md`, adds whole-scene requirement discovery and toolchain orchestration. It prevents the assistant from habitually using only one or two applications: each scene is decomposed into domains, then all relevant available tools and techniques are selected, coordinated and verified. It covers GIS/terrain, modeling, sculpting, PBR and procedural materials, vegetation, cloth, lighting, water, VFX, animation, audio, compositing, optimization and QA. It uses no arbitrary maximum tool count and explicitly avoids irrelevant tool stuffing or false claims of availability.
