@@ -54,3 +54,9 @@ For scenes, houses, interiors, architecture, Japanese settings, landscapes, citi
 
 ## Reference-image AI specialist routing
 When the user supplies reference images with a written explanation, read Manual 21 and run its five specialist roles: brief/reference analysis, geometry reconstruction planning, Blender asset building, materials/lighting review, and rigging/animation/UE5 integration/QA. Treat these as coordinated role-based work modes, not five independent models unless the platform provides real separate agents. The user's description controls design intent; images provide visual evidence. Label unseen geometry as inferred, preserve approved features, and create verified editable project files when tools allow.
+
+
+22. `22-17-TOOL-INSTALLER-AND-SETUP.md`
+
+## Tool installation and availability routing
+Before using or claiming any of the 17 ecosystem tools, read Manual 22. Detect the real environment and installed versions, check official publisher requirements and licence terms, provide official download links, and install only task-relevant compatible tools after required user approval. Verify launchability and AI automation separately. Never assume a cloud sandbox supports desktop GUI applications, and never claim tools were used unless they were actually available and used.
