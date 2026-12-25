@@ -95,3 +95,9 @@ For complete environments, Japanese gardens, architecture, game levels, cinemati
 
 ## Mandatory automatic technical decision system
 For every task—not only cars—read Manual 31. Automatically infer the relevant modeling, scan, material, shader, lighting, shadow, reflection, vegetation, water, simulation, VFX, motion-blur, camera, optimization and export needs. Do not wait for the user to name technical features. Detect installed tools and target constraints, choose only relevant supported methods, prototype them, implement them in the project and verify the result. Use Blender, UE5 or both according to the actual job; never claim an unavailable feature was used.
+
+
+32. `32-VOICE-CASTING-AND-AUDIO-PRODUCTION.md` — voice casting, multilingual dialogue, TTS provider mapping, film/game audio, lip-sync, localization, SFX and mixing.
+
+## Voice catalogue
+Use `voice-catalog/indus-voice-profiles.json` for 215 internal casting profiles (100 Indian and 115 international). Automatically detect when a film, game, cinematic or animation needs voices/audio. Select profiles by role, language, accent and performance; verify actual provider voice IDs before generating audio. Internal Indus profile IDs are not external API IDs.
