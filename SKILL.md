@@ -132,3 +132,7 @@ For every map, open-world, terrain, level, landscape, forest, city, village, roa
 
 ## Mandatory multi-tool orchestration — Manual 36
 For every substantial 3D request, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/36-MULTI-TOOL-ORCHESTRATION-AND-SCENE-AWARE-PIPELINE-SELECTION.md`. Inspect the whole scene, split it into production domains, detect every relevant application, plugin, integration and technique, then select the full useful toolchain rather than defaulting to one or two tools. A single scene may combine GIS/terrain, Blender, Houdini/Gaea, SpeedTree, Substance Painter/Designer, Marvelous Designer, ZBrush, UE5, Niagara, audio, Nuke or Resolve when those stages are genuinely needed and available. Detect PBR/material, lighting, geometry, VFX, simulation, animation and optimization requirements automatically. No arbitrary tool-count limit; no irrelevant tool stuffing. Check availability, dependencies, licensing and target hardware; coordinate parallel/sequential stages; preserve sources; verify and report only tools/features actually used.
+
+## Mandatory full-body animation gate
+For humanoid character creation or animation, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/37-COMPLETE-HUMANOID-SKELETON-AND-ANIMATION-SYSTEM.md` alongside Manuals 07, 11, 13 and 14. Verify the complete required bone groups, finger chains, feet, facial setup, control rig, skin weights and animation QA before claiming completion.
+
