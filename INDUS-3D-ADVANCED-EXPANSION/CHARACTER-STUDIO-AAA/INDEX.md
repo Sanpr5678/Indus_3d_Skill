@@ -108,3 +108,9 @@ Manual 35 teaches reference-led map understanding, GIS/elevation preparation, te
 - [36 — Multi-Tool Orchestration and Scene-Aware Pipeline Selection](36-MULTI-TOOL-ORCHESTRATION-AND-SCENE-AWARE-PIPELINE-SELECTION.md)
 
 Manual 36 makes the assistant analyze the entire scene and select all relevant tools/techniques across terrain, architecture, modeling, sculpting, PBR, procedural materials, vegetation, lighting, water, VFX, animation, audio, compositing and optimization. It supports multiple coordinated tools in one scene without an arbitrary maximum, while excluding irrelevant or unavailable tools.
+
+## Complete humanoid animation system
+- [37 — Complete Humanoid Skeleton, Full-Body Rigging and Animation System](37-COMPLETE-HUMANOID-SKELETON-AND-ANIMATION-SYSTEM.md)
+
+Manual 37 adds a full humanoid bone checklist for torso, clavicles/scapula helpers, arms, twist bones, all finger chains, legs, feet, facial controls and optional secondary motion; it also specifies Rigify setup, skinning, IK/FK controls, animation clip coverage, UE5 retargeting and mandatory QA.
+
