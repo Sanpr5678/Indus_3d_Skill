@@ -72,3 +72,8 @@ Manual 29 covers Blender procedural effects and simulations, Unreal Engine 5 Nia
 - [30 — AAA Scene Direction and Environment Polish](30-AAA-SCENE-DIRECTION-AND-ENVIRONMENT-POLISH.md)
 
 Manual 30 strengthens composition, scene storytelling, blockout, spatial logic, set dressing, material realism, motivated lighting, camera coverage, Blender/UE5 workflows and performance QA.
+
+## Automatic technical orchestration
+- [31 — Automatic Requirement Detection and Render-Technique Orchestration](31-AUTOMATIC-REQUIREMENT-DETECTION-AND-RENDER-TECHNIQUE-ORCHESTRATION.md)
+
+Manual 31 is the cross-project decision layer. It automatically selects relevant scans, shaders, materials, lighting, shadows, reflections, vegetation, water, simulations, VFX, camera effects, quality tiers and validation steps for any subject. It supplements—not replaces—the specialist manuals.
