@@ -40,3 +40,7 @@ replace the original archive or existing manuals.
 The additive `CHARACTER-STUDIO-AAA/` module now also includes Manual 20:
 `20-WORLD-ENVIRONMENTS-ARCHITECTURE-INTERIORS-AND-LIGHTING.md`.
 It covers global scenery and biomes, Japanese architecture and gardens, regional building systems, houses, floor plans, interiors, furniture, materials, lighting design, composition, Blender and Unreal Engine 5 environment workflows. Read it alongside Manuals 18 and 19 for atmosphere, trees and vegetation.
+
+
+## Five AI specialists for reference-driven production
+The Character Studio AAA module now includes Manual 21, `CHARACTER-STUDIO-AAA/21-FIVE-AI-REFERENCE-DRIVEN-3D-SPECIALISTS.md`. It defines five coordinated role-based AI specialists for reference analysis, 3D geometry planning, Blender asset creation, materials and lighting, and rigging/animation/UE5 integration and QA. They are operating roles, not five separately installed AI models unless the platform provides actual multi-agent execution.
