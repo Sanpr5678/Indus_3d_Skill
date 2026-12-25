@@ -72,3 +72,7 @@ Manual 30, `CHARACTER-STUDIO-AAA/30-AAA-SCENE-DIRECTION-AND-ENVIRONMENT-POLISH.m
 
 ## Automatic requirement detection and render-technique orchestration
 Manual 31 (`CHARACTER-STUDIO-AAA/31-AUTOMATIC-REQUIREMENT-DETECTION-AND-RENDER-TECHNIQUE-ORCHESTRATION.md`) adds a cross-project decision layer. The assistant should infer and select relevant tools and techniques from the requested subject and target—scanned assets, material/shader response, shadows/reflections, vegetation, water, simulation, VFX, camera effects and optimization—without requiring the user to name each feature. It applies to all asset and environment categories, not just cars. It requires availability checks, contextual selection, prototyping, implementation and honest verification.
+
+
+## Voice casting and audio production
+Manual 32 adds automatic voice casting and audio production for films, games and animation. The companion JSON catalogue contains 215 internal profiles (100 Indian, 115 international). It supports role-based casting, multilingual accents, performance direction, TTS provider verification, lip-sync, localization, game audio, SFX, ambience, music and mixing. Internal profile IDs are casting descriptors, not provider API voice IDs.
