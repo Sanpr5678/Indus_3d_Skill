@@ -119,3 +119,9 @@ For every game, movie, animation, trailer or cinematic scene, read Manual 34 wit
 
 ## Map and open-world task routing
 For any map, open-world level, landscape, road network, forest, city, village, river, satellite/topographic reference or large vegetation task, read Manual 35. Perform map-reference analysis before building; separate observed geography from inference and artistic design; verify source licensing and GIS coordinate systems; then construct terrain, roads, water, buildings, biome layers, navigation landmarks and PBR surfaces. Use a species-aware 100+ tree-entry library and procedural foliage constraints where appropriate. Build editable assets in Blender and assemble/profile real-time worlds in UE5 when available. Preserve source references and user project files, and never claim a 100-tree asset library or playable map exists unless those files have actually been created and verified.
+
+
+36. `36-MULTI-TOOL-ORCHESTRATION-AND-SCENE-AWARE-PIPELINE-SELECTION.md`
+
+## Mandatory whole-scene multi-tool routing
+For every substantial 3D scene or asset task, read Manual 36. First inspect the entire brief and split it into domains; then discover all relevant tools and techniques, not just the first one or two familiar applications. Use multiple tools in the same scene when useful: e.g. terrain/GIS + procedural vegetation + PBR texturing + Blender + UE5 + Niagara + audio, or architecture + Substance materials + cloth + lighting/rendering. Automatically detect PBR maps and shaders, geometry, lighting, VFX, simulation, animation, audio and optimization needs. No arbitrary maximum tool count, but no irrelevant tools. Check actual availability, coordinate dependencies, preserve original files, and verify/report real implementation.
