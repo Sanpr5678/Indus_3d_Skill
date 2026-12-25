@@ -102,3 +102,9 @@ Manual 34 expands audio coverage across vehicles, horses, animals, character Fol
 - [35 — Map Intelligence, Real-World Reference Analysis and Procedural World Building](35-MAP-INTELLIGENCE-REAL-WORLD-REFERENCE-AND-PROCEDURAL-WORLD-BUILDING.md)
 
 Manual 35 teaches reference-led map understanding, GIS/elevation preparation, terrain, roads, water, buildings, biome design, a 100+ tree-entry asset library, species-aware foliage placement, PBR textures, Blender/UE5 integration, navigation, optimization, licensing and QA.
+
+
+## Multi-tool orchestration and scene-aware pipeline
+- [36 — Multi-Tool Orchestration and Scene-Aware Pipeline Selection](36-MULTI-TOOL-ORCHESTRATION-AND-SCENE-AWARE-PIPELINE-SELECTION.md)
+
+Manual 36 makes the assistant analyze the entire scene and select all relevant tools/techniques across terrain, architecture, modeling, sculpting, PBR, procedural materials, vegetation, lighting, water, VFX, animation, audio, compositing and optimization. It supports multiple coordinated tools in one scene without an arbitrary maximum, while excluding irrelevant or unavailable tools.
