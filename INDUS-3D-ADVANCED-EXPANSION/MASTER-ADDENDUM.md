@@ -35,3 +35,10 @@ Use different requirements for:
 
 ## Required response format
 For substantial jobs report: target, assumptions, tools available, planned stages, files actually created, validation performed, unresolved issues and next action.
+
+
+## Reference comparison gate
+For reference-led work, read Character Studio AAA Manual 23. Record observed/inferred/designed features separately, align camera and framing before changing geometry, preserve original reference files, and save comparison boards and review notes. Use the repository `tools/compare_reference.py` utility when Pillow is available.
+
+## Automated validation gate
+For Blender projects, read Character Studio AAA Manual 24 and run `tools/blender_qa.py` on the saved project when Blender is available. Treat its JSON output as a structural audit only. Visual deformation tests, target-engine import tests, lighting review and performance profiling remain separate required checks. Audits must not mutate source scenes.
