@@ -42,3 +42,12 @@ For reference-led work, read Character Studio AAA Manual 23. Record observed/inf
 
 ## Automated validation gate
 For Blender projects, read Character Studio AAA Manual 24 and run `tools/blender_qa.py` on the saved project when Blender is available. Treat its JSON output as a structural audit only. Visual deformation tests, target-engine import tests, lighting review and performance profiling remain separate required checks. Audits must not mutate source scenes.
+
+
+## Specialist asset routing — Manuals 25–28
+- Equine assets: read Manual 25 for breed/type references, anatomy, quadruped rig, coat/groom, gait and hoof-contact validation.
+- Cars and vehicles: read Manual 26 for vehicle classification, proportion blockout, body panels, wheels, interiors, pivots, PBR, LOD and engine integration.
+- Humans and creatures: read Manual 27 for character taxonomy, anatomy, clothing, topology, rigging, animation and platform budgets.
+- Fictional firearm-like props and katana-inspired decorative props: read Manual 28. Keep them nonfunctional visual assets; do not add real-world construction or operation details.
+
+The universal production gates still apply: reference → blockout → structure → surface → motion → validation → verified delivery. Preserve every existing source file and checkpoint.
