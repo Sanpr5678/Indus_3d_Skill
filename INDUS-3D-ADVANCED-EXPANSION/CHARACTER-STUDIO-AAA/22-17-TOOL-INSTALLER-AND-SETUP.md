@@ -130,3 +130,21 @@ At the end of setup, report:
 - Files or settings changed (exact list):
 
 Never say “all 17 tools installed” unless all 17 are genuinely installed and individually verified in the current environment.
+
+## 12. Installation execution and environment boundary
+
+A user request to install a missing tool starts an installation assessment; it does not authorize guessing the target computer or claiming a remote install.
+
+1. Identify the exact target: the user's local Windows/macOS/Linux computer, a cloud VM/container, or a remote desktop controlled by the assistant.
+2. Inspect the target OS, architecture, CPU/GPU, RAM, free storage, GUI capability, permissions, network and existing tool versions.
+3. Check the official product link and current vendor system requirements for that exact target.
+4. Produce a per-tool result: ALREADY INSTALLED, INSTALLABLE HERE, MANUAL INSTALL REQUIRED, LICENCE/ACCOUNT REQUIRED, UNSUPPORTED or NOT NEEDED.
+5. For an installable tool, request explicit confirmation before downloading/installing, changing packages, using administrator privileges, accepting licence terms, signing in or consuming paid credits.
+6. Install only from the official vendor source or its documented trusted package repository. Preserve existing versions and projects.
+7. Verify version, launch and the required task-specific capability. Record exact evidence and path.
+8. If the assistant cannot access the target machine, do not imply it installed anything there. Provide the official link and target-specific steps, or ask the user to connect the intended environment.
+
+**Local-device boundary:** editing this Skill repository does not install software on the user's phone or computer, and it does not install software inside Claude's separate runtime. Installation must happen on the actual target environment. Never report an install as successful based only on a download link or manual instructions.
+
+**No bulk-install assumption:** do not install all 17 tools by default. Prioritize the current task. For character animation, start by verifying Blender and UE5; specialist tools such as Maya or ZBrush are optional when the job requires their specific capabilities. Rigify is a Blender add-on/extension, not an eighteenth application; verify that it is enabled and available in the installed Blender version.
+
