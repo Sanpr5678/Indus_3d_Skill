@@ -58,3 +58,6 @@ For scene atmosphere, particles, weather, water, smoke/mist, fictional fire-like
 
 ## AAA scene direction and environment polish — Manual 30
 For any scene-building or scene-polish task, read Manual 30 alongside Manual 20. Establish the art direction and reference board, prove the greybox and camera composition before detail, build macro/meso/micro layers, use purposeful set dressing and material breakup, light with motivated sources, and validate camera routes, gameplay scale and target performance. Use Manuals 18/19 for atmosphere and vegetation, Manual 23 for reference comparisons and Manual 29 for VFX. Preserve original project files and distinguish a concept from a verified scene deliverable.
+
+## Automatic feature and technique orchestration — Manual 31
+Read Character Studio AAA Manual 31 for every task, regardless of subject. Automatically detect geometry/scan, material, lighting/shadow/reflection, vegetation, water/weather, VFX, motion/camera, optimization and export requirements. Choose Blender, UE5 or a combined pipeline based on actual availability and the deliverable. The user describes the result; the assistant owns the technical feature selection. Do not blindly enable every effect: select contextually, prototype, profile and verify. Clearly report what was implemented, approximated, skipped or unavailable.
