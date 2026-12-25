@@ -69,3 +69,7 @@ For film, game and animation work, automatically detect dialogue, narration, SFX
 
 ## Texture fidelity, physics, audio and interaction logic — Manual 33
 For texture packs, close-up assets, water, detailed props/characters, hair/headwear, environmental audio or gameplay interactions, read Character Studio AAA Manual 33. Keep supplied source images and project assets immutable; put generated derivatives in separate folders. Diagnose blur through the complete texture pipeline rather than upscaling blindly. Distinguish true fluid/physics simulation from shader-only visual effects. Build layered, surface-aware audio and explicit event/state-driven interactions; validate each system and the combined target-engine project.
+
+
+## Comprehensive game and film sound-effects library — Manual 34
+For every film, game, animation and cinematic task, read Character Studio AAA Manual 34 alongside Manual 32 (voice/audio production) and Manual 33 (soundscape/interaction logic). Detect all relevant sound sources rather than stopping at generic ambience. Include vehicle states, animal/horse movement, character Foley, material interactions, fictional game/film prop effects, world ambience, UI, crowds and cinematic transitions. Use event-driven triggers and variation, preserve source recordings, track licenses, and report actual audio files separately from cue/event definitions.
