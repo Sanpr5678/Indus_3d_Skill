@@ -135,3 +135,9 @@ Read `37-COMPLETE-HUMANOID-SKELETON-AND-ANIMATION-SYSTEM.md` whenever a characte
 
 ## Mandatory multi-mesh and topology workflow
 For every substantial modeling task, read Manual 38. Plan the asset as logical separate meshes/objects where needed; use linked duplicates or instances for repetition; choose quad/triangle topology intentionally; triangulate in a controlled, inspectable way for real-time export; and use mesh/object deletion only after identifying the exact target and preserving a recoverable source. Verify normals, non-manifold geometry, UVs, materials, pivots, hierarchy and triangle counts. Do not claim operations that were not executed and checked in the 3D application.
+
+
+39. `39-INDIAN-AND-INTERNATIONAL-ENVIRONMENT-SCENE-LIBRARY.md`
+
+## Mandatory Indian and international scene selection
+For every environment or scene request, read Manual 39 and classify the requested region, biome, era, architecture and use case before modeling. Support Indian regional environments and international scene families; do not default to Japanese or generic fantasy scenes. Build regionally coherent modular assets with multiple meshes, appropriate materials, vegetation, lighting, sound and references. Distinguish researched facts from artistic invention and preserve source files.
