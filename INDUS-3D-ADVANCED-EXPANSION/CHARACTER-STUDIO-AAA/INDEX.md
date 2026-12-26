@@ -154,3 +154,9 @@ Manual 42 is not limited to nine fixed roles. It dynamically adds map/GIS, world
 - [43 — AAA PBR, Shading, Lighting and Visual Fidelity System](43-AAA-PBR-SHADING-LIGHTING-AND-VISUAL-FIDELITY-SYSTEM.md)
 
 Manual 43 expands material/look-development roles, PBR channel discipline, layered shaders, geometry-to-material agreement, motivated lighting, physically grounded god rays and volumetrics, foliage translucency/wind, post-rain wetness, camera/color pipeline, automatic technique selection and evidence-based QA. It supplements Manuals 08, 18–20, 29–31, 33, 36 and 41; it does not replace them.
+
+
+## Real water dynamics and vehicle interaction
+- [44 — Real Water Dynamics, Vehicle Splash, Wake and Interaction](44-REAL-WATER-DYNAMICS-VEHICLE-SPLASH-WAKE-AND-INTERACTION.md)
+
+Manual 44 addresses rings-only water effects by defining contact-driven displacement, front/side/rear flow, wheel spray, droplet trajectories, wakes, surface recovery, water-regime classification, solver selection, repeatable test scenes and quality gates. It supplements Manuals 29, 33, 36, 41 and 43.
