@@ -175,3 +175,7 @@ For every sky, cloud, weather, cinematic sunlight, cloud-shadow or god-ray task,
 
 ## Expanded 1,000+ sound-event library — Manual 46
 For every game, film, animation, cinematic or interactive scene, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/46-EXPANDED-1000-PLUS-GAME-AND-FILM-AUDIO-LIBRARY.md` with Manuals 32–34 and 45. Target 1,000+ distinct sound-event definitions and variation slots across environments, weather, water, animals, human Foley, architecture, vehicles, machines, cinematic transitions, UI and fictional prop effects. This is a taxonomy target, not a claim that 1,000 audio files are present: count actual recorded/generated/licensed files separately and track provenance. Use state-driven triggers, multiple distinct takes, spatialization, occlusion, reverb, mix buses and sync QA. Fictional action-prop audio must be original stylized game/film design, not real-world weapon recordings or acoustic replication. Never label placeholders as finished audio.
+
+
+## Image-driven AAA scene diagnosis and visual QA — Manual 47
+When the user supplies an image/render and asks for fixes, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/47-IMAGE-DRIVEN-AAA-SCENE-DIAGNOSIS-RECONSTRUCTION-AND-VISUAL-QA.md`. Diagnose and rank visible defects, route only relevant specialists to existing subject manuals, preserve originals, create a checkpoint, render previews, compare and iterate. Do not claim unseen mesh/rig/physics details or actual project edits based only on a screenshot. Report evidence and PASS/FAIL/WIP/NOT TESTED honestly.
