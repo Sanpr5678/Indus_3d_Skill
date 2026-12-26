@@ -160,3 +160,12 @@ Manual 43 expands material/look-development roles, PBR channel discipline, layer
 - [44 — Real Water Dynamics, Vehicle Splash, Wake and Interaction](44-REAL-WATER-DYNAMICS-VEHICLE-SPLASH-WAKE-AND-INTERACTION.md)
 
 Manual 44 addresses rings-only water effects by defining contact-driven displacement, front/side/rear flow, wheel spray, droplet trajectories, wakes, surface recovery, water-regime classification, solver selection, repeatable test scenes and quality gates. It supplements Manuals 29, 33, 36, 41 and 43.
+
+
+## 45 — Advanced Volumetric Clouds, Weather, Sunlight and Shadows
+`45-ADVANCED-VOLUMETRIC-CLOUDS-WEATHER-SUNLIGHT-AND-SHADOWS.md`
+Use for smooth volumetric cloud types, layered density, cloud self-shadowing, soft moving ground shadows, sun/sky scattering, god rays, weather transitions, wind and synchronized weather audio. Read with Manuals 18, 29, 43 and 46.
+
+## 46 — Expanded 1,000+ Game and Film Audio Library
+`46-EXPANDED-1000-PLUS-GAME-AND-FILM-AUDIO-LIBRARY.md`
+Use for a 1,000+ event-definition/variation target spanning environment, weather, water, animals, Foley, vehicles, machines, props, UI and cinematic audio. Definitions are not audio files; track actual recordings/generated assets separately. Fictional prop sounds remain original and non-operational. Read with Manuals 32–34 and 45.
