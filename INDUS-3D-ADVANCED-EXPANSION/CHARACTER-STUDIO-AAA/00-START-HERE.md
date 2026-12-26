@@ -186,3 +186,7 @@ For sky, cloud, weather, sunlight, cloud-shadow or god-ray work, read Manual 45 
 
 ## Manual 47 — Image-driven AAA scene diagnosis and visual QA
 Read `47-IMAGE-DRIVEN-AAA-SCENE-DIAGNOSIS-RECONSTRUCTION-AND-VISUAL-QA.md` whenever a user supplies a render, screenshot or reference and asks for quality fixes. Diagnose visible defects first, route horse/human/environment/PBR/water/lighting specialists to the relevant existing manuals, preserve the original project, and run a preview → compare → correct → re-render loop. Do not claim hidden mesh, rig, simulation or project edits from an image alone; report verified changes and remaining WIP/NOT TESTED items.
+
+
+## Mandatory dynamic real-agent allocation
+For every substantial task, read Manual 42 Section 11 before work begins. Estimate complexity and allocate a task-sized team rather than using a fixed number of agents. Inspect the active runtime for actual independent agent/Agent Teams support and concurrency limits. If supported, launch real independent workers with unique IDs, bounded tasks, separate outputs and verifiable results; parallelize only independent work. If unsupported, explicitly report that real agents cannot be launched in this runtime—do not imitate them with roleplay or sequential passes. Small tasks should use fewer workers; open-world and multi-system productions may use larger teams when runtime capacity permits.
