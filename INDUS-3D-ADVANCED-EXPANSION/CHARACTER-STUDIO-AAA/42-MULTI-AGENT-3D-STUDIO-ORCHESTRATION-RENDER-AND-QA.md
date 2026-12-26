@@ -254,3 +254,51 @@ The lead selects team size based on task complexity, not a fixed number:
 - For each role, state whether it is a real independent sub-agent or a simulated specialist pass.
 - Do not create redundant agents with overlapping ownership. Each deliverable has one accountable owner and one reviewer.
 - The lead keeps the user brief as the source of truth and rejects irrelevant additions.
+
+
+## 11. Dynamic agent quantity and task-based allocation (mandatory)
+Never use a fixed team size. Before starting, estimate the work from the number of independent deliverables, specialist domains, dependencies, project scale, deadline and available runtime capacity. Then choose the smallest team that can complete the work well. Add agents only when they own genuinely separable work; do not create agents merely to make the team look large.
+
+### Recommended team sizing
+These are planning ranges, not hard limits:
+- **Tiny task (one simple prop, small edit, one material fix): 1–2 workers** — lead plus one specialist, or one worker if delegation overhead exceeds the task.
+- **Small task (one detailed asset or a focused render fix): 2–3 workers** — lead, primary asset specialist, and optional independent reviewer.
+- **Medium task (one hero asset with several domains, e.g. car with interior/materials/rig): 3–6 workers** — lead plus only the needed modeling, mechanical/interior, materials, rigging and QA roles.
+- **Large task (multi-asset scene, environment or cinematic): 6–10 workers** — lead, reference, environment/asset domains, materials, lighting, simulation/audio as needed, integration and QA.
+- **Very large task (open world, full level, multi-shot production): 10–16+ workers when runtime limits permit** — split into bounded teams by region/system/asset family, with sub-leads and one integration owner. Expand further only when independent work and runtime capacity justify it.
+
+Never interpret these ranges as a requirement to spawn the maximum. If the runtime has a lower concurrency limit, respect it and queue tasks. Report the actual number created and used.
+
+### Agent selection by job type
+- **Single prop / simple object:** modeler; optional QA. No environment, audio or rig agents unless required.
+- **Car / vehicle:** automotive reference/design; exterior modeling; mechanical/wheels; interior; PBR; rig/vehicle integration; QA/render as needed. Combine closely coupled roles if the project is small.
+- **Horse / creature:** species reference/anatomy; sculpt/model; groom; rig/deformation; materials; QA. Do not assign irrelevant vehicle or architecture roles.
+- **Human character:** anatomy/face; clothing/hair; topology; rig/animation; PBR; QA. Scale team by complexity.
+- **Building / architecture:** regional reference; architecture/modular modeling; interior if requested; materials; lighting; environment integration; QA.
+- **Trees / vegetation / biome:** ecology/species research; tree modeling/groom; foliage materials/wind; terrain/scatter; performance QA.
+- **Landscape / map / open world:** GIS/reference; world/level design; terrain; roads/water; architecture; biome/ecology; procedural assets; streaming/performance; integration/QA.
+- **Water / weather / VFX:** simulation/physics; shader/material; VFX; lighting; audio only when requested; QA.
+- **Cinematic / film shot:** art direction/reference; asset specialists actually present; animation; lighting/camera; simulation/VFX; audio; render; independent QA.
+- **Screenshot-based fix:** image/reference analyst; relevant subject specialist(s); materials/lighting only if defects require them; independent QA. Do not spawn a full studio for a handful of visible corrections.
+
+### Runtime capability gate — check before delegation
+1. Inspect the active Claude product/runtime and discover its actual agent/sub-agent/Agent Teams tools and permissions.
+2. Confirm whether workers can execute independently, return messages/results, and produce separate files or artifacts.
+3. Confirm concurrency limits and whether agents can access the required project files and applications.
+4. If real delegation exists, create actual workers with unique task IDs and bounded outputs. Use parallel execution only for independent tasks.
+5. If no delegation API/feature is exposed, do not pretend to create agents. State clearly: "Real independent agents are unavailable in this runtime." Ask the user to enable/use a supported agent runtime or proceed only if the user accepts a single-agent workflow.
+6. Never silently replace the requested real-agent workflow with roleplay or sequential personas.
+
+### Required agent lifecycle and evidence
+Every real worker must have: a unique runtime-provided ID, task brief, inputs, output location, acceptance criteria and dependency list. Track states as QUEUED, RUNNING, BLOCKED, DONE, PARTIAL or FAILED. The lead must collect actual worker results, inspect deliverables, resolve conflicts and run integration QA. Do not invent IDs, status, parallelism, files or outputs. A role name alone is not an agent.
+
+### Coordination and safe integration
+- Give each worker a separate file, collection, branch or isolated asset package.
+- Do not allow concurrent writes to the same project file.
+- Assign one integration owner (the lead).
+- Reserve an independent reviewer for medium/large jobs; tiny jobs may use a final self-check if no independent worker is justified.
+- Keep a live task board with owner, status, dependency, output path and evidence.
+- If a worker fails or a tool is unavailable, reallocate only the blocked task and record the change.
+
+### User-facing report
+At completion, report planned team size versus actual agents launched, actual agent IDs (if exposed), which tasks ran in parallel, deliverables received, tools used, blocked work and QA results. Clearly distinguish real agents from a single assistant's internal specialist analysis.
