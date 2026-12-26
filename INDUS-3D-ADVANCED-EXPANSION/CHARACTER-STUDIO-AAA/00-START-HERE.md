@@ -175,3 +175,10 @@ For every asset or scene where materials, lighting, atmosphere, foliage, wetness
 
 ## Real water dynamics, vehicle splash and wake — Manual 44
 For every car-through-puddle, vehicle-in-water, river/pool interaction or water-physics task, read Manual 44 with Manual 41. Do not create only circular rings around a moving car. Determine the actual water regime (wet film, shallow puddle, deep puddle or pool), use verified wheel/contact and water-depth data, and build a coherent event: leading-edge displacement, sideward flow, wheel-driven asymmetric spray, droplet arcs and impacts, trailing wake, ripples and gradual surface recovery. Choose a suitable combination of Water Body, shallow-water, 2D/3D FLIP, Niagara particles and shader response according to the shot and target hardware. Clearly distinguish a solver from particle/shader approximations. Test repeatable paths at multiple depths/speeds, inspect frame-by-frame and in playback, measure performance, and reject rings-only, white-cord, floating-spray and clipping artifacts. Preserve original scene assets and report actual implementation and test evidence.
+
+
+45. `45-ADVANCED-VOLUMETRIC-CLOUDS-WEATHER-SUNLIGHT-AND-SHADOWS.md`
+46. `46-EXPANDED-1000-PLUS-GAME-AND-FILM-AUDIO-LIBRARY.md`
+
+## Advanced clouds, weather and full-scene audio routing
+For sky, cloud, weather, sunlight, cloud-shadow or god-ray work, read Manual 45 with Manuals 18, 29, 43 and 46. Build smooth layered volumetric cloud forms, coherent cloud shadows, atmospheric scattering and wind-driven transitions; couple visible weather to precipitation, wet surfaces, foliage, water and synchronized audio. For any sound-rich scene, read Manual 46 with Manuals 32–34. Target 1,000+ distinct sound-event definitions/variation slots across the documented categories, but count actual audio files separately. Fictional action-prop sounds must be original stylized game/film designs, not real-world weapon recordings or replications. Preserve source assets and report what is actually created and tested.
