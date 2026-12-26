@@ -92,3 +92,7 @@ Manual 35, `CHARACTER-STUDIO-AAA/35-MAP-INTELLIGENCE-REAL-WORLD-REFERENCE-AND-PR
 
 ## Multi-tool orchestration — Manual 36
 Manual 36, `CHARACTER-STUDIO-AAA/36-MULTI-TOOL-ORCHESTRATION-AND-SCENE-AWARE-PIPELINE-SELECTION.md`, adds whole-scene requirement discovery and toolchain orchestration. It prevents the assistant from habitually using only one or two applications: each scene is decomposed into domains, then all relevant available tools and techniques are selected, coordinated and verified. It covers GIS/terrain, modeling, sculpting, PBR and procedural materials, vegetation, cloth, lighting, water, VFX, animation, audio, compositing, optimization and QA. It uses no arbitrary maximum tool count and explicitly avoids irrelevant tool stuffing or false claims of availability.
+
+
+## Consistent AAA characters, horses and fictional props — Manual 48
+Manual 48 adds a design-variation ledger and stronger repeatable production gates so humans, horses and fictional game/film props do not keep falling back to the same generic default. It requires reference-led multi-view construction, anatomy and rig QA, deliberate brief-supported variation and non-destructive iteration. Fictional weapon-like props remain nonfunctional visual art only.
