@@ -178,3 +178,9 @@ Use when a user provides a screenshot, render or reference image and wants visib
 
 ## Dynamic real-agent allocation
 Manual 42 Section 11 defines task-based team sizing, agent selection by job type, runtime capability checks, real worker lifecycle, parallelism rules and evidence-based reporting. Team size is dynamic; do not force a fixed roster or simulate agents when the runtime lacks independent delegation.
+
+
+## Consistent AAA character, horse and fictional prop production
+- [48 — Consistent AAA Character, Horse and Fictional Prop Production](48-CONSISTENT-AAA-CHARACTER-HORSE-AND-FICTIONAL-PROP-PRODUCTION.md)
+
+Manual 48 prevents repetitive generic outputs through a design-variation ledger, stronger human/horse construction gates, reference-led iteration, and a nonfunctional fictional-prop art workflow. Read with Manuals 25, 27, 28, 37, 40 and 47.
