@@ -246,3 +246,7 @@ Report:
 - Visual, physics, audio and performance tests passed/failed/not run.
 - Remaining defects and unavailable capabilities.
 - Original files preserved and new derivatives/checkpoints created.
+
+
+## 11. Dedicated real-water dynamics and vehicle wake — Manual 44
+For detailed water behavior beyond basic puddle splashes, read `44-REAL-WATER-DYNAMICS-VEHICLE-SPLASH-WAKE-AND-INTERACTION.md`. It defines shallow-film, puddle, deep-water and pool scenarios; contact-driven tire displacement; front/side/rear water movement; asymmetric spray sheets and droplets; trailing wakes; surface recovery; and solver selection across Water Bodies, shallow-water methods, 2D/3D FLIP, Niagara particles and shader approximations. A rings-only effect is a failed realism gate. Validate the complete event in a repeatable test map and document the actual simulation method and performance.
