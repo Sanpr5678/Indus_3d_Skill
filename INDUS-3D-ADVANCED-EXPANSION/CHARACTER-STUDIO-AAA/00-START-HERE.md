@@ -182,3 +182,7 @@ For every car-through-puddle, vehicle-in-water, river/pool interaction or water-
 
 ## Advanced clouds, weather and full-scene audio routing
 For sky, cloud, weather, sunlight, cloud-shadow or god-ray work, read Manual 45 with Manuals 18, 29, 43 and 46. Build smooth layered volumetric cloud forms, coherent cloud shadows, atmospheric scattering and wind-driven transitions; couple visible weather to precipitation, wet surfaces, foliage, water and synchronized audio. For any sound-rich scene, read Manual 46 with Manuals 32–34. Target 1,000+ distinct sound-event definitions/variation slots across the documented categories, but count actual audio files separately. Fictional action-prop sounds must be original stylized game/film designs, not real-world weapon recordings or replications. Preserve source assets and report what is actually created and tested.
+
+
+## Manual 47 — Image-driven AAA scene diagnosis and visual QA
+Read `47-IMAGE-DRIVEN-AAA-SCENE-DIAGNOSIS-RECONSTRUCTION-AND-VISUAL-QA.md` whenever a user supplies a render, screenshot or reference and asks for quality fixes. Diagnose visible defects first, route horse/human/environment/PBR/water/lighting specialists to the relevant existing manuals, preserve the original project, and run a preview → compare → correct → re-render loop. Do not claim hidden mesh, rig, simulation or project edits from an image alone; report verified changes and remaining WIP/NOT TESTED items.
