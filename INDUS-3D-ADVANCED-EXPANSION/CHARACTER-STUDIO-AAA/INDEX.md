@@ -132,3 +132,9 @@ Manual 39 adds region-aware scene families for Indian villages, heritage archite
 - [40 — Realism-First Horse and Human Character Quality Gate](40-REALISM-FIRST-HORSE-AND-HUMAN-CHARACTER-QUALITY-GATE.md)
 
 Manual 40 adds staged construction, anti-shortcut rules, separate horse and human realism checks, reference comparison, iteration and hard acceptance gates. It supplements Manuals 25, 27 and 37; it does not replace them.
+
+
+## AAA water, vehicle interaction, lighting, assets and audio realism
+- [41 — AAA Water, Vehicle Interaction, Lighting, Asset and Audio Realism](41-AAA-WATER-VEHICLE-INTERACTION-LIGHTING-ASSET-AND-AUDIO-REALISM.md)
+
+Manual 41 adds a hard realism gate for tire-driven puddle displacement, splash/ripple/wake behavior, vehicle grounding, wet-road materials, warm volumetric lighting and god rays, coherent environment design, legitimate downloadable assets, authentic licensed vehicle/rain/water audio, event synchronization and repeatable visual/physics/audio QA. It supplements Manuals 26, 29–36 and does not replace them.
