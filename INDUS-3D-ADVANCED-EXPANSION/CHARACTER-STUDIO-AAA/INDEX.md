@@ -148,3 +148,9 @@ Manual 42 defines a lead producer plus specialist roles for reference research, 
 
 ## Dynamic specialist teams and automatic toolchain selection
 Manual 42 is not limited to nine fixed roles. It dynamically adds map/GIS, world/level design, terrain, architecture, ecology/biomes, trees, character, rigging, vehicle, props, materials, water/weather, VFX, audio, optimization, integration, render and QA specialists according to task complexity. It also defines a dedicated tool-discovery/planning stage and first-class map/open-world routing, using Manuals 17, 22, 35, 36 and 39.
+
+
+## PBR, shading, lighting and visual fidelity system
+- [43 — AAA PBR, Shading, Lighting and Visual Fidelity System](43-AAA-PBR-SHADING-LIGHTING-AND-VISUAL-FIDELITY-SYSTEM.md)
+
+Manual 43 expands material/look-development roles, PBR channel discipline, layered shaders, geometry-to-material agreement, motivated lighting, physically grounded god rays and volumetrics, foliage translucency/wind, post-rain wetness, camera/color pipeline, automatic technique selection and evidence-based QA. It supplements Manuals 08, 18–20, 29–31, 33, 36 and 41; it does not replace them.
