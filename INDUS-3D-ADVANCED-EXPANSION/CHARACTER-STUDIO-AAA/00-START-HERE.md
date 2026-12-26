@@ -153,3 +153,9 @@ For every horse or human character request, read Manual 40 in addition to the re
 
 ## Mandatory AAA water, vehicle and cinematic realism gate
 For car/racing scenes, rain, puddles, water physics, wet roads, cinematic lighting, asset downloads or vehicle sound, read Manual 41 and the relevant specialist manuals (vehicle: 26; VFX/simulation: 29; scene polish: 30; physics/material/audio: 33–34; multi-tool selection: 36). Do not use decorative repeated rings or floating white spray as a substitute for water interaction. Tie splashes to real tire contact, depth and speed; test grounding, ripples, wake and spray direction. Use licensed, inspected downloadable models and genuine sound assets when requested and actually available. Build warm atmospheric lighting and god rays with volumetrics and coherent light paths. Do not add an unrequested generic city skyline. Test final renders and playback; failed gates remain WIP. Preserve all existing source files.
+
+
+42. `42-MULTI-AGENT-3D-STUDIO-ORCHESTRATION-RENDER-AND-QA.md`
+
+## Multi-agent production team, rendering and QA
+For every substantial 3D scene or cinematic task, read Manual 42. Use one lead producer to coordinate specialist roles for references, environment/trees, modeling, PBR, lighting, simulation/VFX, audio, rendering and independent QA. Delegate bounded independent tasks to real sub-agents only when supported by the active runtime; otherwise run separate specialist passes with explicit handoff notes and never claim multiple models ran. Keep project integration under one owner, avoid concurrent writes to shared files, render previews, review defects, iterate, then render finals and report verified evidence. Preserve all original project and skill files.
