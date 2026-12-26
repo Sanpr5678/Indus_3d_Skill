@@ -44,3 +44,29 @@ Check sync to animation/events, source plausibility, loop seams, variation, dist
 
 ## Routing
 Use this manual with Manual 34 for broad SFX discovery, Manual 32 for voice/dialogue, Manual 33 for Foley/interaction, Manual 45 for weather/cloud audio, and Manual 41 for vehicle/audio realism.
+
+
+## Dedicated 200+ fictional game-prop sound catalogue
+
+**Target:** at least 200 distinct original cue designs/variation slots for clearly imaginary, nonfunctional game and film props. These are not recordings or acoustic replicas of real firearms. Do not derive them from real weapon recordings, model-specific signatures, firing mechanisms or operational behavior.
+
+Create at least 20 distinct cue concepts in each of these ten fictional sound families (200 minimum):
+1. Energy emitters: soft pulse, bright pulse, deep pulse, unstable pulse, charged tone, release accent, short tail, long tail, distant version, muffled version and further original tonal variations.
+2. Plasma/fantasy effects: airy flare, crystalline burst, resonant shimmer, magical crackle, spectral sweep and other invented textures.
+3. Mechanical sci-fi props: abstract servo movement, fictional latch, synthetic power-up, magnetic lock, panel movement and invented mechanism Foley.
+4. Heavy cinematic impacts: broad low-frequency thump, layered debris-like accent, resonant body hit, distant impact and stylized impact tails.
+5. Compact arcade effects: short synthetic ticks, tonal pops, digital bursts, soft UI-like feedback and distinct pitch/color variations.
+6. Large-scale fictional devices: deep atmospheric activation, slow energy swell, wide cinematic release, distant environmental tail and scale variations.
+7. Non-real projectile fantasy effects: airy pass-by, stylized magical streak, soft Doppler-like sweep, sparkling trail and abstract impact punctuation; do not imitate real projectile acoustics.
+8. Transforming props: fictional unfold/fold Foley, synthetic locking tones, energy transfer, material creak and transition accents.
+9. Shield/deflection effects: soft barrier ripple, crystalline ping, resonant shimmer, damped contact and layered energy response.
+10. Game feedback variants: equip/unequip for imaginary props, selection, charge-state UI, cooldown-ready tone, low-power alert and cinematic transition cues.
+
+For every family create a minimum of 20 individually named entries, with at least 3 designed variations per entry where practical. The 200 count refers to distinct authored cue concepts, not automatically to 600 finished recordings. Maintain a manifest with cue ID, fictional family, creative description, duration class, variation IDs, intended game event, mix bus, file path, provenance and status. Keep the sounds recognizably original and avoid copying any real-world weapon's sound identity.
+
+### Implementation and acceptance gate
+- Build original layered audio from synthesized tones, abstract noise textures, Foley recorded from ordinary harmless materials, and/or properly licensed generic cinematic libraries.
+- Do not label a sound "real gun audio", "authentic firearm recording" or a model-specific sound. Use labels such as ORIGINAL_FICTIONAL_PROP_SFX.
+- Keep cues synchronized to fictional animation/game events, with distance, occlusion, reverb, indoor/outdoor mix and sensible concurrency.
+- Create preview renders and compare the sound against the fictional art direction, not against real weapon recordings.
+- Report the number of cue concepts, variation files actually rendered, and final audio files separately. If only the catalogue exists, mark audio files NOT CREATED. Do not claim 200 finished audio files until 200 files have been generated/recorded, checked and listed in the manifest.
