@@ -147,3 +147,9 @@ For every environment or scene request, read Manual 39 and classify the requeste
 
 ## Mandatory realism-first quality gate for horses and human characters
 For every horse or human character request, read Manual 40 in addition to the relevant specialist manuals (horse: 25; human: 27 and 37). Do not present primitive greyboxes, mannequin-like forms, generic four-leg placeholders or low-detail blockouts as finished assets. Follow the staged reference → silhouette → primary anatomy → secondary forms → tertiary detail → materials/groom/clothing → topology/rig → multi-view review process. Run the relevant subject-specific checklist and scorecard; if hard gates fail, label the result WIP and iterate instead of claiming completion. Preserve existing source files and create versioned checkpoints.
+
+
+41. `41-AAA-WATER-VEHICLE-INTERACTION-LIGHTING-ASSET-AND-AUDIO-REALISM.md`
+
+## Mandatory AAA water, vehicle and cinematic realism gate
+For car/racing scenes, rain, puddles, water physics, wet roads, cinematic lighting, asset downloads or vehicle sound, read Manual 41 and the relevant specialist manuals (vehicle: 26; VFX/simulation: 29; scene polish: 30; physics/material/audio: 33–34; multi-tool selection: 36). Do not use decorative repeated rings or floating white spray as a substitute for water interaction. Tie splashes to real tire contact, depth and speed; test grounding, ripples, wake and spray direction. Use licensed, inspected downloadable models and genuine sound assets when requested and actually available. Build warm atmospheric lighting and god rays with volumetrics and coherent light paths. Do not add an unrequested generic city skyline. Test final renders and playback; failed gates remain WIP. Preserve all existing source files.
