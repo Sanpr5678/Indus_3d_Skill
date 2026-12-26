@@ -141,3 +141,9 @@ For every substantial modeling task, read Manual 38. Plan the asset as logical s
 
 ## Mandatory Indian and international scene selection
 For every environment or scene request, read Manual 39 and classify the requested region, biome, era, architecture and use case before modeling. Support Indian regional environments and international scene families; do not default to Japanese or generic fantasy scenes. Build regionally coherent modular assets with multiple meshes, appropriate materials, vegetation, lighting, sound and references. Distinguish researched facts from artistic invention and preserve source files.
+
+
+40. `40-REALISM-FIRST-HORSE-AND-HUMAN-CHARACTER-QUALITY-GATE.md`
+
+## Mandatory realism-first quality gate for horses and human characters
+For every horse or human character request, read Manual 40 in addition to the relevant specialist manuals (horse: 25; human: 27 and 37). Do not present primitive greyboxes, mannequin-like forms, generic four-leg placeholders or low-detail blockouts as finished assets. Follow the staged reference → silhouette → primary anatomy → secondary forms → tertiary detail → materials/groom/clothing → topology/rig → multi-view review process. Run the relevant subject-specific checklist and scorecard; if hard gates fail, label the result WIP and iterate instead of claiming completion. Preserve existing source files and create versioned checkpoints.
