@@ -169,3 +169,8 @@ Use for smooth volumetric cloud types, layered density, cloud self-shadowing, so
 ## 46 — Expanded 1,000+ Game and Film Audio Library
 `46-EXPANDED-1000-PLUS-GAME-AND-FILM-AUDIO-LIBRARY.md`
 Use for a 1,000+ event-definition/variation target spanning environment, weather, water, animals, Foley, vehicles, machines, props, UI and cinematic audio. Definitions are not audio files; track actual recordings/generated assets separately. Fictional prop sounds remain original and non-operational. Read with Manuals 32–34 and 45.
+
+
+## 47 — Image-Driven AAA Scene Diagnosis, Reconstruction and Visual QA
+`47-IMAGE-DRIVEN-AAA-SCENE-DIAGNOSIS-RECONSTRUCTION-AND-VISUAL-QA.md`
+Use when a user provides a screenshot, render or reference image and wants visible quality defects fixed. Covers defect ranking, dynamic specialist routing, horse/human anatomy checks, environment and PBR review, image comparison, preview-correction iterations, non-destructive checkpoints and evidence-based PASS/FAIL/WIP reporting. Read with Manuals 25–27, 37, 39–44 as relevant.
