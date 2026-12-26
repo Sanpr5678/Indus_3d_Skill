@@ -221,3 +221,7 @@ List:
 - Unreal Engine Physics: https://dev.epicgames.com/documentation/en-us/unreal-engine/physics-in-unreal-engine
 - Unreal Engine Audio: https://dev.epicgames.com/documentation/en-us/unreal-engine/audio-in-unreal-engine
 - Unreal Engine MetaSounds: https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-in-unreal-engine
+
+
+## Mandatory vehicle-water realism extension — Manual 41
+For tire/puddle interaction, wet-road materials, water physics and water-event audio, also follow Manual 41. Distinguish solver simulation, engine physics, particle approximation and shader-only water. Trigger spray from verified tire contact and vary it by depth and speed; test ripple propagation, wake, spray direction, collision clipping and vehicle grounding. A flat shader or repeated white rings are not full water physics. Use event-driven, separately mixed authentic audio and verify playback synchronization.
