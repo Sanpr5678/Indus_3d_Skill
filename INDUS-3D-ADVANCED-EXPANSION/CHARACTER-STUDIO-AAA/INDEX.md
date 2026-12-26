@@ -138,3 +138,9 @@ Manual 40 adds staged construction, anti-shortcut rules, separate horse and huma
 - [41 — AAA Water, Vehicle Interaction, Lighting, Asset and Audio Realism](41-AAA-WATER-VEHICLE-INTERACTION-LIGHTING-ASSET-AND-AUDIO-REALISM.md)
 
 Manual 41 adds a hard realism gate for tire-driven puddle displacement, splash/ripple/wake behavior, vehicle grounding, wet-road materials, warm volumetric lighting and god rays, coherent environment design, legitimate downloadable assets, authentic licensed vehicle/rain/water audio, event synchronization and repeatable visual/physics/audio QA. It supplements Manuals 26, 29–36 and does not replace them.
+
+
+## Multi-agent 3D studio, rendering and independent QA
+- [42 — Multi-Agent 3D Studio Orchestration, Rendering and QA](42-MULTI-AGENT-3D-STUDIO-ORCHESTRATION-RENDER-AND-QA.md)
+
+Manual 42 defines a lead producer plus specialist roles for reference research, environment/vegetation, modeling, PBR materials, lighting/camera, simulation/VFX, audio, rendering and independent QA. It specifies real sub-agent use only when the runtime supports it; otherwise Claude must run clearly labelled specialist passes, coordinate handoffs, integrate outputs, render previews/finals, iterate on defects and preserve source files.
