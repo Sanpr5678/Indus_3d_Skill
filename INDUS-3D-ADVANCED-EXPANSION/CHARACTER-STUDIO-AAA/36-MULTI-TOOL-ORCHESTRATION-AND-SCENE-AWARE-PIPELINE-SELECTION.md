@@ -279,3 +279,7 @@ A single effect may legitimately pass through more than one stage (for example, 
 For every task, produce a compact matrix of **requirement → selected tool → output → receiving tool → verification**. Include only tools that perform a real stage. Mark the rest NOT NEEDED, UNAVAILABLE or BLOCKED with a short reason. The number 17 is the size of this shortlist, not a requirement to launch 17 applications for every scene.
 
 - Manual 37 — Complete Humanoid Skeleton, Full-Body Rigging and Animation System: `37-COMPLETE-HUMANOID-SKELETON-AND-ANIMATION-SYSTEM.md`. Use it whenever a humanoid character needs a full-body rig, finger/foot articulation, facial controls, IK/FK, animation clips or UE5 retargeting.
+
+
+## 13. Agent-to-tool orchestration handshake
+Tool selection and agent allocation are one coordinated planning step. First split the brief into deliverables and technical domains; then assign one owner to each independent workstream and map its required tools. Do not create a separate agent for every application: one specialist may use several tools, and one tool may be shared by sequential specialists through exported files. Choose agent quantity using Manual 42 Section 11. A tool being listed in the ecosystem does not mean it is installed, licensed, connected or controllable. Verify actual access before assigning work. The lead owns integration and the independent QA worker validates the final combined result.
