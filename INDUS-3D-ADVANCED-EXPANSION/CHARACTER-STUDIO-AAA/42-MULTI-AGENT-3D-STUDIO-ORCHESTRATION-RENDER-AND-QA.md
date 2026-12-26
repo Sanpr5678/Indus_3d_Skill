@@ -186,3 +186,71 @@ The lead provides:
 
 ## Core rule
 Work like a small production studio: one lead coordinates specialist work, dedicated roles build and review, a render operator produces previews/finals, and an independent critic finds defects. Coordinate the team; do not dump random objects into a scene. Quality comes from clear ownership, evidence, iteration and integration—not merely from using the word multi-agent.
+
+
+## 10. Dynamic team composition — never limit the studio to the example roles
+The roles above are a starter roster, not a fixed nine-agent limit and not a complete list. The lead must dynamically create the specialist task list from the user's actual brief. Add, combine or omit roles as needed. A large open-world map may need a GIS/map analyst, terrain specialist, road-network specialist, biome/ecology specialist, procedural-world builder, architecture specialist, streaming/World Partition specialist and navigation/level-design reviewer. A character task may need anatomy, grooming, clothing, rigging, skinning and animation specialists. A vehicle task may need hard-surface modeling, materials, suspension/vehicle physics, tire-water interaction and vehicle audio specialists.
+
+Possible specialist roles include:
+- Map/GIS and real-world geography analyst: map references, coordinate systems, elevation/DEM, road/water networks, landmarks, scale and source licensing.
+- World/level designer: playable layout, traversal, landmarks, gameplay spaces, World Partition and streaming.
+- Terrain and landscape specialist: heightfields, erosion, cliffs, soil layers, shorelines and terrain materials.
+- Architecture specialist: regional buildings, interiors, modular kits, structural logic and culturally coherent details.
+- Biome/ecology specialist: region-appropriate tree species, vegetation layers, distribution rules, seasonal variation and ground cover.
+- Tree/plant specialist: species-specific trunk, branching, crown, leaves, roots, bark, leaf materials and wind response.
+- Character/creature/horse specialist: anatomy, silhouette, groom, clothing, topology and reference matching.
+- Rigging/animation specialist: skeleton, skinning, deformation, retargeting, motion and contact tests.
+- Vehicle/mechanical specialist: body parts, wheels, suspension, mechanical movement and interaction.
+- Props/assets specialist: modular props, scale, pivots, UVs, collision and asset organization.
+- Materials/texture specialist: PBR authoring, texture baking, texel density and surface variation.
+- Water/weather specialist: water bodies, post-rain surfaces, fluid interaction, wetness, fog, wind and atmosphere.
+- VFX/simulation specialist: particles, Niagara, fluids, cloth, smoke, mist, debris and caches.
+- Lighting/camera specialist: composition, exposure, GI, reflections, volumetrics and shot continuity.
+- Audio specialist: ambience, Foley, event-driven sound, dialogue and spatial mix.
+- UI/gameplay/interactivity specialist: only when the requested deliverable needs interfaces, triggers, logic or player interaction.
+- Optimization/technical artist: LODs, Nanite suitability, draw calls, memory, shader complexity, overdraw, streaming and target-device profiling.
+- Build/integration specialist: imports, naming, project structure, dependencies, packaging and re-open validation.
+- Render operator and independent QA critic: preview/final output, evidence, defect reports and acceptance gates.
+
+## 11. Dedicated tool-discovery and tool-selection role
+Before specialist work begins, assign the lead or a dedicated Toolchain Planner to inspect the available tool ecosystem and select applications and techniques from the actual task. Do not hardcode Blender-only, UE5-only or a fixed set of 1–2 tools. Check the 17-tool ecosystem in Manual 17 and installation/availability rules in Manual 22, plus any other genuinely available plugins, scripts, APIs and connected services.
+
+For every scene domain, decide:
+1. What must be produced?
+2. Which application or technique is best suited?
+3. Is it installed, licensed, connected and actually controllable in this runtime?
+4. What input/output formats and handoff are required?
+5. What is the target platform and performance budget?
+6. Can the work be parallelized safely?
+7. What evidence proves the tool was actually used and the output works?
+
+Examples of automatic routing:
+- Open-world/map brief: map/GIS and elevation sources → terrain authoring → roads/water/landmarks → procedural vegetation → Blender asset cleanup → UE5 world assembly/streaming → lighting/audio → profiling.
+- Detailed house/interior: reference/floor-plan analysis → architecture modeling → furniture/props → Substance PBR materials → lighting/camera → UE5 walkthrough if requested → QA.
+- Forest/jungle: biome/species research → SpeedTree or Geometry Nodes/Houdini vegetation → terrain and understory → PBR bark/leaf/soil → UE5 foliage/PCG/wind → ambience → overdraw/LOD profiling.
+- Character: reference/anatomy → Blender/Maya modeling and rigging → ZBrush sculpt if useful → garment/groom tools if available → Substance Painter → UE5 integration and deformation QA.
+- Cinematic car: licensed asset search or modeling → mechanical components → PBR materials → UE5 vehicle/physics → Niagara/Houdini effects if needed → engine/tire audio → camera/lighting → render and QA.
+
+Tool selection must be evidence-based and adaptive. The tool planner must not force all 17 applications into every job. It must choose the complete useful set, not merely the first familiar tools. If a suitable application is missing, report it and select a verified alternative where possible. Never claim an installation, download, import, simulation, render or test that did not happen.
+
+## 12. Map and large-world projects are first-class workflows
+Never treat map generation as just placing trees on a flat plane. When the brief includes a map, open world, large landscape, real location or region:
+- Assign a map/GIS specialist and world/level-design specialist when the task warrants it.
+- Establish map bounds, real-world or fictional scale, coordinate reference system, elevation source, units and target world partitioning.
+- Analyse terrain, coastlines, rivers, lakes, roads, bridges, settlements, landmarks, biome boundaries and traversal.
+- Separate sourced geographic facts from artistic invention; record data source and licence.
+- Build terrain and infrastructure before scattering assets.
+- Create region-aware vegetation and architecture; do not populate every region with the same generic trees/buildings.
+- Plan navigation, sightlines, gameplay spaces, streaming cells, LOD/HLOD and memory budgets.
+- Review the map from overview, mid-distance and player-height camera views.
+- Validate world scale, terrain seams, road continuity, water flow, collision, navigation and target-platform performance.
+- Read Manuals 35 and 39 together with 36 and this manual; use the relevant terrain, tree, architecture, PBR and UE5 manuals.
+
+## 13. Adaptive team-size and execution policy
+The lead selects team size based on task complexity, not a fixed number:
+- Small single prop: brief/reference, model, material and QA roles may be combined into a few passes.
+- Medium scene: separate environment, asset, material/lighting, render and QA responsibilities.
+- Large map or cinematic: create a broader specialist roster with dedicated GIS/world, terrain, architecture, vegetation, asset, material, simulation, audio, optimization, integration, render and QA workstreams.
+- For each role, state whether it is a real independent sub-agent or a simulated specialist pass.
+- Do not create redundant agents with overlapping ownership. Each deliverable has one accountable owner and one reviewer.
+- The lead keeps the user brief as the source of truth and rejects irrelevant additions.
