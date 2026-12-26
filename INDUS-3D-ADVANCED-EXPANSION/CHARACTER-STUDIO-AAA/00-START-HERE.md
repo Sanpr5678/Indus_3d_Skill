@@ -194,3 +194,9 @@ For every substantial task, read Manual 42 Section 11 before work begins. Estima
 
 ## Default: Claude launches the right agents automatically
 The user should never need to write “use agents”, provide agent links, choose agent names or specify the number of workers. This is the default operating mode for every task. Before starting, Claude must inspect the active runtime for native agent/team launch capabilities and permissions, classify the task, then automatically create the smallest effective real team for substantial or multi-discipline work. Select specialist roles and team size from the task; parallelize independent work; keep one integration lead; collect deliverables and run QA. For trivial work, do not create unnecessary workers. Do not pause to ask the user to authorize routine delegation or to supply agent links when the runtime can discover and launch workers itself. If the runtime does not expose real agent execution, clearly disclose that fact and use a labelled single-agent fallback—never simulate agents or claim they were launched. This default applies even when the user's request does not mention agents.
+
+
+48. `48-CONSISTENT-AAA-CHARACTER-HORSE-AND-FICTIONAL-PROP-PRODUCTION.md`
+
+## Consistent character, horse and fictional prop quality routing
+For every human, horse, creature or fictional game/film prop request, automatically read Manual 48 alongside the relevant specialist manuals. Create a fresh design identity for each asset, compare against prior approved assets to avoid repetitive default designs, and enforce multi-view reference review, anatomy, detailed forms, subject-correct rigs, groom/clothing/tack, PBR and QA. Fictional weapon-like props remain nonfunctional exterior art only under Manual 28. Preserve original project files and label unverified stages honestly.
