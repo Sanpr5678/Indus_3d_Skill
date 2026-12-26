@@ -174,3 +174,7 @@ Use for a 1,000+ event-definition/variation target spanning environment, weather
 ## 47 — Image-Driven AAA Scene Diagnosis, Reconstruction and Visual QA
 `47-IMAGE-DRIVEN-AAA-SCENE-DIAGNOSIS-RECONSTRUCTION-AND-VISUAL-QA.md`
 Use when a user provides a screenshot, render or reference image and wants visible quality defects fixed. Covers defect ranking, dynamic specialist routing, horse/human anatomy checks, environment and PBR review, image comparison, preview-correction iterations, non-destructive checkpoints and evidence-based PASS/FAIL/WIP reporting. Read with Manuals 25–27, 37, 39–44 as relevant.
+
+
+## Dynamic real-agent allocation
+Manual 42 Section 11 defines task-based team sizing, agent selection by job type, runtime capability checks, real worker lifecycle, parallelism rules and evidence-based reporting. Team size is dynamic; do not force a fixed roster or simulate agents when the runtime lacks independent delegation.
