@@ -1,0 +1,46 @@
+# 46 — Expanded 1,000+ Game and Film Audio Event Design Library
+
+**Status:** Additive production manual. Extends Manuals 32, 33 and 34. This is a taxonomy and production target, not a claim that 1,000 recorded audio files are already included.
+
+## Mission
+Make scenes sound believable through correct source selection, event timing, acoustic space, layered design, variation, spatialization and mix. Do not fill a scene with unrelated loops or one generic sound reused everywhere.
+
+## 1,000+ event/variation target
+Build a searchable catalogue of at least 1,000 distinct sound-event definitions and variation slots across these families. A definition is not an audio file: track authored/generated/recorded files separately and report actual counts honestly.
+
+1. Environment beds: forests, grasslands, deserts, mountains, coasts, rivers, wetlands, caves, cities, villages, farms, industrial zones, interiors and crowds.
+2. Weather: breeze, gusts, leaves, branches, rain intensities, roof/window/ground rain, thunder distance classes, snow/wind, fog ambience and post-rain drips.
+3. Water: stream, river, waterfall, lake, pool, shoreline, waves, boat wake, rain puddles, splashes, drips, underwater muffling and flowing drains.
+4. Animals: birds by habitat/time, insects, frogs, dogs, cats, livestock, horses and wildlife; use region-appropriate licensed/original sources.
+5. Human Foley: footsteps by footwear/surface, gait, pace, clothing, fabric, breathing, movement, hand contact, object handling and crowd layers.
+6. Architecture and props: doors, windows, gates, stairs, furniture, glass, ceramics, paper, wood, metal objects, switches, tools and household activity.
+7. Vehicles: cars, bikes, trucks, buses, trains, aircraft and boats; separate idle, acceleration, deceleration, gear/load state, tire/surface, cabin, exterior pass-by, braking, suspension, doors and environmental reflections.
+8. Machines and industry: motors, fans, pumps, generators, elevators, workshop ambience and mechanical cycles.
+9. Cinematic transitions: whooshes, risers, impacts, low-frequency accents, reverses, tonal transitions and scene-change beds.
+10. UI and interaction: navigation, confirmation, warnings, inventory, menus, notifications, accessibility cues and gameplay feedback.
+11. Fictional game/film action-prop audio: original, stylized, non-operational sound identities for imaginary devices and props. Use layered designed transients, tonal components, mechanical-style Foley and cinematic tails; do not use real-world weapon recordings, weapon-specific acoustic replication or operational weapon guidance.
+12. Music-support textures: original ambience, drones, pulses, stingers and transition stems; keep music separate from diegetic SFX.
+
+## Variation design
+For each event define: unique ID; family/subfamily; source object; gameplay/animation trigger; start/loop/stop; intensity; distance; surface/material; environment; perspective; randomization range; cooldown; concurrency limit; priority; occlusion; reverb/send; mix bus; platform tier; source/licence; file path; validation status. Use multiple genuinely distinct takes or generated variations, not merely random volume changes. Prevent obvious repetition and phase cancellation.
+
+## Realism rules
+- Match the visible source, material, motion and contact. A footstep must match gait and surface; a car sound must follow engine/load/speed and camera perspective; rain must match intensity and nearby surfaces.
+- Layer close detail, mid-distance activity and distant environmental bed at appropriate levels.
+- Use distance attenuation, obstruction/occlusion, room size, early reflections, reverb decay, stereo/spatial placement and indoor/outdoor transitions.
+- Use state machines and animation/gameplay events rather than playing every cue on a timer. Crossfade loops and prevent abrupt starts/stops.
+- Do not use the same generic bird, wind, engine or impact sound for every region and object.
+- Keep dialogue intelligible; use ducking and dedicated buses. Avoid excessive bass, clipping, harsh high frequencies and constant loudness.
+- For vehicles, use verified vehicle state and speed/load/camera context. For weather, sync cloud/rain/wind/thunder and surface audio with Manual 45.
+
+## Production and file management
+Create an audio manifest and cue sheet. Preserve imported source recordings; store edited derivatives separately. Record provenance and licence/permission. Use lossless masters for editing and suitable compressed runtime formats after QA. Never fabricate download links, asset licences, recording counts or completed files. If no audio-generation/recording tool is available, provide the event design, cue sheet and implementation plan and label audio files NOT CREATED.
+
+## Fictional prop sound boundary
+For fictional game props, design original sonic identities that communicate scale, energy and dramatic intent without copying real firearm signatures or providing weapon-operation details. Keep the library clearly fictional and nonfunctional. A target such as 200+ fictional prop sound variations means original designed variations across invented prop classes, not 200 real gun recordings.
+
+## QA
+Check sync to animation/events, source plausibility, loop seams, variation, distance, occlusion, indoor/outdoor changes, mix headroom, dialogue clarity, platform performance and missing-file references. Test with headphones and representative speakers. Mark each item RECORDED, GENERATED, LICENSED, PLACEHOLDER, NOT CREATED or NOT TESTED. Never count an event definition as a completed audio asset.
+
+## Routing
+Use this manual with Manual 34 for broad SFX discovery, Manual 32 for voice/dialogue, Manual 33 for Foley/interaction, Manual 45 for weather/cloud audio, and Manual 41 for vehicle/audio realism.
