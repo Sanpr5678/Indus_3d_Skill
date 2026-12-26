@@ -126,3 +126,9 @@ Manual 38 teaches Claude to plan and build assets from multiple logical meshes, 
 - [39 — Indian and International Environment Scene Library](39-INDIAN-AND-INTERNATIONAL-ENVIRONMENT-SCENE-LIBRARY.md)
 
 Manual 39 adds region-aware scene families for Indian villages, heritage architecture, natural biomes and modern cities, plus international environments across East Asia, Europe, the Middle East/North Africa, Africa, the Americas and Oceania. It includes multi-mesh breakdowns, regional materials/vegetation/audio, reference authenticity and Blender/UE5 workflows.
+
+
+## Realism-first character quality gate
+- [40 — Realism-First Horse and Human Character Quality Gate](40-REALISM-FIRST-HORSE-AND-HUMAN-CHARACTER-QUALITY-GATE.md)
+
+Manual 40 adds staged construction, anti-shortcut rules, separate horse and human realism checks, reference comparison, iteration and hard acceptance gates. It supplements Manuals 25, 27 and 37; it does not replace them.
