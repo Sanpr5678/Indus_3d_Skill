@@ -144,3 +144,7 @@ Manual 41 adds a hard realism gate for tire-driven puddle displacement, splash/r
 - [42 — Multi-Agent 3D Studio Orchestration, Rendering and QA](42-MULTI-AGENT-3D-STUDIO-ORCHESTRATION-RENDER-AND-QA.md)
 
 Manual 42 defines a lead producer plus specialist roles for reference research, environment/vegetation, modeling, PBR materials, lighting/camera, simulation/VFX, audio, rendering and independent QA. It specifies real sub-agent use only when the runtime supports it; otherwise Claude must run clearly labelled specialist passes, coordinate handoffs, integrate outputs, render previews/finals, iterate on defects and preserve source files.
+
+
+## Dynamic specialist teams and automatic toolchain selection
+Manual 42 is not limited to nine fixed roles. It dynamically adds map/GIS, world/level design, terrain, architecture, ecology/biomes, trees, character, rigging, vehicle, props, materials, water/weather, VFX, audio, optimization, integration, render and QA specialists according to task complexity. It also defines a dedicated tool-discovery/planning stage and first-class map/open-world routing, using Manuals 17, 22, 35, 36 and 39.
