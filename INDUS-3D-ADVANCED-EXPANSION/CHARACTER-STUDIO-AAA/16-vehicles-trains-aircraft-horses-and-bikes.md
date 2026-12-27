@@ -136,3 +136,7 @@ Official tool documentation:
 - Unreal Engine physics: https://dev.epicgames.com/documentation/en-us/unreal-engine/physics-in-unreal-engine
 - Unreal Engine splines: https://dev.epicgames.com/documentation/en-us/unreal-engine/spline-components-in-unreal-engine
 - Unreal Engine Control Rig: https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-unreal-engine
+
+
+## Required close-out for the reported car and horse WIP — Manual 54
+For the imported car's wheel rotation, steering and suspension tests, follow Manual 54 Work Package A. For the horse base search, quadruped rig, hoof contact and walk/trot validation, follow Work Package C. Do not treat static renders as proof of mechanical or gait completion.
