@@ -52,3 +52,7 @@ Record the actual target hardware, resolution, engine version, quality settings 
 
 ## 6. Delivery report
 Include source project path, exports, texture files, software versions, audit report, visual review images, target-engine test, known limitations and exact files changed. Preserve a clean source checkpoint before destructive optimization or export preparation.
+
+
+## Extended structural QA output
+The repository tool at tools/blender_qa.py now also reports triangle counts, material image-texture nodes, image resolution/path/packing state, armature bones, mesh-to-armature bindings, actions/keyframe counts, object animation data, constraints, drivers and active camera. Run it on every saved source project and retain the JSON report beside the asset QA. This is structural inspection only: it does not prove correct rigging, anatomy, wheel mechanics, suspension physics, visual quality or animation quality. Those require the manual's actual pose/motion tests and visual review.
