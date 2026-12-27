@@ -195,3 +195,8 @@ Hard visual acceptance gates for human characters, horses, cars, trees/vegetatio
 
 ## New executable utility
 - `tools/toolchain_audit.py` — read-only local CLI and Python-module discovery. It does not prove GUI control or remote integration access.
+
+
+
+## 51. `51-ASSET-FIRST-LICENSED-ASSET-ACQUISITION-AND-CPU-AWARE-PRODUCTION.md`
+Mandatory asset-first workflow for searching existing project libraries, evaluating licensed external assets, verifying asset-specific licence/attribution/redistribution terms, inspecting imported models, maintaining an asset manifest, and using CPU-aware previews without degrading hero assets into primitives. Read alongside Manuals 19, 25–27, 35, 39, 49 and 50.
