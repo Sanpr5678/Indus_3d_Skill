@@ -421,3 +421,7 @@ Never connect every downloaded map blindly. Inspect its filename, channel meanin
 
 ## 13. Hero-tree acceptance gate — Manual 50
 Apply Manual 50 to hero trees and visible foreground vegetation. Do not accept a cylinder with a generic foliage cloud, evenly spaced radial branches or repeated identical copies. Verify species or label approximation; compare whole-tree, bark, leaf/twig, branching and root references; build trunk taper, root flare, branch hierarchy and species-appropriate foliage; then inspect close-up, mid-distance and silhouette views. Record wind, LOD and engine checks separately.
+
+
+## 14. Japanese garden tree recovery task — Manual 54
+For the outstanding Japanese garden/tree work, execute Manual 54 Work Package E rather than stopping at tree theory. Build several distinct species silhouettes and age/season variants; do not reuse one canopy mesh across the whole garden. Candidate references include Poly Haven's CC0 library (https://polyhaven.com/license), a Japanese maple study (https://mint.gg/free-3d-models/japanese-maple-tree), and a Blender Japanese maple study (https://blendswap.com/blend/29804). Verify each individual asset's current licence and inspect the actual source mesh, leaf cards, branch structure, texture resolution and scale before use. A candidate tree is not accepted until it passes bark, branch, canopy, close-up and silhouette QA.
