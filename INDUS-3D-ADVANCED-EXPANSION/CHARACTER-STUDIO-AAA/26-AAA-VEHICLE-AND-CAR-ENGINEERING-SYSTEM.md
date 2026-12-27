@@ -96,3 +96,7 @@ Use parallax occlusion mapping (POM) selectively for shallow surface relief that
 
 ## 13. Mandatory vehicle rejection gate — Manual 50
 Apply Manual 50 before marking a car or vehicle complete. Reject box-like generic bodies, incorrect wheel centers, melted highlights, paper-thin panels, missing lamp/glass forms, blank interiors when visible, and absent orthographic review. Require a distinct design sheet, front/side/rear/top silhouette checks, coherent panel surfacing, separate wheel/tire/glass/light/material regions, camera-appropriate interior and verified pivots/import.
+
+
+## 14. Imported vehicle mechanical completion — Manual 54
+The reported Khronos vehicle is an imported base, not an original model authored by Claude. Preserve its source attribution and work on a copy. Execute Manual 54 Work Package A: set wheel origins at axle centres, create a vehicle root, implement distance-driven wheel rotation, front steering controls, per-wheel suspension travel and a bump-test animation. Validate forward/reverse motion, wheel direction, tyre-ground contact, clipping, pivot wobble and suspension return. Distinguish a constraint/animation approximation from a true physics simulation. Front/rear/interior beauty renders do not pass the animation gate; wheel animation and suspension remain WIP until the actual tests and preview are saved.
