@@ -91,3 +91,8 @@ Use parallax occlusion mapping (POM) selectively for shallow surface relief that
 - [ ] POM uses a real height source, sensible depth and a distance/platform fallback.
 - [ ] Large road damage uses geometry/decals where a shading illusion is insufficient.
 - [ ] Reflection and shader costs are profiled on the intended target.
+
+
+
+## 13. Mandatory vehicle rejection gate — Manual 50
+Apply Manual 50 before marking a car or vehicle complete. Reject box-like generic bodies, incorrect wheel centers, melted highlights, paper-thin panels, missing lamp/glass forms, blank interiors when visible, and absent orthographic review. Require a distinct design sheet, front/side/rear/top silhouette checks, coherent panel surfacing, separate wheel/tire/glass/light/material regions, camera-appropriate interior and verified pivots/import.
