@@ -214,3 +214,7 @@ The script is read-only. It does not install applications, expose remote connect
 
 ## Manual 51 — asset-first production and licensed asset acquisition
 For substantial character, horse, car, tree or environment work, read Manual 51 before modeling. Search the existing project and accessible asset libraries first; inspect exact candidate assets and verify their individual licences before download or redistribution. Keep original source, licence and attribution records. Primitive meshes are permitted for blockouts and distant proxies only—not finished hero assets. CPU limitations must be handled with LODs, instancing, reduced preview settings and staged rendering while preserving detailed source assets. Do not assert that no suitable asset exists without a recorded search.
+
+
+## Manual 52 — Practical demo-based learning
+Read `52-PRACTICAL-3D-DEMO-TRAINING-LIBRARY.md` for every non-trivial production task. Select the closest 1–3 completed demos from `demo-training/DEMO-INDEX.csv`, inspect their real editable project files and QA evidence, record exactly what was inspected, and transfer techniques rather than copying designs. The ten demo subjects are human character, horse/quadruped, vehicle, tree/vegetation, architecture/interior, Indian environment, international environment, water/weather, PBR look-development, and cinematic lighting/VFX. A demo counts as completed only when its native project, evidence, manifest, licence records and repeatable QA pass are present. Do not call this fine-tuning or permanent model training.
