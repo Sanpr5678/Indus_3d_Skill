@@ -55,3 +55,7 @@ Create sensible texture sets, LODs, material instances, collision only where req
 
 ## 12. Mandatory human-character rejection gate — Manual 50
 Apply Manual 50 before marking a human character complete. Reject generic repeated identities, blank smooth faces, mitten-like hands where visible, featureless single-shell clothing, spike-like hair and untested rigs. Require a distinct identity/proportion sheet, primary-to-tertiary form progression, face/hand/foot review, garment thickness and seams, hair-root/clump structure, clean deformation topology and pose/deformation evidence.
+
+
+## 13. Required licensed human base acquisition and rig completion — Manual 54
+Execute Manual 54 Work Package B before asking the user to upload a human model. Search for an adult human GLB/FBX base with useful topology, textures and a compatible rig, then inspect the downloaded file itself. Candidate leads include the MakeHuman asset licence FAQ (https://download.makehumancommunity.org/makehuman/faq/are_makehuman_files_free.html) and Mint's realistic person model (https://mint.gg/free-3d-models/realistic-person). Verify the exact asset licence independently of the software licence; inspect whether the actual model is static, rigged or animated. Finish materials, UVs, hair/clothing detail, skin weights and multi-pose deformation tests. A model preview or skeleton presence alone is not a finished character.
