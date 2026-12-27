@@ -7,3 +7,12 @@ Use the repository-level `SKILL.md` as the entry point. It connects the original
 - Original skill archive: `Indus-3D-Studio-ALL-IN-ONE-High-Graphics.zip`
 - Skill entry point: `SKILL.md`
 - Character production module: `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/`
+
+
+## Production execution and quality gates
+The Skill entry point now requires Manuals 49–50 for runtime tool discovery, real agent capability checks and strict visual acceptance of horses, human characters, vehicles, trees and Indian environments.
+
+When Python is available, run:
+`python tools/toolchain_audit.py --json`
+
+This read-only report discovers local CLI applications and selected Python modules. It does not install software or prove that an application, remote connector or agent runtime is controllable. See `SKILL.md` for the mandatory execution workflow.
