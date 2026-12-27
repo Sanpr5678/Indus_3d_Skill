@@ -20,3 +20,7 @@ This read-only report discovers local CLI applications and selected Python modul
 
 ## Manual 51 — Asset-first production
 Manual 51 requires searching existing and licensed asset libraries before building hero assets from scratch, verifying exact asset-specific licences and attribution, maintaining an asset manifest, inspecting imported assets, and using CPU-aware optimization without presenting primitive blockouts as finished work. See the Character Studio index and root `SKILL.md`.
+
+
+## Manual 52 — Practical demo-based learning
+Manual 52 adds a practical example-based learning system: ten required demo project categories, editable native source files, references, wireframes, textures, renders, manifests, licences and repeatable QA. Claude must inspect relevant completed demos before substantial 3D work and record which examples were actually used. The manual establishes the library structure and completion criteria; it does not falsely claim that the ten binary demo projects already exist.
