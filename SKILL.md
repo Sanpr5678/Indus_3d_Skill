@@ -219,3 +219,7 @@ For every imported or externally sourced asset and every substantial delivery, a
 
 ## Mandatory production recovery — Manual 54
 The outstanding V8 work must be executed, not merely documented. Read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/54-PRODUCTION-RECOVERY-VEHICLE-CHARACTER-AND-ENVIRONMENT-BACKLOG.md` and complete its five work packages: vehicle wheel/steering/suspension, human base/rig/materials, horse base/quadruped rig/gait, Indian village plus separate city, and Japanese garden plus varied trees. Search and inspect licensed assets before asking the user to upload anything. Use the actually available runtime (Blender-only if that is all the current environment provides); do not claim unavailable tools or agents. Save editable source projects, renders, animation/deformation tests, manifests and QA. V8 remains incomplete until the work-package acceptance gates pass.
+
+
+## Required Blender structural QA execution
+When Blender is available and a native .blend project has been saved, run the repository's tools/blender_qa.py against that project and retain the JSON report. Use the report to inspect triangles, UVs, material image-texture nodes, missing image paths, armatures, mesh bindings, actions/keyframes, constraints, drivers and cameras. Treat this as structural QA only; it never replaces visual comparison or actual animation/deformation/suspension tests. If Blender is not executable in the current runtime, mark the check NOT TESTED and do not fabricate a report.
