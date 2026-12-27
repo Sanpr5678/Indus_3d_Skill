@@ -27,3 +27,6 @@ Manual 52 adds a practical example-based learning system: ten required demo proj
 
 ## Manual 53 — Production case studies and evidence-based QA
 Manual 53 turns real production reports into repeatable learning cases. It requires clear imported-versus-original attribution, exact asset licence verification, separate trademark review, subsystem-level QA for vehicles/humans/horses/environments, current-runtime tool audits and evidence-backed PASS/WIP/FAIL/NOT TESTED/NOT DETECTED reporting. It treats triangle and material counts as diagnostics rather than standalone quality proof.
+
+## Manual 54 — V8 production recovery work
+Manual 54 turns the reported remaining work into mandatory executable tasks: complete the imported car's wheel/steering/suspension systems; source, rig and validate a human; source, rig and gait-test a horse; build separate regionally coherent Indian village and city scenes; and build a Japanese garden with multiple detailed tree assets. It requires local/online asset search before asking the user for uploads, current-runtime tool checks, editable project files, renders and animation/deformation QA. V8 must not be marked complete until these work packages pass.
