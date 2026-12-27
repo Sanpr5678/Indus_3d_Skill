@@ -206,3 +206,6 @@ Mandatory asset-first workflow for searching existing project libraries, evaluat
 - [52 — Practical 3D Demo Training Library and Example-Based Skill Acquisition](52-PRACTICAL-3D-DEMO-TRAINING-LIBRARY.md)
 
 Defines ten complete, inspectable demonstration projects, a demo manifest/index, mandatory example retrieval and inspection, transfer-to-new-task workflow, licence tracking, and evidence-based completion gates. It distinguishes Skill-level example-based learning from foundation-model fine-tuning.
+
+## 53. `53-PRODUCTION-CASE-STUDIES-ASSET-PROVENANCE-AND-EVIDENCE-QA.md`
+Production case-study interpretation and evidence-based QA. Covers imported-vs-original work, asset-specific CC BY attribution and trademark separation, geometry/material diagnostics, vehicle animation/suspension gates, human/horse/environment acceptance, runtime tool/agent audit reporting and PASS/WIP/FAIL/NOT TESTED/NOT DETECTED status discipline. Read with Manuals 49–52.
