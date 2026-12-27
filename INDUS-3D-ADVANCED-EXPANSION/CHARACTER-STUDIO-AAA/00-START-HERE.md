@@ -224,3 +224,7 @@ Read `53-PRODUCTION-CASE-STUDIES-ASSET-PROVENANCE-AND-EVIDENCE-QA.md` when impor
 
 ## Manual 54 — Mandatory V8 production recovery
 Before declaring V8 complete, execute `54-PRODUCTION-RECOVERY-VEHICLE-CHARACTER-AND-ENVIRONMENT-BACKLOG.md`. It is an action plan, not a report template: finish imported-car wheel rotation/steering/suspension; source and complete a licensed human; source and complete a quadruped horse with walk/trot tests; build a regionally coherent Indian village and separate city; and build the Japanese garden with a varied tree set. Search accessible sources first and request user uploads only after a documented unsuccessful search. Save actual .blend projects, renders, animation/deformation tests and QA evidence. Never mark a package PASS from still renders alone.
+
+## Existing effects: reuse before adding
+
+Do not create duplicate manuals or duplicate systems for effects already covered in the Skill. Use the cross-reference and mandatory no-duplicate workflow in the root `SKILL.md`. In particular, reuse Manuals 18, 29, 31, 33, 35, 41, 43, 44 and 45 for the supplied rendering/VFX/environment list. First inspect the existing manual, project assets and actual renderer; improve the existing implementation if incomplete. Only add a capability when it is genuinely missing. Record documentation, project implementation and renderer testing as separate statuses. The caption “Fire is still paper” is not a technical feature; duplicate mentions of god rays count as one feature.
