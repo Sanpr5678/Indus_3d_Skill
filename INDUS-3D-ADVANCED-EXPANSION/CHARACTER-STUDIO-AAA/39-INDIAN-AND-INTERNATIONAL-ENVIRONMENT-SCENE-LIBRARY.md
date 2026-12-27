@@ -120,3 +120,10 @@ Check regional coherence, scale, composition, mesh hierarchy, triangle counts, U
 
 ## 10. Prompt behavior
 If the user says “make an Indian scene”, do not return a Japanese garden by default. Ask or infer a regionally coherent Indian environment and state the chosen direction. If the user says “international scene”, identify a clear country/region and style rather than blending random global motifs. If the user requests both, create separate scene variants or a clearly designed comparison. Preserve all existing project files.
+
+
+
+## 11. Hard Indian environment acceptance gate — Manual 50
+For Indian environments, also apply Manual 50. Identify a specific region/state, climate, settlement type and era; do not use a generic pan-India preset. Build a site/street circulation plan, multiple non-identical building archetypes, region-appropriate vegetation, believable ground/road/sidewalk materials, utility infrastructure, background depth and motivated lighting. Require reference boards and wide, player-height and detail-camera reviews. A flat plane with a few generic buildings/trees, repeated facades or unrelated decorative props is WIP, not a completed Indian environment.
+
+For regional plant selection, read Manual 19 and verify species/biome suitability. Keep sourced observations distinct from artistic invention.
