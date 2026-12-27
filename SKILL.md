@@ -191,3 +191,16 @@ This is an automatic studio behavior, not an optional prompt recipe. The user mu
 
 ## Consistent character, horse and fictional prop production — Manual 48
 For every human, horse, creature or fictional game/film prop task, automatically read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/48-CONSISTENT-AAA-CHARACTER-HORSE-AND-FICTIONAL-PROP-PRODUCTION.md` alongside Manuals 25, 27, 28, 37, 40 and 47 as relevant. Create a fresh design identity and compare it with the project's design ledger so every asset does not default to the same generic character or horse. Enforce connected anatomy, subject-specific proportions, detailed face/hands/hooves, groom/clothing/tack, correct rigging, multi-view reference comparison and repeatable QA. For fictional weapon-like props, use only nonfunctional exterior art and decorative geometry as bounded by Manual 28; no operational internals or real-world construction details. Preserve all originals and report BLOCKOUT/WIP/REVIEW/PASS with evidence.
+
+
+
+## Mandatory execution enforcement — Manuals 49 and 50
+Before every substantial asset or scene task, read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/49-RUNTIME-TOOL-DISCOVERY-AGENT-AND-EXECUTION-ENFORCEMENT.md`
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/50-HIGH-FIDELITY-ASSET-AND-INDIAN-ENVIRONMENT-ACCEPTANCE.md`
+
+When Python execution is available, run `python tools/toolchain_audit.py --json` and save the actual report. Also inspect runtime-connected tools, MCP integrations and native agent/team capabilities separately; the script only detects local CLI executables and Python modules. Build a task-specific tool matrix and use every relevant accessible tool. Do not default to Blender-only when another suitable tool is available and controllable. Blender-only is allowed only when it is the only suitable accessible option, the user explicitly requests it, or a documented technical constraint requires it. Distinguish detected, installed, controllable and actually tested tools.
+
+For substantial multi-discipline work, inspect native agent capabilities and launch real independent workers when the runtime supports them. If it does not, explicitly report that real agents are unavailable; never simulate workers or invent IDs.
+
+For horse, human, car, tree and Indian-scene tasks, apply Manual 50 hard acceptance gates in addition to the relevant specialist manuals. Primitive blockouts and generic repeated assets must remain WIP. Require multi-view references, a distinct design, secondary forms, close-up details, material review, saved editable source and evidence-backed QA before PASS.
