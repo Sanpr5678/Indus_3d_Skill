@@ -221,3 +221,6 @@ Read `52-PRACTICAL-3D-DEMO-TRAINING-LIBRARY.md` for every non-trivial production
 
 ## Manual 53 — Production case studies and evidence-based QA
 Read `53-PRODUCTION-CASE-STUDIES-ASSET-PROVENANCE-AND-EVIDENCE-QA.md` when importing external assets or reporting a substantial result. It documents the asset-first vehicle case-study pattern, exact provenance/attribution checks, separate trademark review, vehicle/human/horse/environment acceptance gates, runtime tool/agent audit reporting and honest subsystem statuses. A reported tool audit or model metric is run-specific; rerun and attach evidence for the current environment.
+
+## Manual 54 — Mandatory V8 production recovery
+Before declaring V8 complete, execute `54-PRODUCTION-RECOVERY-VEHICLE-CHARACTER-AND-ENVIRONMENT-BACKLOG.md`. It is an action plan, not a report template: finish imported-car wheel rotation/steering/suspension; source and complete a licensed human; source and complete a quadruped horse with walk/trot tests; build a regionally coherent Indian village and separate city; and build the Japanese garden with a varied tree set. Search accessible sources first and request user uploads only after a documented unsuccessful search. Save actual .blend projects, renders, animation/deformation tests and QA evidence. Never mark a package PASS from still renders alone.
