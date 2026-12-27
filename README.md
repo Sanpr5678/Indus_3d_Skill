@@ -16,3 +16,7 @@ When Python is available, run:
 `python tools/toolchain_audit.py --json`
 
 This read-only report discovers local CLI applications and selected Python modules. It does not install software or prove that an application, remote connector or agent runtime is controllable. See `SKILL.md` for the mandatory execution workflow.
+
+
+## Manual 51 — Asset-first production
+Manual 51 requires searching existing and licensed asset libraries before building hero assets from scratch, verifying exact asset-specific licences and attribution, maintaining an asset manifest, inspecting imported assets, and using CPU-aware optimization without presenting primitive blockouts as finished work. See the Character Studio index and root `SKILL.md`.
