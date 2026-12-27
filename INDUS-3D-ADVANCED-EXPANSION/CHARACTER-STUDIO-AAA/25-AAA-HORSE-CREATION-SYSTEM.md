@@ -46,3 +46,7 @@ Author and rig in Blender; export a documented skeletal mesh and animation clips
 - [ ] Source, exports and QA report saved.
 
 A horse is complete only when the required files exist and these checks have actually been performed.
+
+
+## 12. Mandatory horse rejection gate — Manual 50
+Apply Manual 50 before marking a horse complete. Reject generic four-legged toy silhouettes, incorrect equine joint order, cylinder legs, disconnected neck/shoulder transitions, floating hooves, rigid spike manes and unreviewed coat repetition. Require front/side/rear and three-quarter reference comparisons, connected primary anatomy, distinct head/limb/hoof forms, groom flow, quadruped deformation tests and gait foot-contact review. Any failed hard gate remains WIP.
