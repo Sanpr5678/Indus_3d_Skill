@@ -223,3 +223,30 @@ The outstanding V8 work must be executed, not merely documented. Read `INDUS-3D-
 
 ## Required Blender structural QA execution
 When Blender is available and a native .blend project has been saved, run the repository's tools/blender_qa.py against that project and retain the JSON report. Use the report to inspect triangles, UVs, material image-texture nodes, missing image paths, armatures, mesh bindings, actions/keyframes, constraints, drivers and cameras. Treat this as structural QA only; it never replaces visual comparison or actual animation/deformation/suspension tests. If Blender is not executable in the current runtime, mark the check NOT TESTED and do not fabricate a report.
+
+## Existing visual-effects and rendering feature reuse
+
+**Do not add duplicate implementations or manuals for the feature list below.** These capabilities are already covered by the existing specialist workflows. Before changing anything, inspect the referenced manual and actual project/tool support. A manual mention is not proof that a feature is active or tested in a particular scene.
+
+| Existing capability | Existing workflow to reuse |
+|---|---|
+| Motion blur, emissive/bloom effects, fire-like visual effects, volumetric smoke, heat haze | Manual 29 (VFX and simulation), with automatic selection in Manual 31 |
+| Filmic tone mapping, cinematic finish, Fresnel/rim response, clearcoat/flake-style paint, real-time reflections, soft shadows, cascaded/directional shadow quality | Manual 43 (PBR, shading, lighting and visual fidelity), plus Manual 31 |
+| Volumetric fog, atmospheric scattering, god rays/light shafts, global illumination, ambient occlusion | Manuals 18 and 43; use Manual 45 for cloud/weather coupling |
+| Planar/water reflections and flow-driven water/mist effects | Manuals 18, 29, 41 and 44; select the method according to renderer and scene |
+| Signed-distance-field or other volumetric terrain approaches | Manuals 18 and 35; choose only where the installed toolchain supports the required workflow |
+| Procedural architecture and world dressing | Manuals 20, 30 and 39 |
+| Instanced foliage and species-aware vegetation | Manuals 18 and 19; use Manual 35 for large-world distribution |
+| Volumetric clouds and cloud shadows | Manual 45 |
+| Leaf translucency and foliage light response | Manuals 18, 19 and 43 |
+| Parallax/height-based surface depth and detailed PBR road materials | Manuals 33 and 43; verify the exact shader technique in the target renderer |
+
+The phrase “Fire is still paper” is a humorous caption/status note, not a rendering feature. Do not create a technical module for it. “God rays” appears more than once in the supplied list; treat it as one capability, not multiple additions.
+
+### Mandatory no-duplicate workflow
+1. Search existing manuals, scripts, shader graphs, project files and tool integrations before adding a feature.
+2. Reuse and improve the existing implementation in place when it is incomplete.
+3. Add a new implementation only when the capability is genuinely absent from both documentation and project/tool assets.
+4. Do not create a new manual just to repeat a feature already covered above.
+5. Report three separate states: documented in the Skill, implemented in the current project, and tested in the actual renderer. Never conflate them.
+6. If a technique is renderer-specific or unsupported in the detected runtime, record it as unavailable/not tested rather than silently substituting a different effect.
