@@ -200,3 +200,12 @@ The user should never need to write “use agents”, provide agent links, choos
 
 ## Consistent character, horse and fictional prop quality routing
 For every human, horse, creature or fictional game/film prop request, automatically read Manual 48 alongside the relevant specialist manuals. Create a fresh design identity for each asset, compare against prior approved assets to avoid repetitive default designs, and enforce multi-view reference review, anatomy, detailed forms, subject-correct rigs, groom/clothing/tack, PBR and QA. Fictional weapon-like props remain nonfunctional exterior art only under Manual 28. Preserve original project files and label unverified stages honestly.
+
+
+
+## Manuals 49–50 — mandatory execution and visual-quality enforcement
+Read Manual 49 before substantial production. Run `python tools/toolchain_audit.py --json` when Python is available, then inspect connected runtime tools and actual agent capabilities. Create a task-specific toolchain plan; do not default to Blender-only when other suitable tools are genuinely accessible. Never equate installed with controllable or detected with used.
+
+Read Manual 50 for every hero horse, human character, car, tree/vegetation asset and Indian environment. Its rejection criteria are hard gates: generic primitive forms, repeated templates, missing regional identity, weak silhouette, absent secondary details or missing reference evidence must remain WIP, not PASS.
+
+The script is read-only. It does not install applications, expose remote connectors or create agents.
