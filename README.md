@@ -30,3 +30,7 @@ Manual 53 turns real production reports into repeatable learning cases. It requi
 
 ## Manual 54 — V8 production recovery work
 Manual 54 turns the reported remaining work into mandatory executable tasks: complete the imported car's wheel/steering/suspension systems; source, rig and validate a human; source, rig and gait-test a horse; build separate regionally coherent Indian village and city scenes; and build a Japanese garden with multiple detailed tree assets. It requires local/online asset search before asking the user for uploads, current-runtime tool checks, editable project files, renders and animation/deformation QA. V8 must not be marked complete until these work packages pass.
+
+
+## Blender QA utility update
+The read-only tools/blender_qa.py audit now includes triangle counts, image-texture nodes and missing image paths, armature/bone and mesh-binding data, actions/keyframes, constraints, drivers and camera presence. It is a structural audit, not a visual-quality or behaviour test; use the relevant Manual 54 motion/deformation tests as well.
