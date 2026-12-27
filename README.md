@@ -24,3 +24,6 @@ Manual 51 requires searching existing and licensed asset libraries before buildi
 
 ## Manual 52 — Practical demo-based learning
 Manual 52 adds a practical example-based learning system: ten required demo project categories, editable native source files, references, wireframes, textures, renders, manifests, licences and repeatable QA. Claude must inspect relevant completed demos before substantial 3D work and record which examples were actually used. The manual establishes the library structure and completion criteria; it does not falsely claim that the ten binary demo projects already exist.
+
+## Manual 53 — Production case studies and evidence-based QA
+Manual 53 turns real production reports into repeatable learning cases. It requires clear imported-versus-original attribution, exact asset licence verification, separate trademark review, subsystem-level QA for vehicles/humans/horses/environments, current-runtime tool audits and evidence-backed PASS/WIP/FAIL/NOT TESTED/NOT DETECTED reporting. It treats triangle and material counts as diagnostics rather than standalone quality proof.
