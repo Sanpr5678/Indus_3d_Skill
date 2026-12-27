@@ -283,3 +283,14 @@ For every task, produce a compact matrix of **requirement → selected tool → 
 
 ## 13. Agent-to-tool orchestration handshake
 Tool selection and agent allocation are one coordinated planning step. First split the brief into deliverables and technical domains; then assign one owner to each independent workstream and map its required tools. Do not create a separate agent for every application: one specialist may use several tools, and one tool may be shared by sequential specialists through exported files. Choose agent quantity using Manual 42 Section 11. A tool being listed in the ecosystem does not mean it is installed, licensed, connected or controllable. Verify actual access before assigning work. The lead owns integration and the independent QA worker validates the final combined result.
+
+
+
+## 13. Mandatory executable preflight and no habitual Blender-only routing
+Before substantial production, read Manual 49 and run `python tools/toolchain_audit.py --json` when Python is available. Then inspect runtime-connected MCP tools, plugins, application bridges and agent capabilities separately. The audit script cannot detect remote integrations or prove GUI controllability.
+
+Do not select Blender merely because it is familiar or because it is the first available tool. If another relevant application is installed and controllable, evaluate it and use it for the stage where it is materially better (for example UE5 world assembly/PCG/Niagara, SpeedTree vegetation, Houdini procedural work, ZBrush sculpting or Substance texturing). A Blender-only result requires an explicit reason in the production plan: no other suitable tool is accessible, the user requested Blender-only, or a documented technical blocker applies.
+
+For each stage record DETECTED, INSTALLED, CONTROLLABLE, TESTED, UNAVAILABLE or BLOCKED. Record exact tool, version, operation, handoff file and evidence. Never list an application as used merely because it was discovered.
+
+Create `reports/production-plan.md` and `reports/execution-ledger.md` for substantial work. The plan records required/beneficial domains and dependencies; the ledger records only operations actually performed. A stage without a verified handoff remains WIP or BLOCKED.
