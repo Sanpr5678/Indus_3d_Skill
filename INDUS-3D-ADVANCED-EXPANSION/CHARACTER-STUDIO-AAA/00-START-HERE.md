@@ -209,3 +209,8 @@ Read Manual 49 before substantial production. Run `python tools/toolchain_audit.
 Read Manual 50 for every hero horse, human character, car, tree/vegetation asset and Indian environment. Its rejection criteria are hard gates: generic primitive forms, repeated templates, missing regional identity, weak silhouette, absent secondary details or missing reference evidence must remain WIP, not PASS.
 
 The script is read-only. It does not install applications, expose remote connectors or create agents.
+
+
+
+## Manual 51 — asset-first production and licensed asset acquisition
+For substantial character, horse, car, tree or environment work, read Manual 51 before modeling. Search the existing project and accessible asset libraries first; inspect exact candidate assets and verify their individual licences before download or redistribution. Keep original source, licence and attribution records. Primitive meshes are permitted for blockouts and distant proxies only—not finished hero assets. CPU limitations must be handled with LODs, instancing, reduced preview settings and staged rendering while preserving detailed source assets. Do not assert that no suitable asset exists without a recorded search.
