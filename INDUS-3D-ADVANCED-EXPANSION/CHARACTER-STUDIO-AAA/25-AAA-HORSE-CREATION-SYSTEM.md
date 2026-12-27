@@ -50,3 +50,7 @@ A horse is complete only when the required files exist and these checks have act
 
 ## 12. Mandatory horse rejection gate — Manual 50
 Apply Manual 50 before marking a horse complete. Reject generic four-legged toy silhouettes, incorrect equine joint order, cylinder legs, disconnected neck/shoulder transitions, floating hooves, rigid spike manes and unreviewed coat repetition. Require front/side/rear and three-quarter reference comparisons, connected primary anatomy, distinct head/limb/hoof forms, groom flow, quadruped deformation tests and gait foot-contact review. Any failed hard gate remains WIP.
+
+
+## 13. Required real-base acquisition and gait completion — Manual 54
+Execute Manual 54 Work Package C before requesting an upload from the user. Search accessible project assets and licensed GLB/FBX sources first. Candidate leads for inspection include the Mint horse collection (https://mint.gg/free-3d-models/collection/horses) and the rigged/textured horse listing at https://models.codelove.in/models/horse-brown-01/. These are not automatic hero-asset approvals: inspect actual anatomy, topology, texture resolution, rig hierarchy and gait quality. Reject low-poly placeholder horses for realistic hero use even if their licence is permissive. Complete quadruped skinning, hoof contact, walk and trot tests, then save native source, exports and evidence. User upload is a fallback only after a documented unsuccessful source search.
