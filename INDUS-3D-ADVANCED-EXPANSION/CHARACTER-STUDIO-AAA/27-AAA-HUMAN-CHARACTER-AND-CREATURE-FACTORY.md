@@ -51,3 +51,7 @@ Create sensible texture sets, LODs, material instances, collision only where req
 - [ ] Animation and deformation tests pass.
 - [ ] LODs, texture budgets and engine import validated.
 - [ ] Source and final deliverables are present and named accurately.
+
+
+## 12. Mandatory human-character rejection gate — Manual 50
+Apply Manual 50 before marking a human character complete. Reject generic repeated identities, blank smooth faces, mitten-like hands where visible, featureless single-shell clothing, spike-like hair and untested rigs. Require a distinct identity/proportion sheet, primary-to-tertiary form progression, face/hand/foot review, garment thickness and seams, hair-root/clump structure, clean deformation topology and pose/deformation evidence.
