@@ -96,3 +96,12 @@ Manual 36, `CHARACTER-STUDIO-AAA/36-MULTI-TOOL-ORCHESTRATION-AND-SCENE-AWARE-PIP
 
 ## Consistent AAA characters, horses and fictional props — Manual 48
 Manual 48 adds a design-variation ledger and stronger repeatable production gates so humans, horses and fictional game/film props do not keep falling back to the same generic default. It requires reference-led multi-view construction, anatomy and rig QA, deliberate brief-supported variation and non-destructive iteration. Fictional weapon-like props remain nonfunctional visual art only.
+
+
+
+## Manuals 49–50: execution enforcement and quality gates
+Manual 49 adds a mandatory runtime toolchain audit, real agent capability checks, task-specific multi-tool routing and evidence-based execution reporting. Run `python tools/toolchain_audit.py --json` when Python is available; inspect remote integrations and agent capabilities separately.
+
+Manual 50 adds strict acceptance/rejection gates for human characters, horses, cars, trees and Indian environments. It prevents primitive blockouts and generic repeated assets from being reported as finished.
+
+New utility: `tools/toolchain_audit.py` (read-only local executable/module discovery; not an installer).
