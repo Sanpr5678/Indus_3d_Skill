@@ -184,3 +184,14 @@ Manual 42 Section 11 defines task-based team sizing, agent selection by job type
 - [48 — Consistent AAA Character, Horse and Fictional Prop Production](48-CONSISTENT-AAA-CHARACTER-HORSE-AND-FICTIONAL-PROP-PRODUCTION.md)
 
 Manual 48 prevents repetitive generic outputs through a design-variation ledger, stronger human/horse construction gates, reference-led iteration, and a nonfunctional fictional-prop art workflow. Read with Manuals 25, 27, 28, 37, 40 and 47.
+
+
+
+## 49. `49-RUNTIME-TOOL-DISCOVERY-AGENT-AND-EXECUTION-ENFORCEMENT.md`
+Mandatory preflight for actual tool discovery, connected integrations, real agent-runtime detection, multi-tool selection, handoffs and honest execution reporting. Run `tools/toolchain_audit.py --json` when Python is available.
+
+## 50. `50-HIGH-FIDELITY-ASSET-AND-INDIAN-ENVIRONMENT-ACCEPTANCE.md`
+Hard visual acceptance gates for human characters, horses, cars, trees/vegetation and regionally coherent Indian environments. Generic blockouts and repeated assets cannot pass as finished work.
+
+## New executable utility
+- `tools/toolchain_audit.py` — read-only local CLI and Python-module discovery. It does not prove GUI control or remote integration access.
