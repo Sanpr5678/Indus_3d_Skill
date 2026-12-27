@@ -302,3 +302,10 @@ Every real worker must have: a unique runtime-provided ID, task brief, inputs, o
 
 ### User-facing report
 At completion, report planned team size versus actual agents launched, actual agent IDs (if exposed), which tasks ran in parallel, deliverables received, tools used, blocked work and QA results. Clearly distinguish real agents from a single assistant's internal specialist analysis.
+
+
+
+## 14. Enforced runtime agent check — Manual 49
+Before production, inspect the active Claude runtime for native Agent Teams/subagent execution and its actual concurrency limits. Launch independent workers only through a real runtime capability. Each worker must return an actual runtime identity, bounded task, separate deliverable and evidence. If no such capability is exposed, report `REAL AGENTS: UNAVAILABLE IN THIS RUNTIME`; do not substitute role-play, invented IDs or sequential personas and call them agents.
+
+Read Manual 49 for toolchain preflight and the required execution ledger. Tool detection and agent availability are separate checks. A Skill repository cannot grant capabilities that the active Claude runtime does not expose.
