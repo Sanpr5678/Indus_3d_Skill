@@ -416,3 +416,8 @@ Never connect every downloaded map blindly. Inspect its filename, channel meanin
 - Store the resource URLs and licences in this manual; let the artist download only the maps needed for the current tree.
 - If a small redistributable starter pack is later committed, keep it in a separate `TREE-TEXTURE-STARTER/` folder, include original licence/attribution files, and check the repository size before committing.
 - Do not copy or redistribute an asset merely because its page is viewable. Follow the asset's stated licence and terms.
+
+
+
+## 13. Hero-tree acceptance gate — Manual 50
+Apply Manual 50 to hero trees and visible foreground vegetation. Do not accept a cylinder with a generic foliage cloud, evenly spaced radial branches or repeated identical copies. Verify species or label approximation; compare whole-tree, bark, leaf/twig, branching and root references; build trunk taper, root flare, branch hierarchy and species-appropriate foliage; then inspect close-up, mid-distance and silhouette views. Record wind, LOD and engine checks separately.
