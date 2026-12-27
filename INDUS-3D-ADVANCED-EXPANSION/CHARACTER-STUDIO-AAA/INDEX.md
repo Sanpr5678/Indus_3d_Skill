@@ -212,3 +212,7 @@ Production case-study interpretation and evidence-based QA. Covers imported-vs-o
 
 ## 54. `54-PRODUCTION-RECOVERY-VEHICLE-CHARACTER-AND-ENVIRONMENT-BACKLOG.md`
 Mandatory executable recovery backlog for the reported V8 WIP/NOT DONE items: imported vehicle wheel/steering/suspension, licensed human base and rig, licensed horse base and quadruped gait, Indian village and city, Japanese garden and varied trees. Includes candidate source leads, licence checks, Blender-only fallback workflow, required project outputs and evidence-based acceptance gates. This is the production task manual; Manuals 49–53 provide supporting discovery, asset, demo and QA rules.
+
+## Existing feature reuse policy
+
+The visual-effects/rendering capabilities listed in the root `SKILL.md` are already routed to existing manuals. Do not add duplicate feature manuals. Check the existing implementation first, fix it in place where possible, and add only genuinely missing capabilities. Documentation does not equal a tested effect in a scene.
