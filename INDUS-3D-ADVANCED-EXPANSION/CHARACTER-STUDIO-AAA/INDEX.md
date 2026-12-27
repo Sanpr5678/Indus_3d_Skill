@@ -200,3 +200,9 @@ Hard visual acceptance gates for human characters, horses, cars, trees/vegetatio
 
 ## 51. `51-ASSET-FIRST-LICENSED-ASSET-ACQUISITION-AND-CPU-AWARE-PRODUCTION.md`
 Mandatory asset-first workflow for searching existing project libraries, evaluating licensed external assets, verifying asset-specific licence/attribution/redistribution terms, inspecting imported models, maintaining an asset manifest, and using CPU-aware previews without degrading hero assets into primitives. Read alongside Manuals 19, 25–27, 35, 39, 49 and 50.
+
+
+## 52 — Practical 3D Demo Training Library
+- [52 — Practical 3D Demo Training Library and Example-Based Skill Acquisition](52-PRACTICAL-3D-DEMO-TRAINING-LIBRARY.md)
+
+Defines ten complete, inspectable demonstration projects, a demo manifest/index, mandatory example retrieval and inspection, transfer-to-new-task workflow, licence tracking, and evidence-based completion gates. It distinguishes Skill-level example-based learning from foundation-model fine-tuning.
