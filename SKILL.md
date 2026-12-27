@@ -204,3 +204,8 @@ When Python execution is available, run `python tools/toolchain_audit.py --json`
 For substantial multi-discipline work, inspect native agent capabilities and launch real independent workers when the runtime supports them. If it does not, explicitly report that real agents are unavailable; never simulate workers or invent IDs.
 
 For horse, human, car, tree and Indian-scene tasks, apply Manual 50 hard acceptance gates in addition to the relevant specialist manuals. Primitive blockouts and generic repeated assets must remain WIP. Require multi-view references, a distinct design, secondary forms, close-up details, material review, saved editable source and evidence-backed QA before PASS.
+
+
+
+## Mandatory asset-first production — Manual 51
+For every substantial human, horse, vehicle, tree or environment task, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/51-ASSET-FIRST-LICENSED-ASSET-ACQUISITION-AND-CPU-AWARE-PRODUCTION.md`. Search existing project assets and approved libraries before constructing a hero asset from scratch. Inspect suitable external sources and verify the exact asset licence, attribution, modification and redistribution terms before downloading or packaging. Maintain an asset manifest and preserve original source files. Primitive-only meshes are blockouts/proxies, never finished hero assets. CPU limits require optimized previews, instancing, LODs and staged rendering—not generic low-detail final models. Do not claim that suitable character, horse or vehicle assets are unavailable without an actual documented search.
