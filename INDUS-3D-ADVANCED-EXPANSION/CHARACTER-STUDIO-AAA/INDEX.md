@@ -235,3 +235,9 @@ Mandatory when the user prohibits downloads/copying or requests original assets.
 - [58 — Visual 3D Inspection, Scene Craft and Automatic Multi-Tool Production](58-VISUAL-3D-INSPECTION-SCENE-CRAFT-AND-AUTOMATIC-MULTI-TOOL-PRODUCTION.md)
 
 Mandatory visual render-inspection loop, multi-view QA, detailed region-authentic scenery, automatic task-to-tool selection beyond Blender, dynamic specialist roles and evidence-based agent/reviewer accountability.
+
+
+## 59. Dual-mode original and reference-driven multi-tool pipeline
+- [59 — Dual-Mode Original and Reference-Driven Multi-Tool Pipeline](59-DUAL-MODE-ORIGINAL-AND-REFERENCE-DRIVEN-MULTI-TOOL-PIPELINE.md)
+
+Mandatory for substantial vehicle/modeling tasks in BOTH cases: original creation from a written brief without references, and reference-driven creation when references are supplied. Defines automatic task-to-tool selection beyond Blender, parallel execution for independent tasks, dependency-aware sequencing, vehicle-specific design/rig gates, visual evidence and honest QA.
