@@ -133,3 +133,10 @@ For substantial work, report:
 - Blender Manual: https://docs.blender.org/manual/en/latest/
 - Wwise documentation: https://www.audiokinetic.com/en/library/
 - FMOD documentation: https://www.fmod.com/documentation/
+
+
+## Indus voice identity enforcement — additive requirement
+For every new or revised game/film dialogue task, also read Manual 64:
+`64-ORIGINAL-GAME-AUDIO-VOICE-CASTING-AND-DEFAULT-VOICE-FIX.md`.
+
+Do not silently use a generic assistant/conversational default voice as a character's final voice. Assign each character a stable Indus profile, verify the actual connected provider's available voice ID, create an audition, approve it, and then generate dialogue. If the provider/profile is unavailable, report VOICE NOT GENERATED rather than substituting a default. Keep assistant/chat voice settings separate from project voice assets; a Skill file cannot change the host assistant's own voice setting.
