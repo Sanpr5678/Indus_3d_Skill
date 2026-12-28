@@ -75,3 +75,39 @@ Build a believable, navigable, visually rich city rather than a few buildings on
 
 ## 11. Originality and benchmark rule
 Use public game footage, developer breakdowns and real-world city references to understand broad quality goals and production techniques. Do not rip maps, extract assets, trace layouts or recreate a recognizable copyrighted city. Build a new city with its own street graph, landmarks, building language and environmental storytelling.
+
+
+## 12. Anti-placeholder city rule — mandatory
+
+A city is not complete because the skyline is filled with boxes. The following are placeholder/background treatments, not finished architecture:
+- backdrop-only buildings with no meaningful geometry beyond a silhouette;
+- cubes or rectangular prisms with a flat/emissive window texture standing in for a building;
+- one base building mesh repeated or instanced across most of the city with only colour changes;
+- low-poly night-city blocks used as a substitute for designed architecture;
+- flat facade cards or texture-only windows on hero or street-visible buildings.
+
+These techniques are allowed only for genuinely distant background layers, low-cost HLOD/impostor representations, or when the user explicitly requests a stylized low-poly night city. Never use them for foreground, player-reachable, hero, landmark or medium-distance buildings.
+
+### Required three-tier architecture
+
+1. **Hero / landmark buildings:** individually designed silhouette and massing, readable floor structure, real facade depth, modeled or properly layered openings, roofline and rooftop equipment, entrances, structural logic, unique materials, and close-up detail.
+2. **Street-visible district buildings:** varied modular construction with real depth and controlled combinations. Vary width, height, floor count, setbacks, roof shapes, balcony/storefront/entrance patterns, window recesses, materials, age and use. Reuse components, not an entire identical building.
+3. **Distant skyline:** may use simplified meshes, HLODs or impostors, but must have varied silhouettes, heights, roof profiles and district-specific density. Do not use a uniform row of identical rectangles.
+
+### Mandatory facade and geometry checks
+
+For every foreground and street-visible building, verify:
+- window and door openings have depth or a convincing layered construction, not merely a glowing rectangle;
+- floors, columns/bays, lintels, sills, balconies, parapets, roofs and ground contact make architectural sense;
+- facade material scale and roughness are believable and not one flat colour;
+- entrances, sidewalks and street props align to human scale;
+- at least several distinct building families exist for a city with multiple districts;
+- repeated modules are deliberately recombined and not visibly stamped in a grid.
+
+Use emissive windows selectively as interior lighting, not as a replacement for windows, frames, glass, walls or facade geometry. Night scenes still require readable material response, motivated practical lighting, varied interior illumination and shadow depth.
+
+### Required proof before city approval
+
+Create a building-family contact sheet showing close, medium and street-level views; a district overview; and a repetition audit. Record counts for unique building silhouettes/families and repeated whole-building instances. Inspect the same street from more than one camera position. If the result reads as box blocks, repeated cubes or a low-poly placeholder outside the allowed distant layer, mark FAIL/WIP and redesign before delivery.
+
+Procedural generation and instancing are allowed for efficiency only when they produce controlled architectural variation. A shared base mesh may be used for a component kit, not as the only building design. The user's explicit style request overrides this rule only for the requested stylized treatment.
