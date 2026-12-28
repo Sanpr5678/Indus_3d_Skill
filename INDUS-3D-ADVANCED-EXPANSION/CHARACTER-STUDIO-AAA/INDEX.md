@@ -216,3 +216,8 @@ Mandatory executable recovery backlog for the reported V8 WIP/NOT DONE items: im
 ## Existing feature reuse policy
 
 The visual-effects/rendering capabilities listed in the root `SKILL.md` are already routed to existing manuals. Do not add duplicate feature manuals. Check the existing implementation first, fix it in place where possible, and add only genuinely missing capabilities. Documentation does not equal a tested effect in a scene.
+
+
+## 55. Racing motion stability and full human character acceptance
+`55-RACING-MOTION-STABILITY-AND-FULL-HUMAN-CHARACTER-ACCEPTANCE.md`
+Corrects vehicle reset/snap/spin/path discontinuity and tyre-ground issues with a diagnosis-first animation workflow and full-timeline motion tests. Enforces a complete anatomically coherent, rigged human character; primitive spheres/capsules are blockout-only and cannot pass as finished assets. Read with Manuals 07, 11, 12, 25–27, 47, 48, 50, 53 and 54.
