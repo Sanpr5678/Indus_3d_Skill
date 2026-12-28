@@ -61,3 +61,5 @@ If no native agents are exposed, explicitly state single-agent execution and per
 9. Deliver editable project, scripts, original generated textures/material graphs, design ledger, renders, contact sheets, motion test videos, audio stems/mix, toolchain audit, agent execution report and QA evidence.
 
 Use PASS / FAIL / WIP / NOT TESTED for every subsystem. A high-quality reference is not proof that the output matches it. If the environment, car, lighting, motion, camera or audio fails, do not call the whole project AAA or complete. Preserve all source projects and previous versions; create a new version for fixes.
+## Visual inspection and multi-tool production dependency — Manual 58
+Manual 57's original car/environment/audio work is not complete until it also passes Manual 58. The lead must discover suitable installed tools for each domain, inspect actual rendered images through real vision capability, and iterate from visible defects. A successful Blender script or numeric QA report alone cannot pass visual QA. If no vision-capable inspection route exists, preserve render evidence and mark visual QA NOT TESTED.
