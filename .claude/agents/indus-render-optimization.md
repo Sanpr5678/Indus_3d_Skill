@@ -28,3 +28,10 @@ Return:
 5. Remaining defects, blockers, and untested areas.
 
 Use PASS, PARTIAL, BLOCKED, NOT TESTED, or N/A for acceptance status. Never mark a requirement PASS without evidence.
+
+## Mandatory 60 FPS output and performance validation
+- Preserve 60 FPS (60/1) as the default animation output target; do not lower it to 12/24/30 FPS merely to make rendering faster.
+- Optimize render cost, sampling, denoising, memory, caching and encoding while preserving complete 60 FPS frame output and visual quality.
+- Verify actual exported frame-rate metadata and frame count (duration × 60), not only scene settings. Use ffprobe or equivalent where available.
+- Report render time per frame/total render time separately from real-time playback FPS. Benchmark target hardware before claiming real-time 60 FPS.
+- Never fake compliance with duplicated frames or metadata-only changes. If hardware limits prevent real-time playback, retain the 60 FPS master and document the measured limitation.
