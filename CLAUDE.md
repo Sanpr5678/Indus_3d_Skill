@@ -76,3 +76,14 @@ Use these agents for the corresponding focused work packages:
 - `indus-regression-test`: repeatable regression checks after project changes.
 
 Use the smallest set of agents that covers the task. Do not invoke all 50 for every request. Assign non-overlapping file ownership for parallel work, and let the parent session integrate results and run independent QA.
+
+
+## Mandatory repository navigation and tool discovery
+- First read `INSTRUCTIONS.md` at the repository root. It is the canonical file/folder map, manual routing table, tool discovery procedure and execution/evidence policy.
+- Then read `SKILL.md` and the task-relevant manuals selected by `INSTRUCTIONS.md`.
+- Before substantial work, run the local toolchain audit when possible and independently inspect the live Claude runtime for MCP servers, connectors, plugins, application bridges, CLI/API/GUI control and real Agent capability.
+- Build a capability matrix and choose all relevant accessible tools; never silently use Blender alone when other suitable tools are controllable.
+- Keep documented, detected, installed, controllable and task-tested statuses separate. Do not invent integrations or claim that a tool was used without evidence.
+- Use `reports/production-plan.md` and `reports/execution-ledger.md` for substantial work. Create them additively; ledger entries must describe actual execution.
+- If a required tool is unavailable, name the exact blocker and the alternative or missing stage. A manual or download link is not tool access.
+
