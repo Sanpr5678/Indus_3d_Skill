@@ -36,3 +36,43 @@ For substantial work, delegate independent packages to the matching agents inste
 
 ## Runtime boundary
 These files are for Claude Code. A Claude.ai Skill upload does not automatically load project-level `.claude/agents/` definitions. Open this repository as a Claude Code project to use them.
+
+## Additional specialist agents (34 added)
+
+Use these agents for the corresponding focused work packages:
+- `indus-reference-researcher`: visual, regional, and technical reference gathering.
+- `indus-concept-artist`: original concept exploration and visual direction.
+- `indus-world-builder`: large-world regions, biomes, landmarks, and traversal layout.
+- `indus-level-designer`: playable spaces, routes, pacing, and navigation.
+- `indus-gameplay-systems`: non-weapon interactions, traversal, and player feedback systems.
+- `indus-procedural-generation`: procedural geometry, placement, and variation tools.
+- `indus-terrain-geology`: terrain, erosion, rock formations, cliffs, and caves.
+- `indus-road-transport`: road networks, rail corridors, intersections, and transport layouts.
+- `indus-bridge-civil-structures`: bridges, tunnels, dams, and civil structures.
+- `indus-interior-design`: room layouts, furniture, interior materials, and lighting.
+- `indus-props-set-dressing`: everyday props, signage, clutter, and scene dressing.
+- `indus-hard-surface-modeling`: non-weapon hard-surface assets and industrial visual props.
+- `indus-product-industrial-design`: consumer products, devices, furniture, and appliances.
+- `indus-cloth-tailoring`: garments, seams, folds, fabric behavior, and clothing detail.
+- `indus-hair-grooming`: hair, fur grooming, eyebrows, and eyelashes.
+- `indus-facial-expression`: facial controls, expressions, and lip-sync shapes.
+- `indus-motion-capture`: motion-capture cleanup, retargeting, and validation.
+- `indus-crowd-population`: background crowds, pedestrians, and population systems.
+- `indus-vehicle-traffic`: non-combat vehicle traffic, parking, and road pathing.
+- `indus-weather-atmosphere`: weather states, fog, wind, rain, and atmosphere.
+- `indus-cloud-sky`: clouds, cloud shadows, sky lighting, and time-of-day transitions.
+- `indus-water-physics`: visual water simulation, splashes, wakes, and fluid caches.
+- `indus-destruction-debris`: fictional environmental breakage and debris visuals.
+- `indus-particle-effects`: dust, leaves, rain, snow, sparks, and other visual particles.
+- `indus-compositing`: render passes, mattes, atmosphere, and finishing.
+- `indus-color-grading`: shot matching, exposure, and final color pipeline.
+- `indus-render-optimization`: render time, sampling, denoising, and memory tuning.
+- `indus-game-engine-integration`: engine import, materials, LOD, and scene integration.
+- `indus-technical-animation`: control rigs, procedural animation helpers, and secondary motion.
+- `indus-uv-topology`: mesh topology, UVs, texel density, and normals.
+- `indus-accessibility-ux`: readability, interface feedback, subtitles, and accessibility checks.
+- `indus-build-release`: packaging, dependency checks, exports, and release builds.
+- `indus-documentation-manifest`: asset manifests, naming, provenance, and handoff docs.
+- `indus-regression-test`: repeatable regression checks after project changes.
+
+Use the smallest set of agents that covers the task. Do not invoke all 50 for every request. Assign non-overlapping file ownership for parallel work, and let the parent session integrate results and run independent QA.
