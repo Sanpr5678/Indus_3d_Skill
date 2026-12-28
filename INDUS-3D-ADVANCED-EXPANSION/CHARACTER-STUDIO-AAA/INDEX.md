@@ -268,3 +268,9 @@ Adds complete mountain/alpine terrain, layered forest and jungle ecology, realis
 - [64 — Original Game Audio, Voice Casting and Default-Voice Fix](64-ORIGINAL-GAME-AUDIO-VOICE-CASTING-AND-DEFAULT-VOICE-FIX.md)
 
 Adds explicit voice identity mapping, prevents silent generic/default voice fallback, separates assistant voice from project dialogue, and requires real environment/boat/water/forest sound assets, playable events, audition, spatialization, mixing and target-runtime QA. Read with Manual 32.
+
+
+## 65. 48+ specialist agent orchestration and prompt compliance
+- [65 — 48+ Specialist Agent Orchestration and Prompt-Compliance System](65-48-PLUS-SPECIALIST-AGENT-ORCHESTRATION-AND-PROMPT-COMPLIANCE.md)
+
+Defines 48 specialist role specifications across direction, prompt compliance, production planning, modeling, topology, PBR, characters, rigging, animation, world design, GIS, architecture, vegetation, jungle ecology, mountains, oceans, boats, water interaction, weather, VFX, simulations, voice, sound, engine integration, performance, visual/technical QA, packaging and independent acceptance. Requires complete-prompt parsing, requirement traceability, verified runtime agent support, honest sequential fallback and final omission audit.
