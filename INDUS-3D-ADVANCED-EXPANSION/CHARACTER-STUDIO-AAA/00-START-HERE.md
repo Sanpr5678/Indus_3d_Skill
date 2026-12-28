@@ -239,3 +239,5 @@ Use Manual 56 to rebuild the racing environment, correct speed-synchronized whee
 
 ## Manual 57 — Original from-scratch creation and quality enforcement
 For user requests that require original creation without downloads/copying, read `57-ORIGINAL-FROM-SCRATCH-REGIONAL-WORLD-AND-CINEMATIC-QUALITY.md`. It governs original vehicle design, regionally authentic Indian/international environments, wheel attachment/alignment, PBR lighting, camera/motion blur, original audio and independent QA. It explicitly overrides asset-download advice in Manual 51 when the user requests from-scratch work.
+## Manual 58 — Visual 3D inspection and automatic multi-tool scene production
+For all substantial modeling/environment/cinematic tasks, read `58-VISUAL-3D-INSPECTION-SCENE-CRAFT-AND-AUTOMATIC-MULTI-TOOL-PRODUCTION.md`. The assistant must inspect actual rendered views (using real vision capability where available), iterate on visible defects, and choose task-appropriate available tools rather than defaulting to Blender alone. If visual perception is unavailable, mark visual QA NOT TESTED instead of pretending to see the model.
