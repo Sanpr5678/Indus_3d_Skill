@@ -274,3 +274,10 @@ Adds explicit voice identity mapping, prevents silent generic/default voice fall
 - [65 — 48+ Specialist Agent Orchestration and Prompt-Compliance System](65-48-PLUS-SPECIALIST-AGENT-ORCHESTRATION-AND-PROMPT-COMPLIANCE.md)
 
 Defines 48 specialist role specifications across direction, prompt compliance, production planning, modeling, topology, PBR, characters, rigging, animation, world design, GIS, architecture, vegetation, jungle ecology, mountains, oceans, boats, water interaction, weather, VFX, simulations, voice, sound, engine integration, performance, visual/technical QA, packaging and independent acceptance. Requires complete-prompt parsing, requirement traceability, verified runtime agent support, honest sequential fallback and final omission audit.
+
+
+
+## 66. Real asset library discovery, intake and integration
+- [66 — Real Asset Library, Discovery, Intake and Specialist Asset Pipeline](66-REAL-ASSET-LIBRARY-DISCOVERY-INTAKE-AND-INTEGRATION.md)
+
+Defines asset-specialist delegation, real asset catalogue discovery, item-level licence/provenance checks, required categories, a project asset-library folder structure, CSV/JSON manifest, safe intake and inspection, DCC/engine integration, task-to-asset routing, original-asset fallback and evidence-based QA. It is a workflow specification; actual binary assets must be acquired/created and verified in the production project.
