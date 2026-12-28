@@ -250,3 +250,11 @@ The phrase “Fire is still paper” is a humorous caption/status note, not a re
 4. Do not create a new manual just to repeat a feature already covered above.
 5. Report three separate states: documented in the Skill, implemented in the current project, and tested in the actual renderer. Never conflate them.
 6. If a technique is renderer-specific or unsupported in the detected runtime, record it as unavailable/not tested rather than silently substituting a different effect.
+
+
+## Lightweight tool discovery and constrained-runtime setup
+In every substantial production task, run the expanded `tools/toolchain_audit.py --json` and inspect the actual runtime for connected applications and integrations. In addition to the 17-tool ecosystem, detect Godot, FreeCAD, OpenSCAD, GIMP, ImageMagick, FFmpeg, Python, Node.js and the Three.js package separately. Do not treat documentation, a download link, or Node.js alone as proof of installation or controllability.
+
+For small CPU/RAM environments, assess each relevant candidate against current official requirements and available resources, then run a minimal proof-of-capability test before committing to it. Prefer small, reversible, task-relevant installs one at a time; ask before system changes or privileged installation. For a racing trailer, evaluate Blender for 3D, FFmpeg for final video/audio assembly, ImageMagick for image processing and Python for automation; evaluate Godot for real-time sequences and Three.js for browser previews only when they genuinely help and pass tests. FreeCAD/OpenSCAD are mechanical-CAD specialists, not general film renderers. GIMP is optional for image/texture editing.
+
+Never claim that editing this Skill installed software in Claude's separate runtime or the user's device. Report detected, installed, controllable and task-tested as separate states. Read Manual 22 and Manual 49 for the complete procedure.
