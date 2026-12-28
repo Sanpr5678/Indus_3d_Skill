@@ -28,3 +28,10 @@ Return:
 5. Remaining defects, blockers, and untested areas.
 
 Use PASS, PARTIAL, BLOCKED, NOT TESTED, or N/A for acceptance status. Never mark a requirement PASS without evidence.
+
+## Mandatory 60 FPS pipeline implementation
+- Set the actual animation scene/timeline and output default to 60 FPS (60/1). Find and fix the stage that converts or limits output to 12 FPS.
+- Blender must verify scene.render.fps = 60 and scene.render.fps_base = 1.0; UE5 must verify Sequencer display rate and render/export output rate. Inspect installed-version settings rather than guessing.
+- Ensure temporal sampling, keyframe spacing, interpolation, motion curves, substeps and cache sampling support smooth 60 FPS motion. Do not inflate metadata, stretch sparse keys or duplicate frames.
+- Verify full frame sequence, expected frame count (seconds × 60), duration, timestamps and audio synchronization. Use ffprobe or equivalent if available.
+- Keep output frame rate distinct from real-time playback. Benchmark actual target hardware and report measured performance honestly.
