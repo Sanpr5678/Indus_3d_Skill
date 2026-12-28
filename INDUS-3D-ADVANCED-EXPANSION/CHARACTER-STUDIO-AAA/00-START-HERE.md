@@ -258,3 +258,7 @@ Read `59-DUAL-MODE-ORIGINAL-AND-REFERENCE-DRIVEN-MULTI-TOOL-PIPELINE.md` for eve
 - For mountain, alpine, forest, jungle, coast, ocean, underwater, harbour, boat and ship production, read Manual 63 with Manuals 18, 19, 35, 39, 44 and 58. Build geographic structure, layered ecology, believable shore/water, original vessel models, buoyancy/wake tests and performance evidence.
 - For game/film voices and soundscapes, read Manual 64 with Manual 32. Do not silently use a generic assistant/default voice as the character voice. Verify profile-to-provider mapping, generate actual audio files, audition them and test playable events in the target runtime.
 - A Skill document cannot change the host Claude/chat voice setting. It can define the voice/audio assets used by a separate project when a compatible provider/runtime is configured.
+
+
+## Manual 65 — mandatory 48+ specialist and prompt-compliance system
+For every task, read Manual 65 before production. First parse the entire user brief and relevant earlier corrections into a Requirement Traceability Matrix. Assign all relevant specialist roles, verify real subagent and tool support, and execute the dependency-aware workflow. Do not silently skip any required item. If independent agents are unsupported, use sequential specialist passes and report that honestly. Finish with a row-by-row status/evidence audit. Do not claim work that has not actually been created or tested.
