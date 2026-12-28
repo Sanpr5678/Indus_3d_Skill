@@ -148,3 +148,38 @@ A user request to install a missing tool starts an installation assessment; it d
 
 **No bulk-install assumption:** do not install all 17 tools by default. Prioritize the current task. For character animation, start by verifying Blender and UE5; specialist tools such as Maya or ZBrush are optional when the job requires their specific capabilities. Rigify is a Blender add-on/extension, not an eighteenth application; verify that it is enabled and available in the installed Blender version.
 
+
+
+## Lightweight and task-specific tools — verify before recommending
+
+The 17-tool ecosystem is not the complete runtime inventory. For lightweight, open or command-line tasks, also detect these candidates rather than assuming Blender is the only usable application:
+
+| Tool | Best-fit tasks | Detection / practical check |
+|---|---|---|
+| Godot | Interactive real-time scenes, vehicle prototype, game playback and simple cinematic sequences | Detect `godot` / `godot4`; check version, renderer, GUI availability and a minimal project launch |
+| FreeCAD | Mechanical/CAD parts, dimensions, assemblies and technical exports | Detect `FreeCAD` / `freecad`; verify GUI or supported Python console and export |
+| OpenSCAD | Parametric mechanical parts and repeatable geometry | Detect `openscad`; test a tiny command-line render/export |
+| GIMP | Raster texture editing, masks and image cleanup | Detect `gimp`; verify launch and supported batch/plugin path |
+| ImageMagick | Image conversion, resizing, contact sheets and batch processing | Detect `magick` or `convert`; run a harmless version and sample conversion |
+| Three.js | Browser-based interactive 3D previews and lightweight web scenes | Detect Node.js, then separately resolve the `three` package; Node alone is not Three.js |
+| FFmpeg | Video assembly, encoding, audio sync and frame-sequence finishing | Detect `ffmpeg`; verify codecs needed by the requested export |
+| Python | Automation, asset processing and pipeline scripts | Detect Python version and required modules separately |
+
+These are optional candidates, not mandatory installs. For each task, choose only tools whose contribution is real and whose runtime requirements fit the target machine.
+
+### Constrained-runtime decision gate
+
+When the environment reports low resources (for example, around 1 CPU core and 3 GB RAM), do not immediately conclude that every non-Blender tool is impossible, and do not blindly install everything.
+
+1. Capture exact OS, architecture, CPU, available RAM, free disk, GPU/driver, GUI/headless state and permissions.
+2. Run `python tools/toolchain_audit.py --json`; include its expanded Godot, FreeCAD, OpenSCAD, GIMP, ImageMagick, Node/Three.js, Python and FFmpeg results.
+3. Check the official current requirements for each relevant candidate and compare against actual free resources, not total advertised machine specs alone.
+4. Prioritize a small reversible proof-of-capability test. Examples: OpenSCAD command-line export; FFmpeg one-second encode; ImageMagick sample resize; Three.js package resolution and minimal local page; Godot minimal project launch; FreeCAD minimal document/export; GIMP launch or batch test.
+5. Do not install a GUI-heavy tool in a headless container just because its package exists. Prefer CLI/headless mode only where officially supported.
+6. Ask before package installation, system changes, administrator privileges or large downloads. Install one candidate at a time from official sources/trusted documented repositories.
+7. Re-run the audit and the exact capability test after installation. Record versions, paths, test command, exit status and output artifact.
+8. If the current runtime cannot access its package manager, network or target filesystem, mark the tool `NOT INSTALLABLE FROM THIS SESSION`; do not imply the separate Claude runtime or user's device was changed.
+
+### Racing-film example
+
+For a car trailer on a small CPU-only runtime, first verify Blender background rendering, FFmpeg encoding, ImageMagick image processing and Python automation. Evaluate Godot only if a real-time driving sequence or interactive playback adds value and a minimal project test passes. Three.js is suitable for a browser-based interactive preview, not a substitute for a rendered MP4 by itself. FreeCAD/OpenSCAD are only useful if the car needs dimensioned mechanical parts. GIMP is optional for texture touch-ups. Do not install unrelated tools merely to increase the tool count.
