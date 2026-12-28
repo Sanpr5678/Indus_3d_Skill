@@ -236,3 +236,6 @@ Read `55-RACING-MOTION-STABILITY-AND-FULL-HUMAN-CHARACTER-ACCEPTANCE.md` wheneve
 
 ## Manual 56 — APEX racing-film recovery
 Use Manual 56 to rebuild the racing environment, correct speed-synchronized wheels and steering, fit a complete driver, improve cinematography/audio and validate the final encode. Create V2 separately; preserve the original car and prior trailer. Do not claim AAA quality without evidence.
+
+## Manual 57 — Original from-scratch creation and quality enforcement
+For user requests that require original creation without downloads/copying, read `57-ORIGINAL-FROM-SCRATCH-REGIONAL-WORLD-AND-CINEMATIC-QUALITY.md`. It governs original vehicle design, regionally authentic Indian/international environments, wheel attachment/alignment, PBR lighting, camera/motion blur, original audio and independent QA. It explicitly overrides asset-download advice in Manual 51 when the user requests from-scratch work.
