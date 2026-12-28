@@ -252,3 +252,9 @@ Read `59-DUAL-MODE-ORIGINAL-AND-REFERENCE-DRIVEN-MULTI-TOOL-PIPELINE.md` for eve
 - For every substantial human character, read Manual 61. Validate anatomy, face, hands/feet, clothing construction, hair, topology, skinning, deformation poses and animation contacts.
 - For every city/open-world scene, read Manual 62. Build a connected urban plan, believable road network, varied district architecture, detailed street-level assets, regional vegetation, environmental storytelling, coherent weather/lighting and measured performance. A few buildings beside a road do not pass as a game-ready city.
 - These manuals are additive. Preserve existing source content and use relevant earlier specialist manuals; do not replace a detailed workflow with a checklist-only report.
+
+
+## Manuals 63–64 — mountains, jungles, seas, boats and real audio
+- For mountain, alpine, forest, jungle, coast, ocean, underwater, harbour, boat and ship production, read Manual 63 with Manuals 18, 19, 35, 39, 44 and 58. Build geographic structure, layered ecology, believable shore/water, original vessel models, buoyancy/wake tests and performance evidence.
+- For game/film voices and soundscapes, read Manual 64 with Manual 32. Do not silently use a generic assistant/default voice as the character voice. Verify profile-to-provider mapping, generate actual audio files, audition them and test playable events in the target runtime.
+- A Skill document cannot change the host Claude/chat voice setting. It can define the voice/audio assets used by a separate project when a compatible provider/runtime is configured.
