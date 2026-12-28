@@ -285,3 +285,7 @@ Defines asset-specialist delegation, real asset catalogue discovery, item-level 
 
 ## Manual 67 — Multimodal Perception, Tool Awareness and Instruction Follow-Through
 `67-MULTIMODAL-PERCEPTION-AND-INSTRUCTION-FOLLOW-THROUGH.md` — Mandatory for every task. Verifies actual access to images, audio, video, files, tools and subagents; captures the complete user brief in a granular requirement matrix; and enforces observe/act/verify/correct loops with honest evidence and blocker reporting.
+
+
+## Manual 68 — Execution-first vehicle diagnostics and audio asset realization
+`68-EXECUTION-FIRST-VEHICLE-DIAGNOSTICS-AND-AUDIO-ASSET-REALIZATION.md` — Mandatory for wheel/vehicle bugs and audio-library claims. Requires actual project inspection, root-cause reproduction, versioned fixes and regression tests; distinguishes written audio manuals/cues from real playable, licensed and auditioned audio files.
