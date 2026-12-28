@@ -241,3 +241,19 @@ Mandatory visual render-inspection loop, multi-view QA, detailed region-authenti
 - [59 — Dual-Mode Original and Reference-Driven Multi-Tool Pipeline](59-DUAL-MODE-ORIGINAL-AND-REFERENCE-DRIVEN-MULTI-TOOL-PIPELINE.md)
 
 Mandatory for substantial vehicle/modeling tasks in BOTH cases: original creation from a written brief without references, and reference-driven creation when references are supplied. Defines automatic task-to-tool selection beyond Blender, parallel execution for independent tasks, dependency-aware sequencing, vehicle-specific design/rig gates, visual evidence and honest QA.
+
+
+## 60. AAA vehicle design, surfacing and realism upgrade
+- [60 — AAA Vehicle Design, Surfacing and Realism Upgrade](60-AAA-VEHICLE-DESIGN-SURFACING-AND-REALISM-UPGRADE.md)
+
+Adds original vehicle design development, mechanical packaging, clean highlight-flow topology, layered PBR materials, detailed interior, wheel/steering/suspension validation, presentation and target-engine performance gates. Read with Manuals 26, 50, 56 and 57.
+
+## 61. AAA human character anatomy, clothing, hair and deformation
+- [61 — AAA Human Character Anatomy, Clothing, Hair and Deformation](61-AAA-HUMAN-CHARACTER-ANATOMY-CLOTHING-HAIR-AND-DEFORMATION.md)
+
+Adds distinct character identity, layered anatomy, face/hands/feet, tailored clothing, groom/card hair, deformation topology, rig pose tests, animation contacts and target-platform validation. Read with Manuals 27, 37, 40, 48 and 50.
+
+## 62. AAA open-world city and living environment production
+- [62 — AAA Open-World City and Living Environment Production](62-AAA-OPEN-WORLD-CITY-AND-LIVING-ENVIRONMENT-PRODUCTION.md)
+
+Adds city planning hierarchy, road network engineering, district-specific architecture, non-repeating modular buildings, urban wear, ecology-aware vegetation, environmental storytelling, traffic/crowd/audio, weather, streaming and performance profiling. Read with Manuals 20, 39, 42, 50, 57 and 58.
