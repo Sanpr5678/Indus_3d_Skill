@@ -232,3 +232,7 @@ Do not create duplicate manuals or duplicate systems for effects already covered
 
 ## Manual 55 — Racing motion stability and full human character quality gate
 Read `55-RACING-MOTION-STABILITY-AND-FULL-HUMAN-CHARACTER-ACCEPTANCE.md` whenever a vehicle animation resets/snaps/spins or a human character is primitive/blockout quality. It requires root/path/constraint diagnosis, continuous timeline and wheel/steering/suspension tests, plus a complete anatomical full-body mesh and rig. Two-sphere or other primitive mannequins are blockout-only and cannot pass as finished characters. Preserve original assets and prove fixes with rendered motion/pose evidence.
+
+
+## Manual 56 — APEX racing-film recovery
+Use Manual 56 to rebuild the racing environment, correct speed-synchronized wheels and steering, fit a complete driver, improve cinematography/audio and validate the final encode. Create V2 separately; preserve the original car and prior trailer. Do not claim AAA quality without evidence.
