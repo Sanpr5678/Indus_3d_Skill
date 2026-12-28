@@ -85,3 +85,48 @@ Manual numbers above refer to the numbered files in `CHARACTER-STUDIO-AAA/`. Use
 - Report PASS / PARTIAL / BLOCKED / NOT TESTED / N/A per requirement.
 - Keep logs, manifests, source project files, exports and evidence in clearly named task-specific folders. Do not place generated files into the manuals or agent-definition folders.
 - The manual library is guidance, not a substitute for actual software, assets, plugins, licenses or runtime access.
+
+
+## Exact folder responsibilities and file placement
+
+- `.claude/agents/`: only Claude Code agent definition files. Do not save models, renders, source projects, reports or downloaded assets here.
+- `INDUS-3D-ADVANCED-EXPANSION/`: cross-discipline technical manuals and addenda. Root-level numbered manuals 01–08 are foundational references; `MASTER-ADDENDUM.md` is the cross-module policy.
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/`: detailed production manuals 00–68 and `INDEX.md`. Manuals are reference instructions, not generated project outputs. Read `00-START-HERE.md` for the module's detailed sequence and `INDEX.md` for exact manual filenames.
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/voice-catalog/`: structured voice-profile catalogue data. It is not a folder of recorded voice/audio files.
+- `tools/`: repository-owned helper scripts only. Inspect each script, dependencies and `--help` before execution. These scripts do not install or replace external DCC applications.
+- `production-evidence/`: existing sample evidence and evidence guidance. Never reuse old sample screenshots as proof for a new task.
+- `reports/`: create this folder only in a task workspace when needed. Put that task's plan, toolchain audit, execution ledger, RTM, asset manifest and QA report here. Do not commit generated reports to the manuals folder unless requested.
+- Task output folders (for example `output/`, `assets/`, `renders/`, `exports/`, `audio/`): create them inside a separate task/project directory, not inside `.claude/agents/` or the manual library. Preserve source files and keep generated versions separate.
+
+## Runtime tool discovery must be real, not assumed
+
+The local `tools/toolchain_audit.py` is only one input. It does not enumerate all tools exposed by Claude, MCP, plugins or remote services. Before substantial work, do all of the following:
+
+1. Inspect the actual tool list exposed in the current session. Enumerate the real callable tool names and descriptions available to this runtime (including file, shell, browser, image, audio, video, 3D, engine, connector and agent tools where present). Do not write a candidate tool into the "available" column unless it appears in the runtime or is independently detected.
+2. For every relevant MCP server or connector, inspect its available actions and schemas. A server name alone is not proof that a specific action is callable.
+3. Inspect local executables and packages with the audit script. Record exact version/path and whether the current runtime can launch or script them.
+4. Match each user requirement to the best available tool(s). Use multiple tools when they contribute distinct stages—for example reference research + asset acquisition + Blender authoring + Substance texturing + UE5 integration + FFmpeg/audio + visual QA—only if each is actually accessible and useful.
+5. Invoke the selected tools in the real workflow. Merely listing a tool, mentioning it in a plan, reading its manual, or writing a script for it does not count as using it.
+6. When a tool is relevant but not exposed, test whether a documented local executable or connector is available. If it is not, mark it `UNAVAILABLE`; do not fabricate a tool, endpoint, MCP server, plugin or access.
+7. Record the exact tool/action, purpose, input, output path, result and verification in `reports/execution-ledger.md`. If no execution was possible, record the blocker and do not describe the task as completed.
+8. Before final delivery, compare the ledger against the requirement matrix. Every requested discipline must have a real execution, a justified not-needed decision, or an explicit blocker.
+
+### Tool-choice rules
+
+- Do not use Blender automatically for every stage. Use Blender for suitable mesh/scene authoring; UE5 for real-time integration, world assembly, engine materials, physics, Niagara and profiling; Houdini for suitable procedural systems; ZBrush for organic sculpting; Substance for material authoring; SpeedTree for suitable vegetation; Gaea/World Creator/QGIS for terrain/GIS; Maya for suitable rig/animation pipelines; Resolve/Nuke for film finishing; and actual audio tools for audio production—only when verified available.
+- Do not force every named application into every task. Choose by deliverable, quality benefit, compatibility, hardware and availability.
+- If only Blender is controllable, state that exact finding and use other verified tools such as Python, FFmpeg, ImageMagick, Node/Three.js or OpenSCAD for relevant supporting stages when available and useful.
+- A file format export is not proof of receiving-application validation. Open/import it in the target application and inspect the result.
+- A tool can be `DOCUMENTED`, `DETECTED`, `INSTALLED`, `CONTROLLABLE` or `TESTED`; never treat these statuses as interchangeable.
+
+## Required startup sequence
+
+1. Read `INSTRUCTIONS.md` (this file) completely.
+2. Read `SKILL.md` completely enough to identify all mandatory task routes.
+3. In Claude Code, read `CLAUDE.md` and inspect which native agents are actually loaded.
+4. Inspect the user's complete prompt, prior corrections relevant to this task, attachments and project files.
+5. Run the local toolchain audit when Python is available and separately inspect the actual runtime tools.
+6. Build the RTM and capability matrix, then delegate to relevant real agents and execute the appropriate tools.
+7. Create and verify the actual requested deliverables. Run independent QA and report evidence.
+
+If this startup sequence cannot be completed because a file, tool, agent feature or permission is missing, state the exact missing item. Never silently skip the check.
