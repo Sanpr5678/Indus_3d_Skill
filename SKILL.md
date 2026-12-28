@@ -280,3 +280,19 @@ For every substantial vehicle or modeling request, whether or not the user suppl
 - `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/59-DUAL-MODE-ORIGINAL-AND-REFERENCE-DRIVEN-MULTI-TOOL-PIPELINE.md`
 
 Both modes are mandatory capabilities: create an original design from a written brief without requiring a reference, and support reference-driven modeling when references are supplied. Automatically choose only the verified tools appropriate to each task; do not default to Blender-only. Run independent work concurrently when the runtime supports it, while respecting production dependencies and shared file/interface contracts. If parallel execution is unavailable, use sequential specialist passes and report that honestly. Preserve source files and provide multi-view evidence plus subsystem QA.
+
+
+## AAA vehicle, human character and open-world city upgrade
+For every substantial car/vehicle task, automatically read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/60-AAA-VEHICLE-DESIGN-SURFACING-AND-REALISM-UPGRADE.md`
+- Existing Manuals 26, 50, 56 and 57 as applicable.
+
+For every substantial human character task, automatically read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/61-AAA-HUMAN-CHARACTER-ANATOMY-CLOTHING-HAIR-AND-DEFORMATION.md`
+- Existing Manuals 27, 37, 40, 48 and 50 as applicable.
+
+For every city, open-world, street or large environment task, automatically read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/62-AAA-OPEN-WORLD-CITY-AND-LIVING-ENVIRONMENT-PRODUCTION.md`
+- Existing Manuals 20, 39, 42, 50, 57 and 58 as applicable.
+
+Treat all three as strict production and evidence gates. Benchmark the requested quality level through broad visual/technical principles, but create original designs and city layouts rather than copying a specific game's assets or map. Select only verified suitable tools, and profile against the actual target platform.
