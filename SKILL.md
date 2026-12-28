@@ -311,3 +311,19 @@ For every game/film scene needing voices, ambience, Foley, boat/sea/nature sound
 - `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/32-VOICE-CASTING-AND-AUDIO-PRODUCTION.md`
 
 Do not silently fall back to a generic assistant/default voice. Map each speaking role to an Indus profile and a verified provider voice ID, or report that the selected voice was not generated. Create actual playable audio assets/events, audition them and verify them in the target runtime. A cue list or markdown change is not a sound file, and changing Skill instructions cannot change the host assistant's own voice setting.
+
+
+## Mandatory 48+ specialist orchestration and full-prompt compliance — Manual 65
+For EVERY new task, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/65-48-PLUS-SPECIALIST-AGENT-ORCHESTRATION-AND-PROMPT-COMPLIANCE.md` before production.
+
+This is a mandatory operating contract, not optional background reading:
+1. Parse the complete current prompt, relevant earlier requirements/corrections and supplied references. Do not act on only the newest sentence when it depends on earlier context.
+2. Create a numbered Requirement Traceability Matrix (RTM) for every explicit request, constraint, negative instruction and deliverable. Assign a specialist role, tool/feature, output and acceptance test to each requirement.
+3. Use the 48-role specialist pool and activate every relevant role. Do not activate irrelevant roles merely to inflate counts.
+4. Verify whether the host supports actual independent subagents. Spawn real subagents only through a verified runtime interface; otherwise run sequential specialist passes and report them as such. Never fake 40+ agents.
+5. Audit actual tools and versions. Do not default to Blender or one familiar tool if other verified tools materially improve the task.
+6. At every production gate, check the RTM so earlier requirements are not forgotten. At final delivery, show every row as PASS, PARTIAL, BLOCKED, NOT TESTED or NOT APPLICABLE with evidence/reason.
+7. Do not claim assets, voices, sounds, physics, tools, agents, renders or tests exist until they are actually created and verified.
+8. Preserve the user's existing source files and respect no-download/from-scratch constraints.
+9. A required item may not be silently omitted. If blocked, explain the blocker and leave the requirement visibly open.
+10. Do not declare completion until all required RTM items pass or the user explicitly accepts the remaining partial items.
