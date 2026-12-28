@@ -100,3 +100,13 @@ Use the smallest set of agents that covers the task. Do not invoke all 50 for ev
 - If a tool is only documented, not installed, not controllable or blocked, label its exact state. Do not fabricate access, MCP actions, installations, agent calls or results.
 - Use multiple tools where they contribute distinct stages and can exchange real files. Verify exports in the receiving application. Do not count a planned handoff as a completed handoff.
 - The project currently contains 50 agent definition files under `.claude/agents/`. Choose only the relevant specialists for each task; do not launch all 50 automatically. If the Agent tool is unavailable, report that clearly and do not simulate parallel agents.
+
+
+## Mandatory 60 FPS animation delivery
+- Default all animation work to **60 FPS (60/1)** from timeline through final export. Never silently accept 12 FPS output.
+- Diagnose the full pipeline for frame-rate overrides, sparse keyframes, render settings, export settings and transcoding. Set actual values, not just displayed labels.
+- Blender: verify scene.render.fps = 60 and scene.render.fps_base = 1.0. UE5: verify Sequencer display rate and output/export settings at 60/1.
+- Require continuous motion with suitable keyframe density, interpolation, arcs, contacts, transitions and stable simulation. Do not fake 60 FPS by changing metadata or duplicating frames.
+- Verify expected frame count (duration × 60; 5 seconds = 300 frames), exported metadata, playback and audio sync. Use ffprobe or equivalent when available.
+- Distinguish 60 FPS rendered output from real-time 60 FPS playback; benchmark the target device and report measured results honestly.
+- Delegate animation tasks to indus-rigging-animation and indus-technical-animation, rendering/performance to indus-render-optimization, and independent validation to indus-visual-qa. Read Manual 37. Record evidence in reports/execution-ledger.md.
