@@ -245,3 +245,10 @@ For all substantial modeling/environment/cinematic tasks, read `58-VISUAL-3D-INS
 
 ## Manual 59 — Both creation modes and automatic multi-tool orchestration
 Read `59-DUAL-MODE-ORIGINAL-AND-REFERENCE-DRIVEN-MULTI-TOOL-PIPELINE.md` for every substantial car or modeling request, even when the user supplies no reference image. The Skill must support original design from a written brief AND reference-driven modeling when images are provided. Select tools by task and verified availability rather than forcing Blender for every stage. Run independent tasks in parallel only when the runtime supports real concurrency; keep dependent stages ordered and report sequential passes honestly when concurrency is unavailable.
+
+
+## Manuals 60–62 — mandatory AAA quality upgrades
+- For every substantial car/vehicle, read Manual 60. Do not stop at a recognizable body shell: validate design identity, mechanical packaging, clean reflections/topology, layered materials, interior, wheel systems, motion and target-engine performance.
+- For every substantial human character, read Manual 61. Validate anatomy, face, hands/feet, clothing construction, hair, topology, skinning, deformation poses and animation contacts.
+- For every city/open-world scene, read Manual 62. Build a connected urban plan, believable road network, varied district architecture, detailed street-level assets, regional vegetation, environmental storytelling, coherent weather/lighting and measured performance. A few buildings beside a road do not pass as a game-ready city.
+- These manuals are additive. Preserve existing source content and use relevant earlier specialist manuals; do not replace a detailed workflow with a checklist-only report.
