@@ -370,3 +370,15 @@ Before any task, read the complete root `INSTRUCTIONS.md`. It is the source of t
 Do not merely say that you will use multiple tools. Inspect the real callable tools in the current Claude runtime, inspect MCP/connector action schemas, run the local toolchain audit when available, and create a capability matrix. Then invoke the best available tools for each required production stage. Use Blender only for the stages it is suitable for; evaluate and use other verified tools such as UE5, Houdini, ZBrush, Substance, SpeedTree, terrain tools, Maya, compositing and audio tools when they are accessible and improve the deliverable. Do not force tools that are unavailable or irrelevant. Record every actual invocation and output in `reports/execution-ledger.md`; never count documentation, plans or scripts as tool execution.
 
 At task completion, show which tools were actually used, what each produced, which tools were unavailable, and the evidence used to verify the result. If the current runtime exposes only one suitable application, state that fact rather than pretending that other applications were used.
+
+
+## Mandatory 60 FPS animation and motion-quality standard
+For every animation, cinematic, game character, vehicle, creature, camera, cloth, hair, water or environmental-motion task, read Manual 37 and enforce this default delivery standard:
+- The default project/timeline/export frame rate is **60 FPS (60/1)**. Do not silently generate 12 FPS, 15 FPS, 24 FPS or 30 FPS. A lower rate is permitted only when the user explicitly requests it or a documented target-platform constraint requires it and the user approves the exception.
+- Set the actual scene/output frame rate, not merely a UI label. In Blender verify scene.render.fps = 60 and scene.render.fps_base = 1.0; in UE5 verify Sequencer/display-rate and export settings. Inspect the installed version's correct settings.
+- Animate with continuous timing and appropriate keyframe spacing, interpolation, motion arcs, contact poses and transitions. Do not create sparse 12-keyframe-per-second motion and then relabel it 60 FPS.
+- Render/export the full frame sequence. At 60 FPS, duration × 60 = expected frame count (5 seconds = 300 frames). Preserve correct duration, timecode and audio sync.
+- Verify the exported file/sequence using metadata and frame-count checks (for example ffprobe when installed), then inspect playback for judder, duplicated/dropped frames, pops, foot sliding and unstable physics.
+- Distinguish **60 FPS output** from **real-time 60 FPS playback**. Render the complete 60 FPS sequence even if render time is slower than real time; report measured render speed and target-device playback separately. Never fabricate real-time performance.
+- Do not use frame duplication or interpolation as a substitute for proper animation. Frame interpolation may be an optional finishing aid, clearly identified.
+- Record the configured frame rate, actual exported frame rate, frame count, duration, render time, tool versions and QA result in the execution ledger.
