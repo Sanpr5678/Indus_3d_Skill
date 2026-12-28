@@ -257,3 +257,14 @@ Adds distinct character identity, layered anatomy, face/hands/feet, tailored clo
 - [62 — AAA Open-World City and Living Environment Production](62-AAA-OPEN-WORLD-CITY-AND-LIVING-ENVIRONMENT-PRODUCTION.md)
 
 Adds city planning hierarchy, road network engineering, district-specific architecture, non-repeating modular buildings, urban wear, ecology-aware vegetation, environmental storytelling, traffic/crowd/audio, weather, streaming and performance profiling. Read with Manuals 20, 39, 42, 50, 57 and 58.
+
+
+## 63. AAA mountains, jungles, seas, boats and ships
+- [63 — AAA Mountains, Jungles, Seas, Boats and Ships](63-AAA-MOUNTAINS-JUNGLES-SEAS-BOATS-AND-SHIPS.md)
+
+Adds complete mountain/alpine terrain, layered forest and jungle ecology, realistic coast/ocean/underwater environments, original boat/ship modeling, buoyancy/wake presentation, soundscape planning, streaming and performance QA. Read with Manuals 18, 19, 35, 39, 44 and 58.
+
+## 64. Original game audio, voice casting and default-voice fix
+- [64 — Original Game Audio, Voice Casting and Default-Voice Fix](64-ORIGINAL-GAME-AUDIO-VOICE-CASTING-AND-DEFAULT-VOICE-FIX.md)
+
+Adds explicit voice identity mapping, prevents silent generic/default voice fallback, separates assistant voice from project dialogue, and requires real environment/boat/water/forest sound assets, playable events, audition, spatialization, mixing and target-runtime QA. Read with Manual 32.
