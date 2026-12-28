@@ -18,6 +18,12 @@ from datetime import datetime, timezone
 
 TOOLS = {
     "Blender": ["blender"],
+    "Godot": ["godot", "godot4"],
+    "FreeCAD": ["FreeCAD", "freecad"],
+    "OpenSCAD": ["openscad"],
+    "GIMP": ["gimp"],
+    "ImageMagick": ["magick", "convert"],
+    "Three.js runtime (Node.js)": ["node"],
     "Unreal Engine": ["UnrealEditor", "UnrealEditor-Cmd", "UE5Editor"],
     "Houdini": ["houdini", "hython"],
     "Autodesk Maya": ["maya"],
@@ -40,6 +46,7 @@ TOOLS = {
     "Audacity": ["audacity"],
     "Reaper": ["reaper"],
     "Git": ["git"],
+    "Python": ["python3", "python"],
 }
 
 PY_MODULES = {
@@ -50,6 +57,7 @@ PY_MODULES = {
     "OpenColorIO": "PyOpenColorIO",
     "Pillow": "PIL",
     "NumPy": "numpy",
+    "Three.js (Node package)": "three",
 }
 
 def version_for(path: str) -> str | None:
@@ -96,7 +104,7 @@ def main() -> int:
     report = {
         "generated_utc": datetime.now(timezone.utc).isoformat(),
         "platform": platform.platform(),
-        "python": platform.python_version(),
+        "python": platform.python_version(),\n        "cpu_count": os.cpu_count(),\n        "memory_total": memory,\n        "working_directory_disk": disk,\n        "three_js_package_path": three_package,
         "working_directory": os.getcwd(),
         "applications": applications,
         "python_modules": modules,
@@ -104,7 +112,7 @@ def main() -> int:
             "A missing CLI does not prove a GUI application is absent.",
             "Detection does not prove the assistant can control an application.",
             "Remote connectors, MCP tools and native agent capabilities must be inspected separately.",
-            "No software was installed, launched for production, modified or licensed by this audit.",
+            "No software was installed, launched for production, modified or licensed by this audit.",\n            "Node.js detection does not prove the Three.js package is installed; see three_js_package_path.",
         ],
     }
     if args.json:
