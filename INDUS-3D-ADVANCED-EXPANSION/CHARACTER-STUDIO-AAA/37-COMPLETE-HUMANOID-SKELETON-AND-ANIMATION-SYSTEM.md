@@ -223,3 +223,30 @@ A character animation delivery must identify:
 - QA poses/clips tested and remaining defects.
 
 Never report a rig as complete unless the required bone groups exist, are connected correctly, deform the intended mesh, and pass the animation QA suite.
+
+
+## 11. Mandatory 60 FPS production and export standard
+
+**Default delivery target: 60 frames per second (60/1).** A 12 FPS animation is not an acceptable default for this pipeline. This requirement applies to character, creature, vehicle, camera, cloth, hair, facial, water and environmental animation whenever the deliverable is an animation sequence or video.
+
+### Project configuration
+- Set the real scene/timeline rate and final output rate to 60 FPS. In Blender, verify scene.render.fps = 60 and scene.render.fps_base = 1.0 in the saved project. Do not trust a UI label without inspecting the saved values.
+- In Unreal Engine 5, verify Sequencer display rate, sequence settings, Movie Render Queue/export settings and the resulting file metadata all use 60/1. Use version-appropriate settings.
+- Inspect every conversion/transcode stage for a 12 FPS override, frame dropping, incorrect timebase or unintended frame-rate conversion.
+
+### Motion sampling and continuity
+- Animate for 60 FPS playback with appropriate keyframe spacing, interpolation, arcs, anticipation, follow-through, contact poses and transitions. Sparse 12 FPS keys must not be passed off as smooth motion by changing the output metadata.
+- Evaluate simulations at suitable temporal substeps and cache/sample settings for the subject and solver. Validate determinism and stable contacts.
+- Never use duplicated frames as a substitute for animation. Optional optical-flow/frame interpolation must be clearly identified and must not replace the original animation QA.
+
+### Export acceptance test
+- Render/export the complete frame sequence at 60 FPS. Expected frames = duration in seconds × 60; a five-second clip must contain 300 frames.
+- Verify start/end frames, actual frame count, output metadata, duration, timecode and audio synchronization with ffprobe or an equivalent available inspector.
+- Inspect the clip at normal speed and frame-by-frame for judder, repeated/missing frames, pops, foot sliding, broken contacts, unstable physics and sudden transitions.
+- Report configured FPS, exported FPS, frame count, duration, total render time, average render time per frame, software versions and QA evidence.
+
+### Output FPS versus real-time playback
+A complete 60 FPS render can take longer than five seconds to produce five seconds of footage. Do not confuse render throughput with playback frame rate. Report real-time playback performance only after benchmarking on the actual target hardware. If the target cannot play at 60 FPS in real time, retain the 60 FPS master by default and document the measured limitation; only change delivery FPS with the user's explicit approval.
+
+### Acceptance gate
+PASS requires verified 60 FPS exported output, correct frame count and duration, and motion-quality review. A project setting of 60 with a 12 FPS export is FAIL. Metadata changed to 60 without sufficient motion samples or with duplicated frames is FAIL. If export inspection or target playback testing is unavailable, report PARTIAL or NOT TESTED rather than claiming success.
