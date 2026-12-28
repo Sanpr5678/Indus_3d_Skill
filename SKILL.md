@@ -340,3 +340,19 @@ For EVERY task, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/67-MULTIM
 
 ## Execution-first wheel bug diagnosis and real audio assets — Manual 68
 When the user reports a wheel, vehicle motion, steering or suspension bug, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/68-EXECUTION-FIRST-VEHICLE-DIAGNOSTICS-AND-AUDIO-ASSET-REALIZATION.md` with Manuals 55–56. Do not merely announce that you will investigate: open the actual project, inspect wheel objects/axes/origins/parenting/drivers/constraints/actions/path/frame range, reproduce the first failure, identify the evidence-backed root cause, fix a versioned copy and rerun regression tests. If the source project is inaccessible, say diagnosis has NOT STARTED and request the exact project file. For sound requests, count and inspect actual playable audio files; manuals and cue lists are not sound assets. Generate/import real audio into the production project only when tools and permissions allow, record provenance/licences, and audition it. Never claim a sound library exists from documentation alone.
+
+
+## Claude Code native custom subagents — official project configuration
+
+This repository now includes native Claude Code project subagents in `.claude/agents/*.md`. These are real Claude Code custom-subagent definition files, not merely role descriptions inside a Skill manual. Each definition uses the official YAML frontmatter format with required `name` and `description`, plus supported `tools`, `model` and `maxTurns` fields.
+
+When this repository is opened as a Claude Code project:
+1. Read the root `CLAUDE.md` and this `SKILL.md`.
+2. Use the Agent tool to delegate substantial work to the matching specialist definitions under `.claude/agents/`. Do not keep every specialist as a pretend role in one context.
+3. Start with `indus-prompt-compliance` to build the requirement matrix. Use `indus-production-director` to decompose multi-domain work. Delegate independent tasks to the relevant specialists, then use `indus-visual-qa` as an independent reviewer.
+4. Delegate in parallel only when work packages are independent and do not write to the same files. Give each agent exact inputs, output paths, constraints, and acceptance tests.
+5. The parent session remains responsible for integration, conflict resolution, final RTM, and truthful reporting. Verify actual Agent tool calls and returned results; never claim an agent ran merely because its definition exists.
+6. Keep source files immutable where possible. Use versioned outputs and additive changes. Do not silently delete or replace original assets.
+7. The custom agents are available to Claude Code when this repository is opened as the project. Uploading only this Skill to Claude.ai does not load the `.claude/agents/` definitions or create Claude Code subagents there.
+
+The project currently defines 16 specialist subagents: production director, prompt compliance, vehicle, human character, creature, world environment, vegetation, water/ocean, architecture, materials/texturing, rigging/animation, lighting/cinematography, VFX/simulation, audio, technical-art pipeline, and independent visual QA. These are available definitions; the number actually running in a session depends on Claude Code delegation and the task.
