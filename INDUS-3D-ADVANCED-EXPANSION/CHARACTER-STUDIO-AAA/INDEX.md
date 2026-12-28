@@ -231,3 +231,7 @@ Production recovery for low-detail city environments, vehicle wheel/steering/sus
 - [57 — Original From-Scratch Design, Regional Worldbuilding and Cinematic Quality Enforcement](57-ORIGINAL-FROM-SCRATCH-REGIONAL-WORLD-AND-CINEMATIC-QUALITY.md)
 
 Mandatory when the user prohibits downloads/copying or requests original assets. Enforces distinct vehicle design, Indian and international regional environments, attached/aligned wheels, coherent PBR lighting/camera/motion blur, original audio, real-agent accountability and evidence-based independent QA. Overrides Manual 51's asset-first/download route when from-scratch creation is explicitly required.
+## 58. Visual 3D inspection, scene craft and automatic multi-tool production
+- [58 — Visual 3D Inspection, Scene Craft and Automatic Multi-Tool Production](58-VISUAL-3D-INSPECTION-SCENE-CRAFT-AND-AUTOMATIC-MULTI-TOOL-PRODUCTION.md)
+
+Mandatory visual render-inspection loop, multi-view QA, detailed region-authentic scenery, automatic task-to-tool selection beyond Blender, dynamic specialist roles and evidence-based agent/reviewer accountability.
