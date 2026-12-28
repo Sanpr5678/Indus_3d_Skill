@@ -228,3 +228,7 @@ Before declaring V8 complete, execute `54-PRODUCTION-RECOVERY-VEHICLE-CHARACTER-
 ## Existing effects: reuse before adding
 
 Do not create duplicate manuals or duplicate systems for effects already covered in the Skill. Use the cross-reference and mandatory no-duplicate workflow in the root `SKILL.md`. In particular, reuse Manuals 18, 29, 31, 33, 35, 41, 43, 44 and 45 for the supplied rendering/VFX/environment list. First inspect the existing manual, project assets and actual renderer; improve the existing implementation if incomplete. Only add a capability when it is genuinely missing. Record documentation, project implementation and renderer testing as separate statuses. The caption “Fire is still paper” is not a technical feature; duplicate mentions of god rays count as one feature.
+
+
+## Manual 55 — Racing motion stability and full human character quality gate
+Read `55-RACING-MOTION-STABILITY-AND-FULL-HUMAN-CHARACTER-ACCEPTANCE.md` whenever a vehicle animation resets/snaps/spins or a human character is primitive/blockout quality. It requires root/path/constraint diagnosis, continuous timeline and wheel/steering/suspension tests, plus a complete anatomical full-body mesh and rig. Two-sphere or other primitive mannequins are blockout-only and cannot pass as finished characters. Preserve original assets and prove fixes with rendered motion/pose evidence.
