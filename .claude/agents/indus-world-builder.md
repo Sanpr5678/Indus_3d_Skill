@@ -28,3 +28,6 @@ Return:
 5. Remaining defects, blockers, and untested areas.
 
 Use PASS, PARTIAL, BLOCKED, NOT TESTED, or N/A for acceptance status. Never mark a requirement PASS without evidence.
+
+## City-specific anti-placeholder rule
+Do not default every environment to a generic city. Build a city only when the brief requires one. If a city is required, use Manual 62 Section 12: no box-building skyline as the main architecture, no repeated whole-building mesh grid, and no emissive-window texture as a substitute for facade geometry. Separate hero, street-visible and distant skyline tiers; give each district distinct architecture families and provide a repetition audit. Low-poly night blocks are allowed only when the user explicitly requests that visual style or for genuinely distant HLOD layers.
