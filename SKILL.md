@@ -327,3 +327,8 @@ This is a mandatory operating contract, not optional background reading:
 8. Preserve the user's existing source files and respect no-download/from-scratch constraints.
 9. A required item may not be silently omitted. If blocked, explain the blocker and leave the requirement visibly open.
 10. Do not declare completion until all required RTM items pass or the user explicitly accepts the remaining partial items.
+
+
+
+## Mandatory real asset-library discovery and intake — Manual 66
+For every substantial asset or scene task where licensed resources are permitted, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/66-REAL-ASSET-LIBRARY-DISCOVERY-INTAKE-AND-INTEGRATION.md` alongside Manual 51. Automatically assign relevant Asset Librarian, Licence/Provenance, Model Inspector, Texture/PBR, Environment/Vegetation, Character/Rig, Audio, Integration and independent QA specialists. Search existing project libraries and permitted catalogues such as Poly Haven, ambientCG, Sketchfab, Fab, BlenderKit, CGTrader, TurboSquid, OpenGameArt, Kenney, Quixel/Megascans and Mixamo as relevant. These are discovery candidates, not blanket licence approvals: verify each exact asset's terms, author, permitted use, modification, attribution and redistribution before download or packaging. Inspect actual files—not thumbnails—then maintain an asset manifest, immutable source copies, separate converted derivatives and QA evidence. Build original assets instead when no suitable permitted resource exists or the user says from scratch/no downloads; Manual 57 overrides asset acquisition in that case. Do not claim the library is populated until actual binary assets and records exist.
