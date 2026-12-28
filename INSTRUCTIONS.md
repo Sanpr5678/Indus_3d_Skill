@@ -130,3 +130,19 @@ The local `tools/toolchain_audit.py` is only one input. It does not enumerate al
 7. Create and verify the actual requested deliverables. Run independent QA and report evidence.
 
 If this startup sequence cannot be completed because a file, tool, agent feature or permission is missing, state the exact missing item. Never silently skip the check.
+
+
+## Mandatory animation frame-rate, continuity and export gate
+
+The default animation production and delivery target is **60 FPS (60/1)**. This is a real output requirement, not a label or a timeline-only setting.
+
+1. For every animation task, inspect source scene settings, timeline, render/export configuration and any conversion/transcode stage to identify where a low rate (including 12 FPS) is introduced.
+2. Set the actual project/timeline and output rate to 60 FPS. For Blender, verify scene.render.fps == 60 and scene.render.fps_base == 1.0. For Unreal Engine, verify Sequencer display rate and movie/render/export settings are 60/1. Check the installed version and actual project values.
+3. Ensure animation data has adequate temporal samples and smooth interpolation. Do not merely multiply the FPS metadata, stretch sparse keyframes, or duplicate frames to disguise 12 FPS motion.
+4. Render/export every frame. Expected frame count = duration in seconds × 60; e.g. 5 seconds = 300 frames. Check start/end frame, duration, timecode and audio synchronization.
+5. Validate exported metadata and frame count with available tools (e.g. ffprobe), then visually inspect normal-speed and frame-by-frame playback for judder, repeated/missing frames, pops, foot sliding, contact errors and unstable simulations.
+6. Separate output rate from real-time playback performance. A 60 FPS export may take longer than real time to render. Measure playback on the stated target hardware; do not promise 60 FPS real-time playback without a benchmark.
+7. If a target engine/platform cannot sustain 60 FPS, retain a 60 FPS master/export by default and report the measured playback limitation. Only lower the final delivery rate after explicit user approval or an explicit user-specified target.
+8. Log configured rate, exported rate, frame count, duration, render time, playback benchmark, tool versions and QA evidence in reports/execution-ledger.md.
+
+Relevant specialists: indus-rigging-animation, indus-technical-animation, indus-render-optimization, and independent indus-visual-qa. For humanoid animation, read Manual 37; for vehicle motion, also route to vehicle/technical-animation specialists. A task is not PASS until the exported output—not just the project setting—has been verified.
