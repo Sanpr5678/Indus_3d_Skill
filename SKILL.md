@@ -1,3 +1,6 @@
+## Repository map and mandatory runtime preflight
+Before following any other routing, read `INSTRUCTIONS.md` at the repository root. It maps every major file/folder, describes each folder's purpose, routes task types to the right manuals and agents, and defines how to discover and use multiple actual tools. Then read `CLAUDE.md` when running inside Claude Code. For every substantial task, follow the runtime tool-discovery and capability-matrix process in `INSTRUCTIONS.md` and Manual 49. Do not assume Blender is the only tool; do not assume any documented tool is installed or controllable. Use every relevant tool that is actually available, and record unavailable tools accurately.
+
 # Indus 3D Studio — Skill Entry Point
 
 This repository is the complete additive distribution for Indus 3D Studio.
