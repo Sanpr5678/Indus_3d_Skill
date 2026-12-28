@@ -300,6 +300,8 @@ For every city, open-world, street or large environment task, automatically read
 
 Treat all three as strict production and evidence gates. Benchmark the requested quality level through broad visual/technical principles, but create original designs and city layouts rather than copying a specific game's assets or map. Select only verified suitable tools, and profile against the actual target platform.
 
+**Mandatory anti-placeholder city gate — Manual 62 Section 12:** Do not repeatedly generate generic low-poly city blocks as the default result. Do not use backdrop-only silhouettes, cube/rectangle buildings with emissive window textures, or repeated whole-building meshes as the main city architecture. Such simplifications are permitted only for genuinely distant skyline/HLOD layers or when the user explicitly requests a low-poly night-city style. Foreground, reachable and street-visible buildings must have varied architecture families, distinct silhouettes, facade depth, real/layered window and door openings, rooflines, entrances, materials and human-scale street details. Reuse modular components, not identical complete buildings. Require close/medium/street-level inspection, a building-family contact sheet and a repetition audit. If it still looks like box blocks, mark WIP/FAIL and revise. Also, do not insert a city when the user's brief asks for a different environment.
+
 
 ## AAA mountain, jungle, sea, boat and ship routing
 For mountain ranges, alpine scenes, forests, jungles, coasts, oceans, underwater areas, harbours, boats or ships, read:
