@@ -226,3 +226,8 @@ Corrects vehicle reset/snap/spin/path discontinuity and tyre-ground issues with 
 ## 56. APEX racing-film cinematic quality gate
 `56-APEX-RACING-FILM-CINEMATIC-QUALITY-GATE.md`
 Production recovery for low-detail city environments, vehicle wheel/steering/suspension errors, incomplete drivers, cinematic shot design, hardware-aware rendering, audio and evidence-based final acceptance. Preserve source assets and previous trailer; build a separate V2.
+
+## 57. Original from-scratch design and cinematic quality enforcement
+- [57 — Original From-Scratch Design, Regional Worldbuilding and Cinematic Quality Enforcement](57-ORIGINAL-FROM-SCRATCH-REGIONAL-WORLD-AND-CINEMATIC-QUALITY.md)
+
+Mandatory when the user prohibits downloads/copying or requests original assets. Enforces distinct vehicle design, Indian and international regional environments, attached/aligned wheels, coherent PBR lighting/camera/motion blur, original audio, real-agent accountability and evidence-based independent QA. Overrides Manual 51's asset-first/download route when from-scratch creation is explicitly required.
