@@ -3,12 +3,14 @@
 This repository includes native Claude Code custom subagents in `.claude/agents/`.
 
 ## Mandatory startup
-- Read `SKILL.md` and the relevant manuals under `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/`.
+- First read the complete root `INSTRUCTIONS.md`. It is the authoritative file/folder map and explains which files belong to which workflow and where outputs must be saved.
+- Then read `SKILL.md`, this `CLAUDE.md`, and the relevant manuals under `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/`.
+- Do not guess paths or skip the map. Use its task routing to open the exact manuals, helper scripts, agent definitions and evidence locations.
 - Treat the user's complete current request, relevant corrections, references, and source files as the production brief.
 - Preserve original files and assets. Make additive changes and versioned outputs; do not delete, rename, or overwrite source material unless the user explicitly authorizes it.
 
 ## Native subagent delegation
-Use Claude Code's Agent tool and the project subagents when the task matches:
+Before delegating, inspect which agents are actually available to the current Claude Code session. Use Claude Code's real Agent tool and the project subagents when the task matches; a definition file is not proof that an agent was launched. The repository map in `INSTRUCTIONS.md` is the authority for agent folder location and task routing.
 - `indus-prompt-compliance`: first-pass requirement traceability matrix.
 - `indus-production-director`: multi-domain task breakdown and dependency plan.
 - `indus-vehicle-specialist`: cars and other vehicles.
@@ -87,3 +89,14 @@ Use the smallest set of agents that covers the task. Do not invoke all 50 for ev
 - Use `reports/production-plan.md` and `reports/execution-ledger.md` for substantial work. Create them additively; ledger entries must describe actual execution.
 - If a required tool is unavailable, name the exact blocker and the alternative or missing stage. A manual or download link is not tool access.
 
+
+
+## Mandatory actual multi-tool discovery and execution
+
+- Before substantial production, inspect the tools genuinely exposed to this Claude Code session, including built-in tools, MCP servers, connectors, plugins, application bridges and shell commands. Inspect relevant action schemas before use.
+- Run `python tools/toolchain_audit.py --json` when Python is available; separately inspect remote/runtime tools because the local audit cannot see them.
+- Build a task-specific capability matrix and choose tools by production stage. Do not default to Blender-only. Evaluate relevant available tools such as UE5, Houdini, ZBrush, Substance, SpeedTree, terrain/GIS, Maya, compositing, image, video and audio tools. Invoke tools that are actually available and useful; do not merely mention them.
+- For each selected tool, capture the real invocation, inputs, outputs and verification in `reports/execution-ledger.md`. Create `reports/production-plan.md` for substantial tasks. The exact file/folder roles and output placement are defined in `INSTRUCTIONS.md`.
+- If a tool is only documented, not installed, not controllable or blocked, label its exact state. Do not fabricate access, MCP actions, installations, agent calls or results.
+- Use multiple tools where they contribute distinct stages and can exchange real files. Verify exports in the receiving application. Do not count a planned handoff as a completed handoff.
+- The project currently contains 50 agent definition files under `.claude/agents/`. Choose only the relevant specialists for each task; do not launch all 50 automatically. If the Agent tool is unavailable, report that clearly and do not simulate parallel agents.
