@@ -262,3 +262,8 @@ Read `59-DUAL-MODE-ORIGINAL-AND-REFERENCE-DRIVEN-MULTI-TOOL-PIPELINE.md` for eve
 
 ## Manual 65 — mandatory 48+ specialist and prompt-compliance system
 For every task, read Manual 65 before production. First parse the entire user brief and relevant earlier corrections into a Requirement Traceability Matrix. Assign all relevant specialist roles, verify real subagent and tool support, and execute the dependency-aware workflow. Do not silently skip any required item. If independent agents are unsupported, use sequential specialist passes and report that honestly. Finish with a row-by-row status/evidence audit. Do not claim work that has not actually been created or tested.
+
+
+
+## Manual 66 — real asset-library discovery and intake
+For every substantial 3D asset or environment task where external resources are allowed, read `66-REAL-ASSET-LIBRARY-DISCOVERY-INTAKE-AND-INTEGRATION.md` with Manual 51. Automatically delegate asset research, licence/provenance review, model inspection, texture/PBR inspection, environment/vegetation curation, character/rig review, audio curation, integration and independent QA to supported subagents. Search existing project assets and suitable catalogues, inspect actual downloadable files, verify each asset's individual licence, keep immutable originals, create an asset manifest and test the integrated result. Never treat a catalogue's name or a free download as blanket permission. If the user requests original-from-scratch/no-download work, Manual 57 overrides this acquisition route and original assets must be created instead. The manual does not mean binary assets have already been added; report actual downloaded/created files and evidence only.
