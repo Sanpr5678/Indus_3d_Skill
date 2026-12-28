@@ -281,3 +281,7 @@ Defines 48 specialist role specifications across direction, prompt compliance, p
 - [66 — Real Asset Library, Discovery, Intake and Specialist Asset Pipeline](66-REAL-ASSET-LIBRARY-DISCOVERY-INTAKE-AND-INTEGRATION.md)
 
 Defines asset-specialist delegation, real asset catalogue discovery, item-level licence/provenance checks, required categories, a project asset-library folder structure, CSV/JSON manifest, safe intake and inspection, DCC/engine integration, task-to-asset routing, original-asset fallback and evidence-based QA. It is a workflow specification; actual binary assets must be acquired/created and verified in the production project.
+
+
+## Manual 67 — Multimodal Perception, Tool Awareness and Instruction Follow-Through
+`67-MULTIMODAL-PERCEPTION-AND-INSTRUCTION-FOLLOW-THROUGH.md` — Mandatory for every task. Verifies actual access to images, audio, video, files, tools and subagents; captures the complete user brief in a granular requirement matrix; and enforces observe/act/verify/correct loops with honest evidence and blocker reporting.
