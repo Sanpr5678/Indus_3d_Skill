@@ -221,3 +221,8 @@ The visual-effects/rendering capabilities listed in the root `SKILL.md` are alre
 ## 55. Racing motion stability and full human character acceptance
 `55-RACING-MOTION-STABILITY-AND-FULL-HUMAN-CHARACTER-ACCEPTANCE.md`
 Corrects vehicle reset/snap/spin/path discontinuity and tyre-ground issues with a diagnosis-first animation workflow and full-timeline motion tests. Enforces a complete anatomically coherent, rigged human character; primitive spheres/capsules are blockout-only and cannot pass as finished assets. Read with Manuals 07, 11, 12, 25–27, 47, 48, 50, 53 and 54.
+
+
+## 56. APEX racing-film cinematic quality gate
+`56-APEX-RACING-FILM-CINEMATIC-QUALITY-GATE.md`
+Production recovery for low-detail city environments, vehicle wheel/steering/suspension errors, incomplete drivers, cinematic shot design, hardware-aware rendering, audio and evidence-based final acceptance. Preserve source assets and previous trailer; build a separate V2.
