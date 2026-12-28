@@ -296,3 +296,18 @@ For every city, open-world, street or large environment task, automatically read
 - Existing Manuals 20, 39, 42, 50, 57 and 58 as applicable.
 
 Treat all three as strict production and evidence gates. Benchmark the requested quality level through broad visual/technical principles, but create original designs and city layouts rather than copying a specific game's assets or map. Select only verified suitable tools, and profile against the actual target platform.
+
+
+## AAA mountain, jungle, sea, boat and ship routing
+For mountain ranges, alpine scenes, forests, jungles, coasts, oceans, underwater areas, harbours, boats or ships, read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/63-AAA-MOUNTAINS-JUNGLES-SEAS-BOATS-AND-SHIPS.md`
+- Add Manuals 18, 19, 35, 39, 44 and 58 according to the task.
+
+Build full geographic and ecological logic, layered vegetation, coherent water and shoreline behavior, original vessel geometry, buoyancy/wake tests, target-platform LODs and multi-view evidence. Do not reduce these scenes to a flat ocean, repeated trees or primitive boat shapes.
+
+## Mandatory original audio and voice-casting routing
+For every game/film scene needing voices, ambience, Foley, boat/sea/nature sounds or interactive audio, read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/64-ORIGINAL-GAME-AUDIO-VOICE-CASTING-AND-DEFAULT-VOICE-FIX.md`
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/32-VOICE-CASTING-AND-AUDIO-PRODUCTION.md`
+
+Do not silently fall back to a generic assistant/default voice. Map each speaking role to an Indus profile and a verified provider voice ID, or report that the selected voice was not generated. Create actual playable audio assets/events, audition them and verify them in the target runtime. A cue list or markdown change is not a sound file, and changing Skill instructions cannot change the host assistant's own voice setting.
