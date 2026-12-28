@@ -107,3 +107,23 @@ Report separately:
 - PASS / FAIL / WIP / NOT TESTED.
 
 The goal is a better verified deliverable, not a longer tool list. Never claim AAA quality from a manual, plan, tool inventory or single beauty render alone.
+
+
+## 9. Lightweight runtime discovery and proof-of-capability
+
+The standard audit must include more than the large commercial DCC list. Run the expanded `tools/toolchain_audit.py --json` and inspect Godot, FreeCAD, OpenSCAD, GIMP, ImageMagick, FFmpeg, Python, Node.js and the separately resolved Three.js package. A detected Node executable is not evidence that Three.js is installed.
+
+For a low-resource runtime, test candidates individually with the smallest useful task before deciding they are unusable:
+- FFmpeg: encode a tiny test clip or inspect required codec support.
+- ImageMagick: convert a small test image.
+- OpenSCAD: export a minimal parametric test part in CLI mode.
+- Godot: launch a minimal project using the available renderer and GUI/headless mode.
+- Three.js: resolve the installed package and run a minimal local preview.
+- FreeCAD: open/create a minimal document and export a neutral format if supported.
+- GIMP: verify launch or a documented batch operation.
+
+Check current official requirements and actual free RAM/storage before each attempt. A package being available in a package manager is not proof that it can run in the current container. Do not install several applications in parallel on constrained hardware. Ask before system/package changes, administrator access or large downloads.
+
+For every candidate, record one of: `DETECTED`, `INSTALLED_NOT_TESTED`, `TEST_PASSED`, `TEST_FAILED`, `NOT_INSTALLABLE_FROM_THIS_SESSION`, or `NOT_NEEDED`. Include the exact test and evidence. Do not silently downgrade the whole production to Blender-only: use the other verified tools for their distinct stages when they materially improve the result. Conversely, do not force Godot/FreeCAD/GIMP into a workflow where they add no value.
+
+**Environment boundary:** repository edits change the Skill package only. They do not install software in Claude's active runtime, a separate remote computer, or the user's phone. Installation must be performed by the agent inside the actual target runtime, then re-audited there.
