@@ -155,3 +155,7 @@ When a user supplies a sky/cloud reference or requests dense natural overcast cl
 
 ## Bird, bridge and jet-aircraft task routing
 Route bird requests to Manual 70 plus species-skeleton/creature, rigging, materials and environment specialists. Route bridge requests to Manual 70 plus architecture, civil-structure, world-building and materials specialists. Route jet-aircraft visual asset requests to Manual 70 plus vehicle, hard-surface, materials, rigging/animation and QA specialists. Require reference boards, licence/source records, material-specific normal-map validation and separate editable demo scenes where requested. A bird uses biological bones; a bridge uses a structural assembly hierarchy; a jet-aircraft demo uses non-operational visual controls only. Verify actual project files and evidence before marking any deliverable complete.
+
+
+## Vehicle sound integration — mandatory, no local voice fallback
+For vehicle scenes, route to Manual 71 plus Manuals 34, 41, 64 and 68 and the vehicle/audio specialists. Engine start, idle, rev, shutdown, tire rolling per surface, braking, suspension, gear changes, doors, horn, cabin and exterior perspective must be represented by actual playable audio assets and event triggers. Never substitute assistant/chat voice, local TTS or operating-system sounds for game/film SFX. Check source files, licences, event-to-animation/physics synchronization and audition results. A sound cue list is not an audio library. If the actual project/runtime is unavailable, mark integration NOT STARTED and ask for the source project.
