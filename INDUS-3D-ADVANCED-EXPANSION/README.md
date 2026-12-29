@@ -116,3 +116,6 @@ Manual 71 adds engine start/idle/rev/shutdown, surface-specific tire rolling, br
 
 ## Manual 72 — Wheel rolling must match vehicle motion
 Manual 72 adds distance/radius-based wheel kinematics, correct forward/reverse spin, per-wheel travel through turns, independent steering/suspension channels, tire-contact synchronization and a regression test matrix. It addresses wheel animation that looks disconnected from car speed or direction. It is a diagnostic/implementation specification, not proof of a repair in a project that has not been inspected.
+
+## Manual 73 — Natural wheel animation and realistic asphalt
+Manual 73 addresses wheels that feel mechanically artificial and roads that look like glossy plastic. It adds physically linked acceleration/deceleration, tire contact/deformation, coherent suspension and steering, asphalt dielectric/roughness discipline, fine aggregate normals, wear/patch variation, dry/damp/wet separation and lighting-aware QA. It requires actual scene renders and does not treat written guidance as a completed repair.
