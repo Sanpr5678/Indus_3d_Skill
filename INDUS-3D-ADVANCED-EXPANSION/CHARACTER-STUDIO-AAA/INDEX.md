@@ -293,3 +293,7 @@ Defines asset-specialist delegation, real asset catalogue discovery, item-level 
 
 ## Manual 70 — Bird, Bridge and Jet Aircraft Production
 `70-BIRD-BRIDGE-JET-AIRCRAFT-NORMALS-RIGS-AND-3D-DEMO.md` — Reference-led production for bird anatomy and bone rigs, bridge structural assemblies, and nonfunctional jet-aircraft visual models. Covers separate material/normal-map workflows, editable 3D demo deliverables, animation/control rigs, source/licence tracking and evidence-based QA.
+
+
+## Manual 71 — Vehicle engine, tire rolling and mechanical audio
+`71-VEHICLE-ENGINE-START-TIRE-ROLLING-AND-MECHANICAL-AUDIO.md` — Event-driven vehicle startup, idle, rev, shutdown, surface-specific tire rolling, brakes, suspension, doors, interior/exterior perspective, real-file provenance and runtime integration QA. Explicitly prohibits substituting Claude/local assistant voice or system TTS for diegetic vehicle sound effects.
