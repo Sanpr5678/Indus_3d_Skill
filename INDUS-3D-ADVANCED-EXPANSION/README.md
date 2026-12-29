@@ -113,3 +113,6 @@ New utility: `tools/toolchain_audit.py` (read-only local executable/module disco
 
 ## Manual 71 — Vehicle audio realism and event integration
 Manual 71 adds engine start/idle/rev/shutdown, surface-specific tire rolling, brakes, suspension, gear changes, cabin/exterior perspective, audio manifests and runtime tests. It explicitly separates game audio assets from Claude/local assistant voice and system TTS. The manual is a workflow; it does not claim playable audio files or a working engine integration already exist.
+
+## Manual 72 — Wheel rolling must match vehicle motion
+Manual 72 adds distance/radius-based wheel kinematics, correct forward/reverse spin, per-wheel travel through turns, independent steering/suspension channels, tire-contact synchronization and a regression test matrix. It addresses wheel animation that looks disconnected from car speed or direction. It is a diagnostic/implementation specification, not proof of a repair in a project that has not been inspected.
