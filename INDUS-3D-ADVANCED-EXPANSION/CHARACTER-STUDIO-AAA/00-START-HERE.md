@@ -279,3 +279,7 @@ When the user reports a wheel/vehicle bug, read `68-EXECUTION-FIRST-VEHICLE-DIAG
 
 ## Manual 70 — bird, bridge and jet aircraft task routing
 For birds, bridges or jet aircraft, read `70-BIRD-BRIDGE-JET-AIRCRAFT-NORMALS-RIGS-AND-3D-DEMO.md` with the relevant species-skeleton, vehicle, architecture, PBR, normal-mapping and QA manuals. Build separate editable demo scenes when tools are available. Bird rigs use species-appropriate bones; bridges use structural assembly hierarchies (not biological bones); jet aircraft use non-operational visual control rigs. Verify actual project files, maps, renders and tests before reporting completion.
+
+
+## Manual 71 — mandatory vehicle sound integration
+Whenever a vehicle is shown starting, idling, revving, moving, braking, rolling over a surface or interacting with the world, read Manual 71 with Manuals 34, 41, 64 and 68. Create actual project audio assets/events and sync them to vehicle state and wheel contact. Never substitute Claude's conversational voice, local assistant/TTS output or generic system sounds for engine/tire/mechanical SFX. If the source project or audio tools are unavailable, mark runtime integration NOT STARTED; do not claim a documentation-only fix is complete.
