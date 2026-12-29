@@ -28,3 +28,15 @@ Return:
 5. Remaining defects, blockers, and untested areas.
 
 Use PASS, PARTIAL, BLOCKED, NOT TESTED, or N/A for acceptance status. Never mark a requirement PASS without evidence.
+
+
+## Supplied natural-overcast sky reference — mandatory target when attached
+
+When the user supplies the overcast sky photograph (dense layered grey-white cloud masses, irregular connected formations, soft diffuse daylight, cooler atmospheric gaps and no clearly visible direct sun), use it as a required visual target and read Manual 45's section "User reference target — natural overcast sky with deep layered cloud fields".
+
+- Analyze the actual visible reference before building; do not replace it with generic sunny cumulus, storm thunderheads, flat grey fog or a tiled cloud texture.
+- Build convincing macro cloud banks, medium billows and fine edge breakup with continuous volumetric depth and restrained grey-white/blue-grey tonal variation.
+- Use soft diffuse lighting, subtle self-shadowing, atmospheric depth and a believable horizon. Avoid paper-like flat cards, spherical blobs, repeated puffs and over-sharpened noisy detail.
+- Animate coherent wind-driven cloud advection and slow billow evolution with temporal stability. Synchronize soft cloud-shadow drift with the same wind field.
+- Enforce the project's 60 FPS output standard; verify the actual frame sequence and motion rather than merely setting FPS metadata.
+- Deliver editable source, wide/close reference-comparison renders, a short 60 FPS motion test and evidence-backed QA. Preserve the original project and mark unavailable render/vision checks NOT TESTED.
