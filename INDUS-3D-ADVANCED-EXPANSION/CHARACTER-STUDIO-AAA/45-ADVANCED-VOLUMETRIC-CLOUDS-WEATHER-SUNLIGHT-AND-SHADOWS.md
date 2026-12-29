@@ -70,3 +70,29 @@ A supplied sky photograph is an approved visual target for this look: a broad, d
 2. Inspect at least one wide view and one closer crop; reject obvious blob repetition, flat-card appearance or noisy procedural mush.
 3. Render a short 60 FPS motion test and verify frame count, temporal stability, cloud drift and synchronized shadow movement.
 4. Record the reference comparison, render evidence and any limitations in the execution ledger. Mark unrendered or uninspected items NOT TESTED, not PASS.
+
+
+## Image-reference addendum — dense natural overcast sky (2026-12-29)
+
+Use the user's supplied sky photograph in the current conversation as a visual target for this specific sky family. The reference shows a broad, softly lit grey-blue overcast sky with dense, overlapping cloud masses, varied billow sizes, irregular natural silhouettes, muted contrast and visible atmospheric depth. It is a cloudy daytime look, not a dramatic sunset, a clear-sky cumulus postcard, or a stylized fantasy sky.
+
+### Match the reference
+- Build several depth layers of volumetric cloud formations with soft but readable separation between nearer and farther masses.
+- Preserve irregular, naturally connected cloud structures; combine large macro formations with medium billows and restrained fine-scale texture.
+- Keep the overall illumination diffuse and subdued, with a pale grey-blue sky and soft tonal variation. Avoid uniformly bright white clouds, crushed dark undersides, excessive blue saturation, sharp artificial edges or a dramatic sunbeam treatment absent from the reference.
+- Use atmospheric perspective so distant formations lose contrast gradually while nearer formations retain richer volume and shading.
+- Keep the cloud field continuous across the camera view; avoid obvious tiled noise, repeated identical blobs, isolated floating cotton-ball shapes and visible flat cards.
+
+### Animation target
+- Animate the cloud field with slow, coherent wind-driven advection and subtle billow evolution. Different altitude layers may move at different speeds, but must remain part of one consistent wind system.
+- Maintain temporal stability: no texture swimming, frame popping, cloud teleporting, abrupt density changes or looping motion that is obvious in a short shot.
+- Use the repository's mandatory 60 FPS animation standard. A 5-second 60 FPS test must export 300 frames; verify actual metadata and frame sequence rather than relabeling a 12 FPS render.
+- Animate cloud-shadow drift only when the lighting setup supports visible ground or scene shadows; keep shadow softness and movement consistent with the cloud layer.
+
+### Required reference-validation views
+1. Wide sky view matching the reference's overall coverage and subdued grey-blue value range.
+2. Medium crop showing layered billows and smooth density transitions.
+3. Animated 5-second 60 FPS preview with stable cloud detail and no temporal popping.
+4. Lighting/shadow comparison demonstrating coherent diffuse illumination.
+
+Mark each criterion PASS, PARTIAL, FAIL or NOT TESTED with evidence. The supplied photograph is a visual reference, not proof that a volumetric system, animation, or render has already been produced. Keep the original reference available in the task context; do not invent a repository image URL or claim the binary photograph was uploaded to GitHub unless it is actually committed as an image asset.
