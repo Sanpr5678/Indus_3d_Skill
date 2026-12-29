@@ -109,3 +109,7 @@ New utility: `tools/toolchain_audit.py` (read-only local executable/module disco
 
 ## Manual 70 — Bird, bridge and jet aircraft
 `CHARACTER-STUDIO-AAA/70-BIRD-BRIDGE-JET-AIRCRAFT-NORMALS-RIGS-AND-3D-DEMO.md` adds reference research, material-specific normal-map guidance, bird bone rigging, bridge structural assembly, nonfunctional jet-aircraft visual control rigs, three separate editable 3D demo specifications and evidence-based QA. The manual is a workflow; it does not claim that the binary demo projects already exist.
+
+
+## Manual 71 — Vehicle audio realism and event integration
+Manual 71 adds engine start/idle/rev/shutdown, surface-specific tire rolling, brakes, suspension, gear changes, cabin/exterior perspective, audio manifests and runtime tests. It explicitly separates game audio assets from Claude/local assistant voice and system TTS. The manual is a workflow; it does not claim playable audio files or a working engine integration already exist.
