@@ -275,3 +275,7 @@ For EVERY task, read `67-MULTIMODAL-PERCEPTION-AND-INSTRUCTION-FOLLOW-THROUGH.md
 
 ## Manual 68 — execute real vehicle diagnostics and audio asset checks
 When the user reports a wheel/vehicle bug, read `68-EXECUTION-FIRST-VEHICLE-DIAGNOSTICS-AND-AUDIO-ASSET-REALIZATION.md` with Manuals 55–56. Inspect the actual native project and reproduce the first defect before changing anything. Trace wheel axes, pivots, origins, hierarchy, transforms, drivers, constraints, path, animation/NLA, frame range and physics. Correct a versioned copy and rerun the same tests. If the project is inaccessible, mark FIX NOT STARTED and ask for the actual project file. For audio, distinguish manuals/cues from real playable files; count, inspect, licence-check and audition actual files. Never report planned audio as included audio.
+
+
+## Manual 70 — bird, bridge and jet aircraft task routing
+For birds, bridges or jet aircraft, read `70-BIRD-BRIDGE-JET-AIRCRAFT-NORMALS-RIGS-AND-3D-DEMO.md` with the relevant species-skeleton, vehicle, architecture, PBR, normal-mapping and QA manuals. Build separate editable demo scenes when tools are available. Bird rigs use species-appropriate bones; bridges use structural assembly hierarchies (not biological bones); jet aircraft use non-operational visual control rigs. Verify actual project files, maps, renders and tests before reporting completion.
