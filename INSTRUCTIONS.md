@@ -146,3 +146,8 @@ The default animation production and delivery target is **60 FPS (60/1)**. This 
 8. Log configured rate, exported rate, frame count, duration, render time, playback benchmark, tool versions and QA evidence in reports/execution-ledger.md.
 
 Relevant specialists: indus-rigging-animation, indus-technical-animation, indus-render-optimization, and independent indus-visual-qa. For humanoid animation, read Manual 37; for vehicle motion, also route to vehicle/technical-animation specialists. A task is not PASS until the exported output—not just the project setting—has been verified.
+
+
+## Supplied sky-reference production gate
+
+When a user supplies a sky/cloud reference or requests dense natural overcast clouds, route to Manual 45, the `indus-cloud-sky` specialist and Manual 18 as applicable. The reference target is a broad, irregular, layered grey-white overcast cloud field with soft diffuse daylight, cooler atmospheric gaps and convincing distance—not generic sunny puff clouds, flat cards or procedural noise blobs. Require volumetric macro/meso/fine structure, restrained tonal range, temporal stability, coherent wind-driven movement and synchronized soft cloud shadows. Use the 60 FPS animation gate for the actual output sequence, and require wide/close reference-comparison renders plus evidence-based QA. Preserve all original source files and report untested stages honestly.
