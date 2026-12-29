@@ -297,3 +297,6 @@ Defines asset-specialist delegation, real asset catalogue discovery, item-level 
 
 ## Manual 71 — Vehicle engine, tire rolling and mechanical audio
 `71-VEHICLE-ENGINE-START-TIRE-ROLLING-AND-MECHANICAL-AUDIO.md` — Event-driven vehicle startup, idle, rev, shutdown, surface-specific tire rolling, brakes, suspension, doors, interior/exterior perspective, real-file provenance and runtime integration QA. Explicitly prohibits substituting Claude/local assistant voice or system TTS for diegetic vehicle sound effects.
+
+## Manual 72 — Vehicle wheel-rolling kinematics and motion synchronization
+`72-VEHICLE-WHEEL-ROLLING-KINEMATICS-AND-MOTION-SYNC.md` — Corrects wheel spin that does not match car travel. Defines distance/radius rolling math, signed forward/reverse rotation, independent steering and suspension channels, per-wheel path distance through turns, tire-contact/audio synchronization and a regression matrix for stop, acceleration, braking, reverse, turns, uneven roads and 60 FPS export. Actual project repair still requires the native project and verified tests.
