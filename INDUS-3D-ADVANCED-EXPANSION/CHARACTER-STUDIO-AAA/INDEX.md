@@ -289,3 +289,7 @@ Defines asset-specialist delegation, real asset catalogue discovery, item-level 
 
 ## Manual 68 — Execution-first vehicle diagnostics and audio asset realization
 `68-EXECUTION-FIRST-VEHICLE-DIAGNOSTICS-AND-AUDIO-ASSET-REALIZATION.md` — Mandatory for wheel/vehicle bugs and audio-library claims. Requires actual project inspection, root-cause reproduction, versioned fixes and regression tests; distinguishes written audio manuals/cues from real playable, licensed and auditioned audio files.
+
+
+## Manual 70 — Bird, Bridge and Jet Aircraft Production
+`70-BIRD-BRIDGE-JET-AIRCRAFT-NORMALS-RIGS-AND-3D-DEMO.md` — Reference-led production for bird anatomy and bone rigs, bridge structural assemblies, and nonfunctional jet-aircraft visual models. Covers separate material/normal-map workflows, editable 3D demo deliverables, animation/control rigs, source/licence tracking and evidence-based QA.
