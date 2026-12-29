@@ -45,3 +45,28 @@ Review wide, medium and close camera views; moving camera; day/night and sun-ang
 - Unreal Engine Volumetric Clouds: https://dev.epicgames.com/documentation/en-us/unreal-engine/volumetric-clouds-in-unreal-engine
 - Unreal Engine Sky Atmosphere: https://dev.epicgames.com/documentation/en-us/unreal-engine/sky-atmosphere-component-in-unreal-engine
 - Unreal Engine Volumetric Fog: https://dev.epicgames.com/documentation/en-us/unreal-engine/volumetric-fog-in-unreal-engine
+
+
+## User reference target — natural overcast sky with deep layered cloud fields
+
+A supplied sky photograph is an approved visual target for this look: a broad, dense, naturally irregular overcast cloud field with layered depth, soft grey-white cloud masses, cooler blue-grey gaps and atmospheric distance. The reference has diffuse daylight and no clearly visible direct sun. Treat it as a visual target, not proof of exact meteorological cloud species; identify cloud types only when the reference supports that conclusion.
+
+### Required visual construction
+- Build a continuous sky volume with large-scale cloud banks, medium-scale billows and fine edge breakup. Preserve irregular, connected formations and varied vertical depth; avoid evenly spaced puffs, spherical blobs, tiled noise and a flat painted sky dome.
+- Keep the overall overcast luminance soft and restrained: broad diffuse illumination, subtle cool-grey atmospheric variation, gentle highlight roll-off and no blown-out white patches.
+- Create natural depth cues through density variation, self-shadowing, overlapping cloud layers, soft ambient scattering and distance-based atmospheric blending.
+- Maintain a believable horizon and sky-to-world integration. Do not place a single flat cloud card across the camera view when volumetric depth is required.
+- Cloud silhouettes must remain coherent at wide, medium and close views. Fine detail must not replace convincing macro-scale formations.
+
+### Required animation
+- Animate the cloud field continuously at the project's required 60 FPS output standard. Use temporally stable density evolution and coherent wind advection; do not move individual noise blobs independently.
+- Vary drift by altitude and layer, with subtle billow growth/dissipation and no obvious short looping, texture swimming, popping or sudden cloud teleportation.
+- Keep cloud-shadow drift synchronized with the same wind field. Under this overcast look, shadows should be broad, soft and low-contrast rather than hard theatrical patches.
+- Support gradual transitions between broken overcast, denser overcast and clearing skies without abrupt lighting or exposure changes.
+- Verify motion at normal speed and frame-by-frame; 60 FPS metadata alone does not prove smooth cloud animation.
+
+### Acceptance checks
+1. Compare a rendered contact sheet against the supplied reference for macro silhouette, density distribution, tonal range, atmospheric depth and horizon behavior.
+2. Inspect at least one wide view and one closer crop; reject obvious blob repetition, flat-card appearance or noisy procedural mush.
+3. Render a short 60 FPS motion test and verify frame count, temporal stability, cloud drift and synchronized shadow movement.
+4. Record the reference comparison, render evidence and any limitations in the execution ledger. Mark unrendered or uninspected items NOT TESTED, not PASS.
