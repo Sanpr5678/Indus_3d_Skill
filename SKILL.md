@@ -382,3 +382,13 @@ For every animation, cinematic, game character, vehicle, creature, camera, cloth
 - Distinguish **60 FPS output** from **real-time 60 FPS playback**. Render the complete 60 FPS sequence even if render time is slower than real time; report measured render speed and target-device playback separately. Never fabricate real-time performance.
 - Do not use frame duplication or interpolation as a substitute for proper animation. Frame interpolation may be an optional finishing aid, clearly identified.
 - Record the configured frame rate, actual exported frame rate, frame count, duration, render time, tool versions and QA result in the execution ledger.
+
+
+## Supplied sky reference routing — natural layered overcast clouds
+
+Whenever the user supplies a sky/cloud photograph or requests the natural dense-overcast look, automatically read:
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/45-ADVANCED-VOLUMETRIC-CLOUDS-WEATHER-SUNLIGHT-AND-SHADOWS.md`
+- `.claude/agents/indus-cloud-sky.md`
+- `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/18-NATURAL-ENVIRONMENTS-AND-ATMOSPHERE.md` as applicable.
+
+Treat the supplied image as a mandatory visual target: layered, irregular, dense grey-white cloud masses, soft diffuse daylight, cool atmospheric gaps and natural depth. Do not substitute generic sunny puffs, flat cards or noisy blobs. Build temporally stable volumetric clouds with coherent wind-driven motion and synchronized soft cloud shadows. Follow the 60 FPS output gate and verify an actual rendered frame sequence. Produce wide/close comparison renders and an evidence-backed QA report; preserve source files and do not claim unrendered results.
