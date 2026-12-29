@@ -105,3 +105,7 @@ Manual 49 adds a mandatory runtime toolchain audit, real agent capability checks
 Manual 50 adds strict acceptance/rejection gates for human characters, horses, cars, trees and Indian environments. It prevents primitive blockouts and generic repeated assets from being reported as finished.
 
 New utility: `tools/toolchain_audit.py` (read-only local executable/module discovery; not an installer).
+
+
+## Manual 70 — Bird, bridge and jet aircraft
+`CHARACTER-STUDIO-AAA/70-BIRD-BRIDGE-JET-AIRCRAFT-NORMALS-RIGS-AND-3D-DEMO.md` adds reference research, material-specific normal-map guidance, bird bone rigging, bridge structural assembly, nonfunctional jet-aircraft visual control rigs, three separate editable 3D demo specifications and evidence-based QA. The manual is a workflow; it does not claim that the binary demo projects already exist.
