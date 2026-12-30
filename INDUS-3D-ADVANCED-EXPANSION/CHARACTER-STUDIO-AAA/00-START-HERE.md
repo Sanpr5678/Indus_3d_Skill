@@ -295,3 +295,7 @@ When wheel animation looks artificial or the road looks like plastic, read `73-R
 For advanced human-character tasks, read Manual 75 with Manuals 02–15, 27, 37, 40, 48, 50 and 61. Use it for connected anatomy, facial identity/expression systems, sculpt-to-retopology separation, deformation-first edge flow, skin weights, corrective shapes, groom/clothing integration and Blender-to-UE5 validation.
 
 For general modeling tasks, read Manual 76 with the relevant subject manual. Select organic sculpting, subdivision, bevel/hard-surface, Boolean, curve/sweep, CAD/NURBS, procedural Geometry Nodes or modular construction by deliverable. Require clean topology, shading, UV/bake checks, deterministic export and receiving-engine validation.
+
+ 
+## Run the new production commands
+In Claude Code, use `/indus-character-build` for character creation or `/indus-modeling-build` for modeling. These command files require real native Agent-tool calls when the runtime supports them; they explicitly prohibit simulated delegation. For an existing Blender scene, run the read-only structure check described in `tools/CHARACTER_SCENE_AUDIT.md`. A structural audit is not visual or animation acceptance.
