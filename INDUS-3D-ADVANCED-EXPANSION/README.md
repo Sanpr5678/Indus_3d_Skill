@@ -127,3 +127,12 @@ Manual 73 addresses wheels that feel mechanically artificial and roads that look
 - `.claude/agents/indus-organic-modeling-specialist.md`: additive specialist definition for sculpting, organic modeling and retopology.
 
 These are workflow/documentation additions; actual assets and runtime tests must be reported separately.
+
+ 
+## Executable character/modeling workflow
+- Claude Code command: `/indus-character-build`
+- Claude Code command: `/indus-modeling-build`
+- Read-only Blender audit: `tools/character_scene_audit.py`
+- Audit usage: `tools/CHARACTER_SCENE_AUDIT.md`
+
+The command files require genuine Claude Code Agent-tool execution where supported; the audit checks structure only and is not a visual-quality certificate.
