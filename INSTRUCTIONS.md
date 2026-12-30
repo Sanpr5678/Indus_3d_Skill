@@ -44,7 +44,7 @@ Never promote a status without evidence. Never say a tool was used just because 
 |---|---|---|
 | Any substantial task / tool discovery | Manuals 17, 22, 36, 42, 49; `tools/toolchain_audit.py` | production-director, technical-art-pipeline, prompt-compliance |
 | Cars / vehicles | 16, 26, 41, 43, 60, 68 | vehicle-specialist, hard-surface-modeling, materials-texturing, visual-qa |
-| Humans / characters | 01–15 as relevant, 27, 37, 40, 48, 61 | character-specialist, cloth-tailoring, hair-grooming, rigging-animation, facial-expression, visual-qa |
+| Humans / characters | 01–15 as relevant, 27, 37, 40, 48, 61, 75 | character-specialist, organic-modeling-specialist, cloth-tailoring, hair-grooming, rigging-animation, facial-expression, visual-qa |
 | Horses / creatures | 02, 16, 25, 27, 37, 40, 48 | creature-specialist, reference-researcher, rigging-animation, visual-qa |
 | Trees / forests / jungle | 18, 19, 35, 39, 43, 63, 74 | vegetation-specialist, terrain-geology, world-builder, materials-texturing, visual-qa |
 | Indian / international environments | 20, 30, 35, 39, 47, 50, 57, 62, 63 | reference-researcher, world-environment, world-builder, architecture-specialist, visual-qa |
@@ -55,7 +55,7 @@ Never promote a status without evidence. Never say a tool was used just because 
 | Reference image reconstruction | 21, 23, 47, 58, 59, 67 | reference-researcher, concept-artist, prompt-compliance, visual-qa |
 | Map / open world / city | 20, 35, 39, 50, 57, 62, 63 | world-builder, level-designer, terrain-geology, architecture-specialist, procedural-generation |
 | Interactive model physics / collision / constraints | 29, 33, 36, 41, 42, 74 plus the relevant asset manual | technical-art-pipeline, vegetation-specialist or asset specialist, rigging-animation, visual-qa |
-| Blender QA / regression / release | 24, 49, 53, 65, 68, 74; tools and production-evidence | visual-qa, regression-test, build-release, documentation-manifest |
+| General organic / hard-surface / procedural modeling | 12, 17, 23, 31, 36, 38, 43, 49, 58, 59, 76 plus the subject-specific manual | organic-modeling-specialist, hard-surface-modeling, technical-art-pipeline, materials-texturing, visual-qa |\n| Blender QA / regression / release | 24, 49, 53, 65, 68, 74; tools and production-evidence | visual-qa, regression-test, build-release, documentation-manifest |
 
 Manual numbers above refer to the numbered files in `CHARACTER-STUDIO-AAA/`. Use `INDEX.md` to resolve exact filenames. Do not invent a missing filename or assume a manual exists if the index/tree does not show it.
 
@@ -166,3 +166,11 @@ For every vehicle wheel-animation defect or new car animation, read Manual 72 wi
 
 ## Vehicle wheel and asphalt visual realism — mandatory
 When a user reports artificial wheel animation or plastic-looking road surfaces, route to Manual 73 with Manuals 43, 50, 60, 68 and 72. Inspect the native scene and capture baseline views first. Refine wheel motion without breaking distance/radius linkage: believable acceleration/deceleration, tire contact, subtle deformation, coherent suspension/steering, stable tread and correctly matched motion blur. Diagnose road material and lighting separately: dielectric asphalt, restrained dry highlights, spatial roughness, fine aggregate normal/bump at correct scale, believable wear/patches, non-repeating UVs, and distinct dry/damp/wet states. Render wide/medium/close comparisons under multiple lighting conditions and verify the full 60 FPS sequence. Preserve originals. A manual update is not a scene repair; if the project is absent, report SCENE FIX NOT STARTED.
+
+
+## Advanced character and modeling routing — Manuals 75–76
+For human characters, read Manual 75 with Manuals 02–15, 27, 37, 40, 48, 50 and 61. Route work to `indus-character-specialist`, `indus-organic-modeling-specialist`, `indus-rigging-animation`/the available rigging specialist, and independent visual QA as appropriate. Focus on connected anatomy, facial expression systems, sculpt-to-retopology separation, deformation-first topology, skin weights, corrective shapes, hair/clothing integration and verified Blender-to-UE5 handoff.
+
+For general 3D modeling, read Manual 76 alongside the subject-specific manual. Select the construction method from the actual shape and deliverable: organic sculpt, subdivision, bevel/hard-surface, Boolean, curve/sweep, CAD/NURBS, procedural Geometry Nodes or modular kit. Route hard-surface tasks to `indus-hard-surface-modeling` and organic/topology tasks to `indus-organic-modeling-specialist`. Validate mesh integrity, highlight flow, UVs, bake cages, normals, triangulation, pivots, LODs and target-engine import.
+
+Manuals 75 and 76 are documentation additions only. They do not mean a character/model has been created, a DCC application was launched, agents were spawned, or a project was tested. Record actual operations and evidence separately.
