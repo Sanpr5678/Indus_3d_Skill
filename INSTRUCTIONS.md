@@ -46,7 +46,7 @@ Never promote a status without evidence. Never say a tool was used just because 
 | Cars / vehicles | 16, 26, 41, 43, 60, 68 | vehicle-specialist, hard-surface-modeling, materials-texturing, visual-qa |
 | Humans / characters | 01–15 as relevant, 27, 37, 40, 48, 61 | character-specialist, cloth-tailoring, hair-grooming, rigging-animation, facial-expression, visual-qa |
 | Horses / creatures | 02, 16, 25, 27, 37, 40, 48 | creature-specialist, reference-researcher, rigging-animation, visual-qa |
-| Trees / forests / jungle | 18, 19, 35, 39, 43, 63 | vegetation-specialist, terrain-geology, world-builder, materials-texturing |
+| Trees / forests / jungle | 18, 19, 35, 39, 43, 63, 74 | vegetation-specialist, terrain-geology, world-builder, materials-texturing, visual-qa |
 | Indian / international environments | 20, 30, 35, 39, 47, 50, 57, 62, 63 | reference-researcher, world-environment, world-builder, architecture-specialist, visual-qa |
 | Ocean / water / boats / ships | 29, 33, 41, 44, 45, 63 | water-ocean-specialist, water-physics, weather-atmosphere, vfx-simulation |
 | Clouds / weather / atmosphere | 18, 29, 43, 45 | cloud-sky, weather-atmosphere, lighting-cinematography, vfx-simulation |
@@ -54,7 +54,7 @@ Never promote a status without evidence. Never say a tool was used just because 
 | Audio / voices / sound design | 32, 34, 46, 64, 68; voice-catalog | audio-specialist, documentation-manifest, visual-qa as needed |
 | Reference image reconstruction | 21, 23, 47, 58, 59, 67 | reference-researcher, concept-artist, prompt-compliance, visual-qa |
 | Map / open world / city | 20, 35, 39, 50, 57, 62, 63 | world-builder, level-designer, terrain-geology, architecture-specialist, procedural-generation |
-| Blender QA / regression / release | 24, 49, 53, 65, 68; tools and production-evidence | visual-qa, regression-test, build-release, documentation-manifest |
+| Interactive model physics / collision / constraints | 29, 33, 36, 41, 42, 74 plus the relevant asset manual | technical-art-pipeline, vegetation-specialist or asset specialist, rigging-animation, visual-qa |\n| Blender QA / regression / release | 24, 49, 53, 65, 68, 74; tools and production-evidence | visual-qa, regression-test, build-release, documentation-manifest |
 
 Manual numbers above refer to the numbered files in `CHARACTER-STUDIO-AAA/`. Use `INDEX.md` to resolve exact filenames. Do not invent a missing filename or assume a manual exists if the index/tree does not show it.
 
