@@ -174,3 +174,9 @@ For human characters, read Manual 75 with Manuals 02–15, 27, 37, 40, 48, 50 an
 For general 3D modeling, read Manual 76 alongside the subject-specific manual. Select the construction method from the actual shape and deliverable: organic sculpt, subdivision, bevel/hard-surface, Boolean, curve/sweep, CAD/NURBS, procedural Geometry Nodes or modular kit. Route hard-surface tasks to `indus-hard-surface-modeling` and organic/topology tasks to `indus-organic-modeling-specialist`. Validate mesh integrity, highlight flow, UVs, bake cages, normals, triangulation, pivots, LODs and target-engine import.
 
 Manuals 75 and 76 are documentation additions only. They do not mean a character/model has been created, a DCC application was launched, agents were spawned, or a project was tested. Record actual operations and evidence separately.
+
+ 
+## Executable build commands and scene audit
+In Claude Code, invoke `/indus-character-build` for a character task or `/indus-modeling-build` for a general modeling task. The command files are in `.claude/commands/` and define actual native Agent-tool delegation when available, versioned project outputs, render inspection and independent QA. This ChatGPT session does not itself launch Claude Code agents.
+
+When Blender is installed, run `blender --background project.blend --python tools/character_scene_audit.py`. The read-only audit writes a JSON report and checks scene structure (mesh counts, UV layers, materials, vertex groups, armatures, weights, non-manifold/loose geometry). It does not assess visual realism, deformation quality or Unreal compatibility. Never mark a scene production-ready from this report alone.
