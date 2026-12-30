@@ -27,7 +27,7 @@ Never promote a status without evidence. Never say a tool was used just because 
 | `INDUS-3D-ADVANCED-EXPANSION/README.md` | Expansion module overview | Understand expansion contents |
 | `INDUS-3D-ADVANCED-EXPANSION/MASTER-ADDENDUM.md` | Cross-module rules and integration guidance | Read during initial setup and broad tasks |
 | `INDUS-3D-ADVANCED-EXPANSION/01-human-anatomy.md`–`08-quality-assurance.md` | Core topic manuals: anatomy, skeletons, rigging, character pipeline, animation, materials, mechanical rigs and QA | Relevant foundational topics |
-| `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/` | Main detailed production manual library, Manuals 00–68 plus index | Main production reference folder |
+| `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/` | Main detailed production manual library, Manuals 00–76 plus index | Main production reference folder |
 | `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/00-START-HERE.md` | Detailed start/read-order guide | Character Studio onboarding and manual navigation |
 | `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/INDEX.md` | Manual index | Find the right numbered manual |
 | `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/voice-catalog/` | Voice profile/catalog data, currently JSON | Voice casting and profile selection |
