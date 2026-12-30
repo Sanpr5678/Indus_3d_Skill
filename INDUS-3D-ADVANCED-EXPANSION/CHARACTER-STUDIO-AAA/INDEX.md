@@ -320,3 +320,8 @@ Adds a research-backed character workflow for connected anatomy, sculpt hierarch
 - [76 — Advanced 3D Modeling Systems, Surface Engineering and Asset Construction](76-ADVANCED-3D-MODELING-SURFACE-ENGINEERING-AND-ASSET-CONSTRUCTION.md)
 
 Adds organic, hard-surface, modular, procedural and hybrid modeling workflows; surface/highlight control, Boolean cleanup, topology diagnostics, UV/bake validation, deterministic triangulation, LOD and Blender-to-UE5 handoff. Use alongside the subject-specific manuals; it does not replace them.
+
+ 
+## Executable production utilities
+- `tools/character_scene_audit.py` — read-only Blender scene structure audit; usage in `tools/CHARACTER_SCENE_AUDIT.md`.
+- Claude Code commands: `.claude/commands/indus-character-build.md` and `.claude/commands/indus-modeling-build.md`.
