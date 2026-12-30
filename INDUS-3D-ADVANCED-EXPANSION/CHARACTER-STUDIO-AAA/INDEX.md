@@ -309,3 +309,14 @@ Defines asset-specialist delegation, real asset catalogue discovery, item-level 
 - [74 — Biological Tree Realism and Physics-Ready 3D Assets](74-BIOLOGICAL-TREE-REALISM-AND-PHYSICS-READY-3D-ASSETS.md)
 
 Manual 74 strengthens species-specific tree structure, foliage, bark, wind response, biome-aware forest composition, collision setup, rigid-body/constraint/skeletal/soft-body decisions, Blender-to-UE5 handoff and evidence-based QA. It supplements Manuals 18, 19, 20, 29, 33, 35, 36, 39, 41, 42, 43, 47, 50 and 63.
+
+
+## 75 — Advanced human character anatomy, facial systems and deformation
+- [75 — Advanced Human Character Anatomy, Facial Systems and Deformation Production](75-ADVANCED-HUMAN-CHARACTER-ANATOMY-FACIAL-SYSTEMS-AND-DEFORMATION.md)
+
+Adds a research-backed character workflow for connected anatomy, sculpt hierarchy, facial identity and expression systems, deformation-first topology, corrective shapes, skin weights, groom/clothing integration, Blender-to-UE5 validation and evidence-based acceptance. Read with Manuals 02–15, 27, 37, 40, 48, 50 and 61.
+
+## 76 — Advanced 3D modeling and surface engineering
+- [76 — Advanced 3D Modeling Systems, Surface Engineering and Asset Construction](76-ADVANCED-3D-MODELING-SURFACE-ENGINEERING-AND-ASSET-CONSTRUCTION.md)
+
+Adds organic, hard-surface, modular, procedural and hybrid modeling workflows; surface/highlight control, Boolean cleanup, topology diagnostics, UV/bake validation, deterministic triangulation, LOD and Blender-to-UE5 handoff. Use alongside the subject-specific manuals; it does not replace them.
