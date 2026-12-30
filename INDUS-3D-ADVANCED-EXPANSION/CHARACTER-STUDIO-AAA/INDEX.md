@@ -303,3 +303,9 @@ Defines asset-specialist delegation, real asset catalogue discovery, item-level 
 
 ## Manual 73 — Realistic wheel animation and non-plastic road surfacing
 `73-REALISTIC-WHEEL-ANIMATION-AND-NON-PLASTIC-ROAD-SURFACING.md` — Adds natural wheel acceleration/deceleration, tire deformation/contact, suspension/steering separation, tread stability, asphalt PBR roughness/aggregate/normal detail, dry-versus-wet road states, lighting checks and integrated car-road QA. Requires wide/medium/close render evidence; documentation alone is not a scene fix.
+
+
+## Tree realism and physics-ready interactive assets
+- [74 — Biological Tree Realism and Physics-Ready 3D Assets](74-BIOLOGICAL-TREE-REALISM-AND-PHYSICS-READY-3D-ASSETS.md)
+
+Manual 74 strengthens species-specific tree structure, foliage, bark, wind response, biome-aware forest composition, collision setup, rigid-body/constraint/skeletal/soft-body decisions, Blender-to-UE5 handoff and evidence-based QA. It supplements Manuals 18, 19, 20, 29, 33, 35, 36, 39, 41, 42, 43, 47, 50 and 63.
