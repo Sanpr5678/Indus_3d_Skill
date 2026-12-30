@@ -54,7 +54,8 @@ Never promote a status without evidence. Never say a tool was used just because 
 | Audio / voices / sound design | 32, 34, 46, 64, 68; voice-catalog | audio-specialist, documentation-manifest, visual-qa as needed |
 | Reference image reconstruction | 21, 23, 47, 58, 59, 67 | reference-researcher, concept-artist, prompt-compliance, visual-qa |
 | Map / open world / city | 20, 35, 39, 50, 57, 62, 63 | world-builder, level-designer, terrain-geology, architecture-specialist, procedural-generation |
-| Interactive model physics / collision / constraints | 29, 33, 36, 41, 42, 74 plus the relevant asset manual | technical-art-pipeline, vegetation-specialist or asset specialist, rigging-animation, visual-qa |\n| Blender QA / regression / release | 24, 49, 53, 65, 68, 74; tools and production-evidence | visual-qa, regression-test, build-release, documentation-manifest |
+| Interactive model physics / collision / constraints | 29, 33, 36, 41, 42, 74 plus the relevant asset manual | technical-art-pipeline, vegetation-specialist or asset specialist, rigging-animation, visual-qa |
+| Blender QA / regression / release | 24, 49, 53, 65, 68, 74; tools and production-evidence | visual-qa, regression-test, build-release, documentation-manifest |
 
 Manual numbers above refer to the numbered files in `CHARACTER-STUDIO-AAA/`. Use `INDEX.md` to resolve exact filenames. Do not invent a missing filename or assume a manual exists if the index/tree does not show it.
 
