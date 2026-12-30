@@ -289,3 +289,9 @@ Whenever a car's wheels spin too fast, too slowly, in the wrong direction, at th
 
 ## Manual 73 — mandatory wheel and road visual realism
 When wheel animation looks artificial or the road looks like plastic, read `73-REALISTIC-WHEEL-ANIMATION-AND-NON-PLASTIC-ROAD-SURFACING.md` with Manuals 43, 50, 60, 68 and 72. Inspect actual wheel pivots, spin timing, tire contact, suspension, steering, tread stability and render motion blur. Diagnose road roughness, dielectric/metallic setup, aggregate-scale normal detail, UV repetition, wetness masks, road geometry and lighting/reflections. Keep dry, damp and wet asphalt distinct. Validate real vehicle/road renders at wide, medium and close range, plus full 60 FPS playback. Do not claim a fix until the native scene and before/after evidence are inspected.
+
+
+## New advanced character and modeling manuals — 75 and 76
+For advanced human-character tasks, read Manual 75 with Manuals 02–15, 27, 37, 40, 48, 50 and 61. Use it for connected anatomy, facial identity/expression systems, sculpt-to-retopology separation, deformation-first edge flow, skin weights, corrective shapes, groom/clothing integration and Blender-to-UE5 validation.
+
+For general modeling tasks, read Manual 76 with the relevant subject manual. Select organic sculpting, subdivision, bevel/hard-surface, Boolean, curve/sweep, CAD/NURBS, procedural Geometry Nodes or modular construction by deliverable. Require clean topology, shading, UV/bake checks, deterministic export and receiving-engine validation.
