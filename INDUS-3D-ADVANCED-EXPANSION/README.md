@@ -119,3 +119,11 @@ Manual 72 adds distance/radius-based wheel kinematics, correct forward/reverse s
 
 ## Manual 73 — Natural wheel animation and realistic asphalt
 Manual 73 addresses wheels that feel mechanically artificial and roads that look like glossy plastic. It adds physically linked acceleration/deceleration, tire contact/deformation, coherent suspension and steering, asphalt dielectric/roughness discipline, fine aggregate normals, wear/patch variation, dry/damp/wet separation and lighting-aware QA. It requires actual scene renders and does not treat written guidance as a completed repair.
+
+
+## Advanced character and modeling additions
+- Manual 75: advanced human anatomy, facial systems, deformation, hair/clothing integration and UE5 validation.
+- Manual 76: organic, hard-surface, procedural, modular and hybrid modeling with mesh/UV/bake/export QA.
+- `.claude/agents/indus-organic-modeling-specialist.md`: additive specialist definition for sculpting, organic modeling and retopology.
+
+These are workflow/documentation additions; actual assets and runtime tests must be reported separately.
