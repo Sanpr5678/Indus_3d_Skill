@@ -331,3 +331,9 @@ Adds organic, hard-surface, modular, procedural and hybrid modeling workflows; s
 - [77 — General-Prompt Interpretation, Realism and Multi-Tool Quality Enforcement](77-GENERAL-PROMPT-INTERPRETATION-REALISM-AND-MULTI-TOOL-QUALITY-ENFORCEMENT.md)
 
 Makes ordinary-language prompts executable without requiring the user to name technical features. Adds explicit anti-generic rejection gates for primitive buildings, flat roads, cotton-candy trees, weak skies and fake normal maps; defines road geometry/PBR, normal-map bake/import QA, sky/cloud coherence, species-aware vegetation, architecture realism, multi-tool discovery and evidence-based completion.
+
+
+## 78. Geometry glitch diagnosis, repair and regression testing
+- [78 — Geometry Glitch Diagnosis, Repair and Regression Testing](78-GEOMETRY-GLITCH-DIAGNOSIS-REPAIR-AND-REGRESSION-TESTING.md)
+
+Adds a reproducible defect workflow for topology, intersections, shading/normals, modifiers, procedural geometry, UV/bakes, rig deformation, simulations and export/import. Requires source preservation, root-cause repair, before/after evidence and regression tests.
