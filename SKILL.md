@@ -429,3 +429,5 @@ For every ordinary-language or broad 3D request, read `INDUS-3D-ADVANCED-EXPANSI
 
 ## Manual 78 — mandatory geometry-glitch diagnosis and regression repair
 Whenever a model looks realistic but is glitchy, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/78-GEOMETRY-GLITCH-DIAGNOSIS-REPAIR-AND-REGRESSION-TESTING.md` with Manual 76 and the subject manual. Reproduce and classify defects before editing: topology, intersections, normals/tangents, modifiers/procedural nodes, UV/bakes, rig/deformation, simulation or export/import. Preserve the source, repair the smallest confirmed cause, rerun the same reproduction and adjacent regression tests, and inspect multiple views under neutral/grazing light. Never hide defects with materials, camera angles, bloom or extra polygons. No claim of repair without native-project evidence.
+
+When native Agent execution is available for glitch reports, include `.claude/agents/indus-geometry-glitch-diagnostics.md` as the geometry QA/repair specialist. This is an agent definition, not evidence that it was launched.
