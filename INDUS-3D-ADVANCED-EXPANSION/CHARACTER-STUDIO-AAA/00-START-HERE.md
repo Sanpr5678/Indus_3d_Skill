@@ -299,3 +299,7 @@ For general modeling tasks, read Manual 76 with the relevant subject manual. Sel
  
 ## Run the new production commands
 In Claude Code, use `/indus-character-build` for character creation or `/indus-modeling-build` for modeling. These command files require real native Agent-tool calls when the runtime supports them; they explicitly prohibit simulated delegation. For an existing Blender scene, run the read-only structure check described in `tools/CHARACTER_SCENE_AUDIT.md`. A structural audit is not visual or animation acceptance.
+
+
+## Manual 77 — mandatory general-prompt and realism enforcement
+For every broad or ordinary-language 3D prompt, and whenever the user reports generic assets, weak roads, sky, trees, normal maps or too few tools, read `77-GENERAL-PROMPT-INTERPRETATION-REALISM-AND-MULTI-TOOL-QUALITY-ENFORCEMENT.md`. Infer the technical brief automatically, preserve all prior corrections, build an RTM, enforce the anti-generic gates and use every relevant tool actually available. Validate roads, normal maps, sky/clouds, vegetation and architecture with real project evidence; do not call a blockout finished.
