@@ -325,3 +325,9 @@ Adds organic, hard-surface, modular, procedural and hybrid modeling workflows; s
 ## Executable production utilities
 - `tools/character_scene_audit.py` — read-only Blender scene structure audit; usage in `tools/CHARACTER_SCENE_AUDIT.md`.
 - Claude Code commands: `.claude/commands/indus-character-build.md` and `.claude/commands/indus-modeling-build.md`.
+
+
+## 77. General-prompt interpretation, realism and multi-tool quality enforcement
+- [77 — General-Prompt Interpretation, Realism and Multi-Tool Quality Enforcement](77-GENERAL-PROMPT-INTERPRETATION-REALISM-AND-MULTI-TOOL-QUALITY-ENFORCEMENT.md)
+
+Makes ordinary-language prompts executable without requiring the user to name technical features. Adds explicit anti-generic rejection gates for primitive buildings, flat roads, cotton-candy trees, weak skies and fake normal maps; defines road geometry/PBR, normal-map bake/import QA, sky/cloud coherence, species-aware vegetation, architecture realism, multi-tool discovery and evidence-based completion.
