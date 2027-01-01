@@ -303,3 +303,7 @@ In Claude Code, use `/indus-character-build` for character creation or `/indus-m
 
 ## Manual 77 — mandatory general-prompt and realism enforcement
 For every broad or ordinary-language 3D prompt, and whenever the user reports generic assets, weak roads, sky, trees, normal maps or too few tools, read `77-GENERAL-PROMPT-INTERPRETATION-REALISM-AND-MULTI-TOOL-QUALITY-ENFORCEMENT.md`. Infer the technical brief automatically, preserve all prior corrections, build an RTM, enforce the anti-generic gates and use every relevant tool actually available. Validate roads, normal maps, sky/clouds, vegetation and architecture with real project evidence; do not call a blockout finished.
+
+
+## Manual 78 — mandatory glitch repair workflow
+Whenever a model is visually realistic but glitchy, read `78-GEOMETRY-GLITCH-DIAGNOSIS-REPAIR-AND-REGRESSION-TESTING.md` with Manual 76 and the relevant subject manual. Reproduce the defect, classify its root cause, preserve the original project, make a minimal versioned fix and rerun the same test plus regression checks. Inspect topology, intersections, shading, modifiers, procedural nodes, UV/bakes, deformation and export/import. Do not hide defects with materials or camera tricks. Report actual evidence and leave untested items clearly marked.
