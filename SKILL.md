@@ -435,3 +435,5 @@ When native Agent execution is available for glitch reports, include `.claude/ag
 
 ## Manual 79 — mandatory semantic and functional logic
 For every broad/general prompt and substantial asset/scene, read `INDUS-3D-ADVANCED-EXPANSION/CHARACTER-STUDIO-AAA/79-SEMANTIC-LOGIC-FUNCTIONAL-PLAUSIBILITY-AND-SCENE-CONSISTENCY.md` with Manuals 77 and 78 and the subject manual. Infer what the asset is for and how its components must connect, support, move and interact. Build a semantic scene graph and validate identity, completeness, connectivity, support, scale, clearances, orientation, causality, material/environment fit, navigation and continuity. A visually realistic but functionally impossible object fails. Keep visual quality, geometry integrity and logic validation as separate evidence-backed results.
+
+When native Agent execution is available, include `.claude/agents/indus-scene-logic-validator.md` for semantic and functional plausibility review of general prompts and complex scenes. Its definition alone does not prove it was launched.
