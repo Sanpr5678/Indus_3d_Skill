@@ -196,3 +196,5 @@ When native Agent execution is available for glitch reports, include `.claude/ag
 
 ## Manual 79 — mandatory logic and functional plausibility
 For every broad/general-language prompt, procedural scene or complex asset, read `CHARACTER-STUDIO-AAA/79-SEMANTIC-LOGIC-FUNCTIONAL-PLAUSIBILITY-AND-SCENE-CONSISTENCY.md` with Manuals 77 and 78. Build a semantic scene graph and validate purpose, component relationships, structural support, scale, clearances, connections, material suitability, motion causality, environmental fit and scene continuity. Reject visually attractive but impossible constructions. Report logic tests separately from geometry and visual tests, and do not claim validation without evidence.
+
+When native Agent execution is available, include `.claude/agents/indus-scene-logic-validator.md` for semantic and functional plausibility review of general prompts and complex scenes. Its definition alone does not prove it was launched.
