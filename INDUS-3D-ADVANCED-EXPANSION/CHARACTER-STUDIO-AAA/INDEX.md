@@ -337,3 +337,9 @@ Makes ordinary-language prompts executable without requiring the user to name te
 - [78 — Geometry Glitch Diagnosis, Repair and Regression Testing](78-GEOMETRY-GLITCH-DIAGNOSIS-REPAIR-AND-REGRESSION-TESTING.md)
 
 Adds a reproducible defect workflow for topology, intersections, shading/normals, modifiers, procedural geometry, UV/bakes, rig deformation, simulations and export/import. Requires source preservation, root-cause repair, before/after evidence and regression tests.
+
+
+## 79. Semantic logic, functional plausibility and scene consistency
+- [79 — Semantic Logic, Functional Plausibility and Scene Consistency](79-SEMANTIC-LOGIC-FUNCTIONAL-PLAUSIBILITY-AND-SCENE-CONSISTENCY.md)
+
+Checks whether generated assets and scenes make functional, spatial, structural, physical and environmental sense—not merely whether they look realistic.
