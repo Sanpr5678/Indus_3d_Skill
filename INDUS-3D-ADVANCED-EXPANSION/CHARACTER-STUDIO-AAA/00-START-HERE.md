@@ -307,3 +307,7 @@ For every broad or ordinary-language 3D prompt, and whenever the user reports ge
 
 ## Manual 78 — mandatory glitch repair workflow
 Whenever a model is visually realistic but glitchy, read `78-GEOMETRY-GLITCH-DIAGNOSIS-REPAIR-AND-REGRESSION-TESTING.md` with Manual 76 and the relevant subject manual. Reproduce the defect, classify its root cause, preserve the original project, make a minimal versioned fix and rerun the same test plus regression checks. Inspect topology, intersections, shading, modifiers, procedural nodes, UV/bakes, deformation and export/import. Do not hide defects with materials or camera tricks. Report actual evidence and leave untested items clearly marked.
+
+
+## Manual 79 — mandatory logic and plausibility pass
+For every general prompt, complete scene, procedural generation task or model that looks realistic but feels nonsensical, read `79-SEMANTIC-LOGIC-FUNCTIONAL-PLAUSIBILITY-AND-SCENE-CONSISTENCY.md`. Build a semantic scene graph and validate functional parts, structural support, scale, clearances, connectivity, material/environment fit, motion causality, navigation and scene continuity. Report visual, geometry and logic results separately.
